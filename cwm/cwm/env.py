@@ -1,8 +1,9 @@
-"""Parallel training environment: the chassis model on a circuit map, thousands of cars on one GPU (Section III-D).
+"""Parallel training environment: the chassis model on a circuit map, thousands of cars on one GPU (Section III).
 
 Action interface, identical to AssettoCorsaGym with relative actions at 25 Hz:
-  a in [-1, 1]^3 (steer, throttle, brake) are INCREMENTS: position += a * rate * dt, rate = (steering rate of the
-  car, 12/s, 12/s) in the benchmark's normalized units; positions are clipped to the steering lock and to [-1, 1].
+  The three components of a in [-1, 1]^3 (steer, throttle, brake) are INCREMENTS: position += a * rate * dt, with
+  rate = (steering rate of the car, 12/s, 12/s) in the benchmark's normalized units; positions are clipped to the
+  steering lock and to [-1, 1].
   Realized command: steering-wheel angle = position * degrees per unit, throttle = (position + 1)/2,
   brake demand = ((position + 1)/2)^2.4.
 Actuation delay: the new command takes effect after d substeps (d drawn per episode).

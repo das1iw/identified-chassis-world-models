@@ -1,5 +1,5 @@
-# Python 3.10. Versions are the ones the release was tested with (December 2026).
-# Regenerating figures and tables from the bundled results needs only the first block (CPU).
+# Python 3.10. These are the versions used to test the release (December 2026).
+# Regenerating figures and recomputing tables from the bundled results requires only this first block (CPU).
 numpy==2.2.6
 scipy==1.15.3
 matplotlib==3.10.9

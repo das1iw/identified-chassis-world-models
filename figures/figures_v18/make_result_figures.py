@@ -1,10 +1,15 @@
 """Create the three results figures for the racing manuscript.
 
 Run 'python make_result_figures.py' beside result_inputs.json to redraw the
-vector PDFs and PNG previews. To refresh the portable inputs from the original
-study, also pass --results <experiments/results> and --ac-data <ac270>.
-The Corkscrew plot also uses ../figures_v17/figure_data.json and the two
-bundled viewport crops, which the refresh command re-extracts from the captures.
+vector PDFs and PNG previews when the external Corkscrew inputs are available.
+That scene requires a crest_profile entry in ../figures_v17/figure_data.json and
+laguna_approach.jpg and laguna_descent.jpg beside this script; none of these is
+included in the portable release. Passing both --results <experiments/results>
+and --ac-data <ac270> refreshes the portable inputs and re-extracts the crops
+from the original captures, but does not add crest_profile. The top-level
+figures/regenerate_figures.py wrapper instead supplies the elevation profile
+from external simulator data and draws the Corkscrew analysis without the
+photographic panels.
 """
 
 import argparse

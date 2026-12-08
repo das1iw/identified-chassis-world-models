@@ -9,8 +9,8 @@ outcome in Assetto Corsa:
      Silverstone and Spa that evaluation started the car at 55 m/s ahead of a slow corner);
   3. results per training-model family (the parameter file's name, e.g. D_ = datasheet, U_ = default, S_ = reduced
      physics, M2_ = motion-only fit, I = the release's identified parameters);
-  4. gates chosen without looking at the controller they judge: a threshold on the share of all model cars that fail,
-     picked by leave-one-out, against the fixed gate 'release car and every member finish'.
+  4. leave-one-out gates whose thresholds are selected without using the controller being judged: a threshold on the
+     share of all model cars that fail, compared with the fixed gate 'release car and every member finish'.
 
     python trust/lap_analysis_all.py --out lap_all_recomputed.json
 """
@@ -74,7 +74,7 @@ def main(laps, all_path, start, out):
     for k in ('release_fail', 'member_fail_share', 'dr_fail_share', 'all_fail_share', 'train_crash'):
         a = LS.auroc(P_ := np.array([LS.predictors(r)[k] for r in R]), nolap)
         res['no_flying_lap'][k] = dict(auroc=a, ci95=LS.boot_ci(P_, nolap))
-    # 2. training-time evaluation, valid starts only
+    # 2. training-time evaluation, split by start validity
     v = np.array([st[r['track']] for r in R])
     res['valid_start'] = {}
     for lab, m in (('valid', v), ('invalid', ~v)):

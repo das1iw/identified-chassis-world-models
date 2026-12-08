@@ -1,4 +1,4 @@
-"""Train a racing controller inside the chassis world model with proximal policy optimization (Section III-D).
+"""Train a racing controller inside the chassis world model with proximal policy optimization (Section III).
 
 No simulator interaction: every state transition comes from the model. The defaults are the recipe of the paper
 (8,192 parallel cars, 32 decisions per update, 600 updates, about 157 million decisions).
@@ -32,7 +32,7 @@ DR_SETS = dict(v2=DR, wide=DR_WIDE)
 
 
 class RunningNorm(nn.Module):
-    """Running mean and variance of the inputs; the output is clipped to +-10 standard deviations."""
+    """Running mean and variance of the inputs; the output is clipped to ±`clip` standard deviations (10 by default)."""
 
     def __init__(self, dim, clip=10.0):
         super().__init__()

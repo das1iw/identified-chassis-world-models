@@ -1,9 +1,10 @@
 # Tire-temperature comparison: matched controllers in Assetto Corsa
 
-Summary of `step8_eval.json`. Release: controllers trained in the release model; ref: trained in the reference model
-with tire temperature. Same car, circuit and seed in each pair.
+This file summarizes `step8_eval.json`. The release group contains controllers trained in the release model; the ref
+group contains controllers trained in the reference model with tire temperature. Each pair uses the same car, circuit,
+and seed.
 
-| drive | group | resets | flying-lap median (s) | gate (release + members finish) | member share | randomised share | release error 3 s (m) | reference error 3 s (m) |
+| drive | group | resets | flying-lap median (s) | gate (release + members finish) | member share | randomized share | release error 3 s (m) | reference error 3 s (m) |
 |---|---|---|---|---|---|---|---|---|
 | step8_ref_s801 | ref | 0 | 117.41 | pass | 1.00 | 1.00 | 1.751 | 1.873 |
 | step8_ref_s802 | ref | 0 | 118.04 | pass | 1.00 | 1.00 | 1.272 | 1.245 |
@@ -21,7 +22,7 @@ with tire temperature. Same car, circuit and seed in each pair.
 | ref | 5 | 0.00 | 0.00 | 118.04 | 1.00 |
 | release | 5 | 0.00 | 0.00 | 117.24 | 0.93 |
 
-Paired by car, circuit and seed (reference minus release):
+Pairwise differences (reference minus release), matched by car, circuit, and seed:
 
 | car | circuit | seed | resets | flying-lap median (s) |
 |---|---|---|---|---|

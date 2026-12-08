@@ -24,8 +24,8 @@ import matplotlib.pyplot as plt  # noqa: E402
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "regenerated"
 LAGUNA = HERE.parent / "cwm" / "maps" / "height_ks_laguna_seca.npz"
-# paper/make_figures.py imports figures_v17/make_figures.py by the same module name, so it is loaded here under another
-# name; its own folder goes at the end of the path (for chassis_figure), figures_v17 and figures_v18 it adds itself.
+# Load paper/make_figures.py under a distinct module name so that its `import make_figures` resolves to figures_v17.
+# Append the paper directory for its chassis_figure import; the paper module prepends figures_v17 and figures_v18 itself.
 sys.path.append(str(HERE / "paper"))
 sys.path.insert(0, str(HERE / "figures_identification"))
 

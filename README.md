@@ -1,26 +1,27 @@
 # Identified chassis world models for training racing controllers
 
-Code, identified car parameters and scored results for the paper *Identified Chassis World Models for Training Racing
-Controllers: A Multi-Vehicle Assetto Corsa Study* by Dastan Kaldybayev, Yanzhao Su, Jin Huang and Guangyu Tian.
+This repository contains the code, identified vehicle parameters, and scored experimental results accompanying
+*Identified Chassis World Models for Training Racing Controllers: A Multi-Vehicle Assetto Corsa Study* by Dastan
+Kaldybayev, Yanzhao Su, Jin Huang, and Guangyu Tian.
 
-The racing controllers in the paper are trained entirely inside an identified four-wheel chassis model running on one
-GPU. They are then deployed, without further training, in the racing simulator Assetto Corsa through the
-AssettoCorsaGym benchmark (https://github.com/dasGringuen/assetto_corsa_gym).
+The paper's racing controllers are trained entirely within an identified four-wheel chassis model on a single GPU.
+They are then deployed in Assetto Corsa through the AssettoCorsaGym benchmark
+(https://github.com/dasGringuen/assetto_corsa_gym), without any additional training.
 
-## What can be reproduced
+## Reproduction levels
 
 | Level | What | Needs |
 |---|---|---|
-| 1. Tables and figures | Redraw the data figures and recompute the reported numbers from the scored results | Python 3.10, CPU, `numpy`, `scipy`, `matplotlib`, `pillow` |
-| 2. Training | Train a controller in the identified model; identify a new car from recordings | GPU with CUDA, PyTorch, and the car's torque curve and the circuit's geometry and elevation from the simulator |
-| 3. Deployment | Drive a controller in the simulator; record identification data | Assetto Corsa, the AssettoCorsaGym client, a Windows PC |
+| 1. Tables and figures | Rebuild the data figures and recompute reported quantities from the scored results | Python 3.10, CPU, `numpy`, `scipy`, `matplotlib`, `pillow` |
+| 2. Training | Train a controller in the identified model or identify a new car from recordings | CUDA-capable GPU, PyTorch, and simulator-derived torque curves, circuit geometry, and elevation |
+| 3. Deployment | Drive a controller in the simulator or record identification data | Assetto Corsa, the AssettoCorsaGym client, and a Windows PC |
 
-Lap times, completion counts and reset counts come from drives in Assetto Corsa. They are included as scored results
-(level 1), so they can be checked and re-analysed but not re-measured without the game.
+The scored results include lap times, completion counts, and reset counts measured in Assetto Corsa. Level 1 supports
+checking and reanalyzing these measurements; repeating the drives requires the game.
 
-Level 2 covers the identified-model training recipe. The comparisons with other training models (default parameters,
-reduced physics, a neural model, the datasheet model, a motion-only fit, the grip-swap variants, tire temperature) were
-run with a larger development code base; their results are in `results/`.
+Level 2 provides the identified-model training recipe. A larger development codebase was used for comparisons with
+the other training models (default parameters, reduced physics, a neural model, the datasheet model, a motion-only fit,
+the grip-swap variants, and tire temperature); their scored results are included under `results/`.
 
 ## Contents
 
@@ -32,9 +33,9 @@ run with a larger development code base; their results are in `results/`.
 | `cwm2_checks/` | Data of the pre-deployment check (351 controllers) and of the tire-temperature comparison, with the script that recomputes the check's tables. See `cwm2_checks/README.md`. |
 | `PROVENANCE.json` | SHA-256 of each file before its paths were rewritten (see "Paths in the results"). |
 
-## Where each table and figure comes from
+## Sources for the paper's tables and figures
 
-Experiment folders in `results/` carry the internal experiment number (`wm4_<number>`).
+Each experiment directory under `results/` retains its internal identifier (`wm4_<number>`).
 
 | Paper | Source |
 |---|---|
@@ -59,27 +60,29 @@ Experiment folders in `results/` carry the internal experiment number (`wm4_<num
 | Replay errors of the development matrix | `results/wm4_332/forecast_*_v1.json` |
 | Datasheet cars with a working differential; motion-only identification | `results/wm4_355`; `results/wm4_357`, `wm4_358`, `wm4_360` |
 
-Fig. 1 (overview) is a drawing with a simulator screenshot and is not included.
+Fig. 1 (the overview drawing with a simulator screenshot) is not included.
 
 ## Quick start
 
     python -m venv venv
-    venv/Scripts/pip install -r requirements.txt      # torch: install the CUDA build from pytorch.org
+    # Activate the environment (macOS/Linux): source venv/bin/activate
+    # Activate the environment (Windows): venv\Scripts\activate
+    python -m pip install -r requirements.txt      # training: install the CUDA build of PyTorch from pytorch.org
     python figures/regenerate_figures.py
-    cd cwm2_checks && python trust/lap_analysis_all.py --out lap_all_recomputed.json
+    python cwm2_checks/trust/lap_analysis_all.py --out lap_all_recomputed.json
 
-Training (level 2) first needs the simulator-derived inputs described in `cwm/README.md`, then:
+Before starting level 2 training, prepare the simulator-derived inputs described in `cwm/README.md`. Then run:
 
     cd cwm && python -m cwm.train --car gt3 --track monza --seed 501 --out runs/gt3_monza_s501
 
-## Paths in the results
+## Path normalization in the results
 
-The results were written on the development machine. In this repository the development tree is shown as `<dev>`,
-the data drive as the relative `TRFC_data/...` and temporary folders as `<tmp>`. Nothing else was changed. The hashes
-inside each `FROZEN_HASHES.json` refer to the files as they were when the test was frozen; `PROVENANCE.json` gives the
-hash of each rewritten file before rewriting.
+The result files were generated on the development machine. For publication, paths to the development tree were
+replaced with `<dev>`, data-drive paths with the relative prefix `TRFC_data/...`, and temporary-directory paths with
+`<tmp>`. No other changes were made. Hashes in `FROZEN_HASHES.json` describe the files as frozen before each test;
+`PROVENANCE.json` records each file's hash before its paths were rewritten.
 
-## Not included
+## Excluded content
 
 - Content of Assetto Corsa and of the AssettoCorsaGym benchmark (cars, tracks, track geometry, engine torque curves,
   circuit elevation, human reference laps).

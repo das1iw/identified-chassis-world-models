@@ -1,4 +1,4 @@
-"""Build the parameter set of a car from recorded driving in the target simulator (Section III-B).
+"""Build the parameter set of a car from recorded driving in the target simulator (Section II-B).
 
   convert     AssettoCorsaGym episode files (parquet) -> one .npz per episode in SI units and the model's sign conventions
   gears       gear ratios (median engine speed / rear wheel speed) and observed shift speeds
@@ -14,9 +14,10 @@
 The tire and load channels of the simulator (wheel load, slip angle, slip ratio, normalized slip, current peak friction)
 are used as fitting targets only. No controller input depends on them.
 
-Telemetry conventions (checked with a steering probe): the simulator's local x axis points LEFT, so local_velocity_y and
-accelX are left-positive; angular_velocity_y is the yaw rate, counter-clockwise positive; steerAngle > 0 turns the car
-to the RIGHT; accelY is longitudinal in g; brakeStatus is the pedal after the simulator's power of 2.4.
+Telemetry conventions (checked with a steering probe): local_velocity_x is forward-positive and local_velocity_y is
+left-positive; accelY and accelX are longitudinal and lateral acceleration in g, respectively (forward- and
+left-positive); angular_velocity_y is the yaw rate, counter-clockwise positive; steerAngle > 0 turns the car to the
+RIGHT; brakeStatus is the pedal after the simulator's power of 2.4.
 """
 import argparse
 import glob

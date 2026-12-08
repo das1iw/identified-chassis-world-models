@@ -1,26 +1,27 @@
 # Pre-deployment check and tire-temperature comparison
 
-Data behind the pre-deployment check (Fig. 4 and the supplement) and the matched tire-temperature comparison
-(supplement). The controllers were driven in Assetto Corsa; these files are the scored results.
+This directory contains the scored data underlying the pre-deployment check (Fig. 4 and the supplement) and the
+matched tire-temperature comparison (supplement). All controller outcomes were measured in Assetto Corsa.
 
 ## Pre-deployment check (`trust/`)
 
-`trust/data_laps/laps/` holds one file per deployed controller (351). Each controller also drove one lap in the
-release's identified model, in its bootstrap members and in eight randomised cars; the file records those laps
-and the controller's outcome in Assetto Corsa. `controllers_all.json` lists every deployed controller with its drive
-outcome and training settings. `eval_start.json` marks the circuits where the training-time evaluation started from an
-invalid state.
+The `trust/data_laps/laps/` directory contains one file for each of the 351 deployed controllers. Every controller
+was also evaluated over one lap in the release's identified model, its bootstrap members, and eight randomized vehicles. Each
+file records these model laps together with the controller's Assetto Corsa outcome. `controllers_all.json` lists all
+deployed controllers, their drive outcomes, and their training settings. `eval_start.json` identifies circuits where
+the training-time evaluation began from an invalid state.
 
-Recompute the check's tables (AUROCs, gates, results by training model):
+To recompute the check's tables (AUROCs, gates, and results by training model), run:
 
     cd cwm2_checks
     python trust/lap_analysis_all.py --out lap_all_recomputed.json
 
-The result should equal `trust/data_laps/lap_all.json`. Bootstrap interval ends can differ in the third decimal between
-library versions.
+The output should match `trust/data_laps/lap_all.json`. Bootstrap interval endpoints may differ in the third decimal
+across library versions.
 
 ## Tire-temperature comparison (`step8/data/`)
 
-Ten GT3 controllers at Monza, five seeds trained in the release model and five in a reference model with tire
-temperature, each driven in Assetto Corsa. `step8_eval.json` holds the paired results, `audit/` the lap audit of each
-drive, `gate/` the pre-deployment check of each controller, and `STEP8_results.md` a readable summary.
+This comparison covers ten GT3 controllers at Monza: five seeds trained in the release model and five in a reference
+model with tire temperature. All controllers were deployed in Assetto Corsa. `step8_eval.json` contains the paired
+results, `audit/` contains the lap audit for each drive, `gate/` contains each controller's pre-deployment check, and
+`STEP8_results.md` provides a readable summary.

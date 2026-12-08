@@ -12,9 +12,9 @@ training environment, so the observation is computed by the same code as in trai
 sent through the benchmark's virtual joystick. The simulator operates the gearbox. After a start or reset a launch rule
 brings the car from rest to launch_v. A car with three tires off the road is reset in place and the reset is counted.
 
-record. A scripted driver follows the racing line (pure pursuit, curvature speed profile) one lap per level of lateral
-acceleration, with a weave on straights, small random variations of steering and throttle and brake pulses, and limits
-the pedals when the simulator reports high slip.
+record. A scripted driver follows the racing line (pure pursuit, curvature speed profile) for one lap per level of
+lateral acceleration, with a weave on straights, small random variations in steering and throttle, and brake pulses;
+it also limits pedal input when the simulator reports high slip.
 """
 import argparse
 import json

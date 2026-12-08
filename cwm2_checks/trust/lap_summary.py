@@ -13,9 +13,10 @@ Per predictor: AUROC with a 95 % bootstrap interval (2,000 resamples of controll
 of failures they flag and of clean controllers they flag. Also the gate 'deploy only if the release car and every member
 complete the lap', per car and for controllers trained on the release's parameters or on other parameter sets; AUROCs
 within those groups; the training-time evaluation over all deployed controllers (--all); how often the training-time
-evaluation and the release model's lap agree on the nominal car.
+evaluation and the release model's lap agree on the nominal car. The default controllers_sample.json is not bundled;
+pass --only '' to analyze every controller in --laps, as in this example:
 
-    python trust/lap_summary.py --laps trust/data_laps/laps --all trust/data_laps/controllers_all.json --out trust/data_laps/lap_summary.json
+    python trust/lap_summary.py --laps trust/data_laps/laps --all trust/data_laps/controllers_all.json --only '' --out lap_summary_recomputed.json
 """
 import argparse
 import json

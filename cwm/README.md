@@ -1,74 +1,78 @@
 # Chassis world model for autonomous racing
 
-Code of the chassis world model (CWM) described in Section III of the paper: a physical four-wheel model of a rear-wheel-drive car, its
-identification from simulator telemetry, the circuit map, the parallel training environment, the training of a racing
-controller inside the model, and the deployment of that controller in Assetto Corsa through the AssettoCorsaGym benchmark.
+This directory implements the chassis world model (CWM) described in Sections II and III of the paper: a physical
+four-wheel model of a rear-wheel-drive car, vehicle identification from simulator telemetry, circuit maps, a parallel
+training environment, controller training within the model, and deployment in Assetto Corsa through AssettoCorsaGym.
 
-Six files, about 1,900 lines. The model, the map, the environment and the trainer need only PyTorch and NumPy.
+The six principal modules contain approximately 1,900 lines. The model, map, environment, and trainer require only
+PyTorch and NumPy.
 
 | File | Paper | Content |
 |---|---|---|
-| `cwm/model.py` | III-A | `ChassisModel.step`: wheel loads, tire slip, tire forces, body motion, wheels and brakes, engine, differential, gearbox. `Car`: the parameter file of one car. |
-| `cwm/track.py` | III-C | `Track`: racing line, road edges, curvature and elevation on a 0.5 m table. Elevation from recorded laps or from the simulator's racing-line file. |
-| `cwm/env.py` | III-D | `RacingEnv`: thousands of cars on one GPU; action interface of the benchmark, actuation delay, corridor, reward, resets, observation; the whole step captured as a CUDA graph. |
-| `cwm/identify.py` | III-B | Telemetry conversion, gear ratios, stage one (component fits), stage two (joint fit of 19 parameters). |
-| `cwm/train.py` | III-D | Actor-critic networks, proximal policy optimization with the recipe of the paper, model evaluation lap. |
-| `cwm/drive.py` | III-D | Deployment in Assetto Corsa with the launch rule; scripted driver that records identification data. |
+| `cwm/model.py` | II-A | `ChassisModel.step`: wheel loads, tire slip, tire forces, body motion, wheels and brakes, engine, differential, and gearbox. `Car`: parameters for one vehicle. |
+| `cwm/track.py` | II-C | `Track`: racing line, road edges, curvature, and elevation on a 0.5 m grid, with elevation derived from recorded laps or the simulator's racing-line file. |
+| `cwm/env.py` | III | `RacingEnv`: thousands of cars on one GPU; the benchmark's action interface, actuation delay, corridor, reward, resets, and observations; the complete step captured as a CUDA graph. |
+| `cwm/identify.py` | II-B | Telemetry conversion, gear-ratio estimation, stage one (component fits), and stage two (joint fitting of 19 parameters). |
+| `cwm/train.py` | III | Actor-critic networks, proximal policy optimization using the paper's recipe, and model-based evaluation laps. |
+| `cwm/drive.py` | III | Assetto Corsa deployment with the launch rule, plus a scripted driver for recording identification data. |
 
-`cars/` holds the identified parameters of the four cars of the paper (BMW Z4 GT3, Mazda Miata NA, Tatuus FA01, BMW 1M).
-Two kinds of input come from the simulator and are not included: each car's engine torque curve, and each circuit's
-geometry and elevation. The sections "Cars" and "Circuit geometry and elevation" explain how to add them.
+The `cars/` directory contains the identified parameters for the paper's four vehicles (BMW Z4 GT3, Mazda Miata NA,
+Tatuus FA01, and BMW 1M). Two simulator-derived inputs are not bundled: each car's engine torque curve and each
+circuit's geometry and elevation. See "Cars" and "Circuit geometry and elevation" below for instructions on supplying
+them.
 
 ## Requirements
 
-Python 3.10, PyTorch 2 with CUDA (training), NumPy, SciPy (stage one of the identification), pandas and pyarrow
-(telemetry conversion). Driving in the simulator needs Assetto Corsa, the AssettoCorsaGym client
-(https://github.com/dasGringuen/assetto_corsa_gym, commit ef0fa50 in the paper) and its Python environment.
+The code requires Python 3.10, PyTorch 2 with CUDA for training, NumPy, SciPy for stage-one identification, and pandas
+and pyarrow for telemetry conversion. Simulator deployment additionally requires Assetto Corsa, the AssettoCorsaGym
+client (https://github.com/dasGringuen/assetto_corsa_gym, commit ef0fa50 in the paper), and the client's Python
+environment.
 
-The benchmark needs its own entries for a car or circuit it does not ship. For a car: a folder
-`AssettoCorsaConfigs/cars/<car>/` with `steer_map.csv` (two rows: action -1 and 1 against the steering lock in degrees)
-and `brake_map.csv`. For a circuit: `<track>.csv` and `<track>-racing_line.csv` in `AssettoCorsaConfigs/tracks/` and an
-entry in `tracks/config.yaml`. In the paper this was needed for the Tatuus FA01, the BMW 1M, Mugello and Spa.
-`python -m cwm.track from-ai --maps <benchmark tracks folder>` writes both track files.
+Vehicles and circuits not bundled with the benchmark require their own configuration entries. For a vehicle, create
+`AssettoCorsaConfigs/cars/<car>/` containing `steer_map.csv` (two rows mapping actions -1 and 1 to steering lock in
+degrees) and `brake_map.csv`. For a circuit, place `<track>.csv` and `<track>-racing_line.csv` in
+`AssettoCorsaConfigs/tracks/` and add an entry to `tracks/config.yaml`. This was necessary for the Tatuus FA01, BMW 1M,
+Mugello, and Spa. Running `python -m cwm.track from-ai --maps <benchmark tracks folder>` generates both track files.
 
 ## Cars
 
-Each file in `cars/` needs the car's engine torque curve before use: add `torque_rpm` (engine speeds) and `torque_nm`
-(full-throttle torque at those speeds), as the simulator shows the curve in its car menu. The model stops with an error
-if they are missing. The simulator's car ids are `bmw_z4_gt3`, `ks_mazda_miata`, `tatuusfa1` and `bmw_1m` (field
-`ac_name`).
+Before using a file in `cars/`, add the vehicle's engine torque curve as `torque_rpm` (engine speeds) and `torque_nm`
+(corresponding full-throttle torque values), following the curve displayed in the simulator's car menu. The model
+raises an error if either field is missing. The simulator vehicle identifiers are `bmw_z4_gt3`, `ks_mazda_miata`,
+`tatuusfa1`, and `bmw_1m` (the `ac_name` field).
 
 ## Circuit geometry and elevation
 
-Both files go into `maps/` (create the folder next to `cars/`, or point the environment variable `CWM_MAPS` at another
-folder). Track names used in the paper: `monza`, `ks_silverstone-gp`, `imola`, `ks_laguna_seca`, `mugello`, `spa`.
+Place both map files in `maps/`, created alongside `cars/`, or set the `CWM_MAPS` environment variable to another
+directory. The paper uses the track names `monza`, `ks_silverstone-gp`, `imola`, `ks_laguna_seca`, `mugello`, and
+`spa`.
 
-Geometry `<track>.csv` (racing line and the two road edges): copy it from the benchmark
-(`assetto_corsa_gym/AssettoCorsaConfigs/tracks/<track>.csv`), or build it from the simulator's racing-line file, which
-needs no driving. This also writes the elevation file:
+For geometry, `<track>.csv` contains the racing line and both road edges. Copy it from the benchmark
+(`assetto_corsa_gym/AssettoCorsaConfigs/tracks/<track>.csv`) or generate it without driving from the simulator's
+racing-line file. The latter method also writes the elevation file:
 
     python -m cwm.track from-ai --ai <game>/content/tracks/mugello/ai/fast_lane.ai --name mugello --maps maps
 
-Elevation `height_<track>.npz`: in the paper, Mugello and Spa used the racing-line file as above; Monza, Silverstone,
-Imola and Laguna Seca used recorded laps (see "Use" for recording and conversion):
+Elevation is stored in `height_<track>.npz`. For Mugello and Spa, the paper used racing-line files as shown above;
+for Monza, Silverstone, Imola, and Laguna Seca, it used recorded laps (see "Use" for recording and conversion):
 
     python -m cwm.track height --track ks_laguna_seca --data laps/*.npz --out maps/height_ks_laguna_seca.npz
 
-Without an elevation file the map is flat. The paper's controllers were trained with elevation.
+If no elevation file is supplied, the map is flat; the paper's controllers were trained with elevation.
 
 ## Use
 
-Train a controller in the model (about 157 million decisions, no simulator interaction):
+Train a controller within the model (approximately 157 million controller decisions, with no simulator interaction):
 
     python -m cwm.train --car miata --track ks_silverstone-gp --seed 501 --out runs/miata_silverstone_s501
 
-Drive it in the simulator (3 flying laps, at most 4 resets):
+Deploy the trained controller in the simulator (three flying laps, with at most four resets):
 
     python -m cwm.drive run --client <benchmark dir> --config <benchmark yml> --car miata --track ks_silverstone-gp \
         --ckpt runs/miata_silverstone_s501/final.pt --out drives/miata_silverstone_s501
 
-Identify a new car. Start from a copy of a car file with the published mass, wheelbase, track width and torque curve and
-rough first values for the rest:
+To identify a new vehicle, begin with a copy of an existing car file. Supply its published mass, wheelbase, track
+width, and torque curve, together with approximate initial values for the remaining parameters:
 
     python -m cwm.drive record --client <dir> --config <yml> --car mycar.json --track monza --levels 5,6,7,8,9,10 --out rec
     python -m cwm.identify convert rec --out laps
@@ -76,7 +80,7 @@ rough first values for the rest:
     python -m cwm.identify components --car mycar_1.json --data laps/*.npz --out_car mycar_2.json
     python -m cwm.identify joint      --car mycar_2.json --train laps/a*.npz --val laps/b*.npz --iters 100 --out fit --out_car mycar_3.json
 
-Shift speeds and shift durations (`rpm_up`, `rpm_dn`, `t_up`, `t_dn`) are set by hand from the recorded gear changes.
+Set shift speeds and durations (`rpm_up`, `rpm_dn`, `t_up`, and `t_dn`) manually from the recorded gear changes.
 
 Use the model directly:
 
@@ -110,9 +114,10 @@ Use the model directly:
 
 ## Comparison with the development code
 
-The experiments of the paper were run with a larger development code base in which cars, circuits and elevation were
-set by in-process patches. This release is a rewrite of the configuration used for the first-deployment experiments
-(identified model, elevation map, standard randomization). It was compared with the development code on the same inputs:
+The paper's experiments used a larger development codebase in which vehicles, circuits, and elevation were configured
+through in-process patches. This release reimplements the configuration used for the first-deployment experiments:
+the identified model, elevation maps, and standard randomization. The two implementations were compared using
+identical inputs:
 
 | Part | Test | Result |
 |---|---|---|
@@ -123,28 +128,30 @@ set by in-process patches. This release is a rewrite of the configuration used f
 | deployment functions | 3,000 recorded telemetry samples -> observation -> actor action; launch rule in 18,000 cases; scripted recording driver | zero difference |
 | training | one controller trained from scratch with this code (Tatuus at Imola, full recipe) | see the end of this section |
 
-Training from scratch with this code (Tatuus at Imola, seed 502, 600 updates, 11 minutes on an RTX 4090): final mean
-episode return 826 and crash share 0.06, against 755 to 831 and 0.06 to 0.16 for the five runs of the paper; lap in the
-model 106.08 s with 31 of 31 randomized cars finishing, against 105.16 s for the paper's controller of the same seed.
-The random sequence differs (see below), so the runs are compared as seeds, not digit for digit. The new controller was
-not driven in the simulator.
+A controller trained from scratch with this release (Tatuus at Imola, seed 502, 600 updates, 11 minutes on an RTX
+4090) achieved a final mean episode return of 826 and a crash share of 0.06, compared with ranges of 755 to 831 and
+0.06 to 0.16, respectively, for the paper's five runs. Its model lap time was 106.08 s, with 31 of 31 randomized cars finishing,
+compared with 105.16 s for the paper's controller using the same seed. Because the random sequences differ (see
+below), these runs are compared as independent seeds rather than digit for digit. The new controller was not deployed
+in the simulator.
 
-Drive in the simulator with `cwm/drive.py` (GT3 at Monza, the paper's controller of seed 501, automatic gearbox): out-lap
-and three flying laps without a reset. Audited lap times 116.948 and 116.840 s; the paper's drive of the same controller
-gave 117.032, 117.052 and 117.037 s on another day. The third lap ended the run at the line before the simulator's
-timer had updated, so the runner's own record repeats 116.840 s for it; take lap times from the recorded telemetry.
-The `record` mode and the other cars and circuits were not driven with this runner.
+Using `cwm/drive.py`, we deployed the paper's seed-501 GT3 controller at Monza with the automatic gearbox. It completed
+an out-lap and three flying laps without a reset, with audited lap times of 116.948 and 116.840 s. The paper's drive of
+the same controller on another day produced 117.032, 117.052, and 117.037 s. The third lap ended at the line before
+the simulator's timer updated, so the runner's own record repeats 116.840 s for that lap; lap times should therefore
+be taken from the recorded telemetry. This runner was not used to test `record` mode or the other vehicles and
+circuits.
 
-Deliberate differences from the development code:
+Intentional differences from the development code:
 
-- Resets draw one random number fewer (the development code drew a curb grip value that this configuration did not use),
-  so a training run with the same seed follows a different random sequence.
-- The lap in the model that the trainer logs starts at 0.8 of the car's profile speed, with a 400 s limit, as the
-  separate model-lap tool of the development code does. The development trainer's own logged lap always started at
-  55 m/s, which suits only the GT3 at Monza.
-- The launch rule uses the fitted rear rolling radius of each car. For the GT3 the development runner used a fixed
-  0.353 m (fitted value 0.3532 m).
-- The scripted recording drives one lap of the circuit per level. The development code drove a fixed 5,755 m.
-- Left out: the comparison models (unidentified, datasheet, reduced planar, neural), curb maps, button shifting, gear
-  plans, braking modules and policy zones of the GT3 record lap, training with observation delay, fine-tuning from a
-  checkpoint.
+- Each reset draws one fewer random number because the development code sampled a curb-grip value unused in this
+  configuration. Consequently, identical seeds produce different random sequences.
+- The trainer's logged model lap starts at 0.8 times the vehicle's profile speed and has a 400 s limit, matching the
+  development code's separate model-lap tool. The development trainer instead started its logged lap at 55 m/s, which
+  was suitable only for the GT3 at Monza.
+- The launch rule uses each vehicle's fitted rear rolling radius. The development runner used a fixed 0.353 m for the
+  GT3, compared with the fitted value of 0.3532 m.
+- Scripted recording covers one circuit lap per level rather than the development code's fixed distance of 5,755 m.
+- This release omits the comparison models (unidentified, datasheet, reduced planar, and neural), curb maps, button
+  shifting, gear plans, braking modules and policy zones used for the GT3 record lap, observation-delay training, and
+  checkpoint fine-tuning.

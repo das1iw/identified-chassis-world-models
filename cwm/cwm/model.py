@@ -1,4 +1,4 @@
-"""Chassis world model: s[k+1] = F_phi(s[k], u[k]) for a rear-wheel-drive car (Section III-A of the paper).
+"""Chassis world model: s[k+1] = F_phi(s[k], u[k]) for a rear-wheel-drive car (Section II-A of the paper).
 
 A batched, differentiable physical simulation in PyTorch. It contains no neural network.
 

@@ -1,4 +1,4 @@
-"""Circuit map (Section III-C): reference line, road edges, curvature and elevation on a 0.5 m table.
+"""Circuit map (Section II-C): reference line, road edges, curvature and elevation on a 0.5 m table.
 
 The geometry file is the benchmark's track CSV (AssettoCorsaGym, AssettoCorsaConfigs/tracks/<name>.csv: racing line
 pos_x, pos_y and the left and right border points). The same file can be built without the benchmark from the
