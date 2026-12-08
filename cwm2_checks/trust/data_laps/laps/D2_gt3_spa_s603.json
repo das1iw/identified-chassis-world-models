@@ -1,0 +1,52 @@
+{
+ "n_members": 7,
+ "n_dr": 8,
+ "release_finish": true,
+ "release_lap": 143.91799926757812,
+ "member_share": 0.5,
+ "dr_share": 0.625,
+ "member_lap_spread": 1.6397247314453125,
+ "max_tyres_out": 2,
+ "laps": [
+  143.91799926757812,
+  null,
+  null,
+  143.11813354492188,
+  142.2782745361328,
+  null,
+  143.43807983398438,
+  null,
+  null,
+  null,
+  null,
+  145.43771362304688,
+  145.5576934814453,
+  144.75782775878906,
+  143.7980194091797,
+  146.19757080078125
+ ],
+ "run": "D2_gt3_spa_s603",
+ "car": "gt3",
+ "track": "spa",
+ "ckpt": "cwm360/train_v1/D2_gt3_spa_s603/final.pt",
+ "params": "TRFC_data/ac270/cwm360/params/D2_gt3.json",
+ "resets": 0,
+ "finish": "laps_done",
+ "ac_lap_times": [
+  194.4,
+  145.4,
+  145.4,
+  145.5
+ ],
+ "train_eval": {
+  "nominal_lap": null,
+  "nominal_crash": true,
+  "dr_finished": 0.0,
+  "dr_lap_median": null,
+  "dr_lap_p90": null,
+  "max_tyres_out_nominal": 3
+ },
+ "novelty_p95": 0.969942785391845,
+ "novelty_median": 0.2919742490531554,
+ "seconds": 47.3211727142334
+}

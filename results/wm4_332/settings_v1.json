@@ -1,0 +1,20 @@
+{
+ "L_dir": {
+  "gt3": "TRFC_data/ac270/cwm332/L/gt3_w256_L50_v1",
+  "miata": "TRFC_data/ac270/cwm332/L/miata_w256_L50_v1",
+  "tatuus2": "TRFC_data/ac270/cwm332/L/tatuus2_w256_L50_v1"
+ },
+ "L_limit": {
+  "gt3": 3.3,
+  "miata": 1.28,
+  "tatuus2": 2.6
+ },
+ "FG": 0.9,
+ "FL": 0.7,
+ "FL_zone": [
+  2300.0,
+  2500.0
+ ],
+ "note": "FG and FL chosen by tools/cwm332_part_c_select_v1.py, see part_c_select_v1.json",
+ "L_limit_rule": "GT3 keeps the value tuned at C5 (3.3); the other cars the same multiple of their held-out 99th percentile of disagreement"
+}

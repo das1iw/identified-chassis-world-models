@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "source_sha256": "2a0571cfb4b98616aa7468beadade2c93b9e9af124257563c927990f6c658690",
+  "source_pins": {
+    "TRFC_data\\ac270\\cwm332m\\acruns\\N_gt3_laguna_N2_s503\\laps\\20261109_205433.748_states.parquet": "1c1e9d223f2f7661c6e4a048359718182266481aae3415b9a242d6667f32ab56",
+    "TRFC_data\\ac270\\cwm332m\\acruns\\N_gt3_laguna_N2_s503\\laps\\20261109_205459.766_states.parquet": "89e4d229c18b1d10ae6d36a4c8e19bd7a87f9c9c0f4e84232dc5083d9255ee57",
+    "TRFC_data\\ac270\\cwm332m\\acruns\\N_gt3_laguna_N2_s503\\laps\\20261109_205540.607_states.parquet": "c769cc5d860d7637abed33ee139903edb853c091243bb072be32e83520b6690e",
+    "TRFC_data\\ac270\\cwm332m\\acruns\\N_gt3_laguna_N2_s503\\laps\\20261109_205656.614_states.parquet": "e77f90e445e561399d6eaa4a030fd7c1e1314fc4e973b9a306daff93d5d123f5",
+    "TRFC_data\\ac270\\cwm332m\\acruns\\N_gt3_laguna_N2_s503\\laps\\20261109_205711.325_states.parquet": "67252e6d5927ef684ff2b7d2b2921cc6b3eba9fdefa134ac72a3cd06e1e43347"
+  },
+  "guards": [
+    "initial-partial-excluded",
+    "clean-lap-kept",
+    "identical-consecutive-value-unresolved",
+    "off-track-rejected",
+    "invalidated-rejected",
+    "lagging-timer-read-after-update",
+    "late-update-not-reused-by-next-crossing",
+    "leading-timer-read-before-counter",
+    "unchanged-timer-unresolved",
+    "truncated-trace-unresolved",
+    "elapsed-time-agreement-kept",
+    "elapsed-time-disagreement-unresolved"
+  ],
+  "episodes": [
+    {
+      "path": "TRFC_data\\ac270\\cwm332m\\acruns\\N_gt3_laguna_N2_s503\\laps\\20261109_205433.748_states.parquet",
+      "recorded_rows": 1231,
+      "crossings": [],
+      "observed_wall_span_s": 49.258023200090975,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 1,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm332m\\acruns\\N_gt3_laguna_N2_s503\\laps\\20261109_205459.766_states.parquet",
+      "recorded_rows": 614,
+      "crossings": [],
+      "observed_wall_span_s": 24.53989899996668,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 0,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm332m\\acruns\\N_gt3_laguna_N2_s503\\laps\\20261109_205540.607_states.parquet",
+      "recorded_rows": 985,
+      "crossings": [],
+      "observed_wall_span_s": 39.39254410006106,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 0,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm332m\\acruns\\N_gt3_laguna_N2_s503\\laps\\20261109_205656.614_states.parquet",
+      "recorded_rows": 1861,
+      "crossings": [],
+      "observed_wall_span_s": 74.50559580000117,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 0,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm332m\\acruns\\N_gt3_laguna_N2_s503\\laps\\20261109_205711.325_states.parquet",
+      "recorded_rows": 331,
+      "crossings": [],
+      "observed_wall_span_s": 13.21525470004417,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    }
+  ],
+  "summary": {
+    "episodes": 5,
+    "recorded_rows": 5022,
+    "recorded_eligible_flying_laps": 0,
+    "lap_times_s": [],
+    "v1_readings_s": [],
+    "timer_lag_rows": [],
+    "elapsed_wall_s": [],
+    "max_abs_timer_minus_elapsed_s": null,
+    "best_recorded_eligible_lap_s": null,
+    "missing_server_steps": 0,
+    "unresolved_crossings": [],
+    "best_lap_register_last_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "settings": {
+    "max_lag": 10,
+    "tol_s": 0.1
+  },
+  "scope": "recorded telemetry checks at sampled instants, no between-sample containment guarantee; every episode first crossing excluded as partial; no resets joined; lap time = the crossing's own iLastTime change (each change used once) within max_lag rows, corroborated by the wall-clock interval between crossings within tol_s; not fresh confirmation"
+}

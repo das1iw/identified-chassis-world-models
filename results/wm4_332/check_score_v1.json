@@ -1,0 +1,23 @@
+{
+ "ok": false,
+ "problems": [
+  "frozen file changed: <dev>\\experiments\\results\\wm4_332\\settings_v1.json"
+ ],
+ "notes": {
+  "audit_lap_not_in_runner_list": [
+   [
+    "A_gt3_monza_U_s504",
+    118.552
+   ],
+   [
+    "A_gt3_monza_I_s505",
+    116.045
+   ],
+   [
+    "A_tatuus2_imola_I_s505",
+    108.543
+   ]
+  ]
+ },
+ "n_runs": 125
+}

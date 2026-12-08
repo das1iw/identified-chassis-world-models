@@ -1,0 +1,16 @@
+{
+ "car": "gt3",
+ "k_lsd": 425.0,
+ "held": true,
+ "dw_open": -1.1256101846649074,
+ "dw_new": -0.6287123977025146,
+ "dw_new_ratio3": -0.6287123977025146,
+ "yaw_rate_open": 0.38853289806164404,
+ "yaw_rate_new": 0.37019071629616823,
+ "ay_open": 10.274412458168378,
+ "ratio_effect_new": 7.564776386992378e-05,
+ "ratio_effect_open": 0.0,
+ "sign_flips": 0,
+ "finite": true,
+ "pass_": false
+}

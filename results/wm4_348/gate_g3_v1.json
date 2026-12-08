@@ -1,0 +1,245 @@
+{
+ "pass_": true,
+ "w1": {
+  "lapped_I": 37,
+  "lapped_W": 10,
+  "more": 27,
+  "cells_I_more": 9,
+  "pass_": true,
+  "reading": "pass",
+  "sign_test": {
+   "signs": {
+    "gt3_monza": 1,
+    "gt3_laguna": 1,
+    "tatuus2_imola": 1,
+    "miata_silverstone": 1,
+    "gt3_mugello": 1,
+    "gt3_spa": 1,
+    "miata_mugello": 1,
+    "miata_spa": 1,
+    "tatuus2_mugello": 1,
+    "tatuus2_spa": 0
+   },
+   "n_differ": 9,
+   "n_a_more": 9,
+   "p_one_sided": 0.001953125
+  },
+  "median_slowdown_W_vs_I_pct": 1.4931402536174914,
+  "per_cell": {
+   "gt3_monza": {
+    "I": [
+     117.037,
+     118.134,
+     117.604,
+     120.775,
+     116.003
+    ],
+    "W": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "lapped_I": 5,
+    "lapped_W": 0,
+    "slowdown_W_pct": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "gt3_laguna": {
+    "I": [
+     87.49,
+     87.0695,
+     88.925,
+     88.649,
+     89.16
+    ],
+    "W": [
+     null,
+     null,
+     108.538,
+     null,
+     null
+    ],
+    "lapped_I": 5,
+    "lapped_W": 1,
+    "slowdown_W_pct": [
+     null,
+     null,
+     22.055664886140004,
+     null,
+     null
+    ]
+   },
+   "tatuus2_imola": {
+    "I": [
+     109.426,
+     108.179,
+     111.39,
+     108.696,
+     108.603
+    ],
+    "W": [
+     null,
+     null,
+     110.506,
+     110.218,
+     null
+    ],
+    "lapped_I": 5,
+    "lapped_W": 2,
+    "slowdown_W_pct": [
+     null,
+     null,
+     -0.7936080438100371,
+     1.4002355192463436,
+     null
+    ]
+   },
+   "miata_silverstone": {
+    "I": [
+     179.753,
+     180.683,
+     179.788,
+     180.728,
+     179.287
+    ],
+    "W": [
+     187.562,
+     null,
+     null,
+     null,
+     null
+    ],
+    "lapped_I": 5,
+    "lapped_W": 1,
+    "slowdown_W_pct": [
+     4.344294671020805,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "gt3_mugello": {
+    "I": [
+     113.884,
+     114.197,
+     113.244
+    ],
+    "W": [
+     null,
+     null,
+     null
+    ],
+    "lapped_I": 3,
+    "lapped_W": 0,
+    "slowdown_W_pct": [
+     null,
+     null,
+     null
+    ]
+   },
+   "gt3_spa": {
+    "I": [
+     146.58499999999998,
+     147.539,
+     148.639
+    ],
+    "W": [
+     null,
+     null,
+     null
+    ],
+    "lapped_I": 3,
+    "lapped_W": 0,
+    "slowdown_W_pct": [
+     null,
+     null,
+     null
+    ]
+   },
+   "miata_mugello": {
+    "I": [
+     158.549,
+     null,
+     158.865
+    ],
+    "W": [
+     null,
+     null,
+     null
+    ],
+    "lapped_I": 2,
+    "lapped_W": 0,
+    "slowdown_W_pct": [
+     null,
+     null,
+     null
+    ]
+   },
+   "miata_spa": {
+    "I": [
+     207.515,
+     208.4195,
+     207.767
+    ],
+    "W": [
+     null,
+     212.531,
+     215.741
+    ],
+    "lapped_I": 3,
+    "lapped_W": 2,
+    "slowdown_W_pct": [
+     null,
+     1.9727040895885493,
+     3.8379530916844438
+    ]
+   },
+   "tatuus2_mugello": {
+    "I": [
+     109.896,
+     110.176,
+     110.131
+    ],
+    "W": [
+     111.639,
+     null,
+     null
+    ],
+    "lapped_I": 3,
+    "lapped_W": 1,
+    "slowdown_W_pct": [
+     1.5860449879886394,
+     null,
+     null
+    ]
+   },
+   "tatuus2_spa": {
+    "I": [
+     147.329,
+     146.138,
+     147.213
+    ],
+    "W": [
+     146.733,
+     146.933,
+     147.705
+    ],
+    "lapped_I": 3,
+    "lapped_W": 3,
+    "slowdown_W_pct": [
+     -0.4045367850185663,
+     0.5440063501621669,
+     0.3342096146400241
+    ]
+   }
+  }
+ }
+}

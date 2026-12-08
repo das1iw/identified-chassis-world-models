@@ -1,0 +1,16 @@
+{
+ "car": "tatuus2",
+ "k_lsd": 112.5,
+ "held": true,
+ "dw_open": -1.2624896553752052,
+ "dw_new": -0.7320922912201695,
+ "dw_new_ratio3": -0.7320797386969389,
+ "yaw_rate_open": 0.3881297001250822,
+ "yaw_rate_new": 0.37141240475125,
+ "ay_open": 10.20431892259296,
+ "ratio_effect_new": 0.02340382808564634,
+ "ratio_effect_open": 0.0,
+ "sign_flips": 0,
+ "finite": true,
+ "pass_": false
+}

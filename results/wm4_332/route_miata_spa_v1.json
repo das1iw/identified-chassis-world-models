@@ -1,0 +1,29 @@
+{
+ "case": "miata_spa",
+ "car": "ks_mazda_miata",
+ "track": "spa",
+ "exit": 0,
+ "files": [
+  {
+   "file": "miata_spa__20261105_113132.205.npz",
+   "rows": 1738,
+   "rows_moving": 1672,
+   "s_range": [
+    96.50576646454192,
+    1894.4860834248113
+   ],
+   "n_abs_median": 0.6143217633620857,
+   "n_abs_max": 1.973366443146376,
+   "tyres_out_share": 0.0,
+   "speed_max": 42.49457550048828,
+   "gears": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "steer_sw_abs_max": 92.38319396972656
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+[
+ {
+  "nominal_lap": null,
+  "nominal_crash_s": 3290.6787109375,
+  "nominal_max_v": 55.27047348022461,
+  "dr_finished": 0.0,
+  "dr_lap_median": null,
+  "dr_crash_s": [
+   3289,
+   3289,
+   3289,
+   3289,
+   3289,
+   3290,
+   3290,
+   3290,
+   3290,
+   3290,
+   3290,
+   3290
+  ],
+  "iter": 0,
+  "file": "ckpt_00000.pt",
+  "wall_s": 4.3,
+  "steps": 262144
+ },
+ {
+  "nominal_lap": null,
+  "nominal_crash_s": 823.0565185546875,
+  "nominal_max_v": 59.873416900634766,
+  "dr_finished": 0.06451612903225806,
+  "dr_lap_median": 96.98204040527344,
+  "dr_crash_s": [
+   759,
+   760,
+   761,
+   804,
+   805,
+   805,
+   805,
+   810,
+   813,
+   816,
+   817,
+   817
+  ],
+  "iter": 50,
+  "file": "ckpt_00050.pt",
+  "wall_s": 223.2,
+  "steps": 13369344
+ },
+ {
+  "nominal_lap": 88.92184448242188,
+  "nominal_crash_s": null,
+  "nominal_max_v": 53.93531036376953,
+  "dr_finished": 0.967741935483871,
+  "dr_lap_median": 89.3818588256836,
+  "dr_crash_s": [
+   825
+  ],
+  "iter": 100,
+  "file": "ckpt_00100.pt",
+  "wall_s": 440.5,
+  "steps": 26476544
+ },
+ {
+  "nominal_lap": 88.28182983398438,
+  "nominal_crash_s": null,
+  "nominal_max_v": 56.60337448120117,
+  "dr_finished": 0.8387096774193549,
+  "dr_lap_median": 88.82184600830078,
+  "dr_crash_s": [
+   1965,
+   1973,
+   2521,
+   2523,
+   2525
+  ],
+  "iter": 150,
+  "file": "ckpt_00150.pt",
+  "wall_s": 623.5,
+  "steps": 39583744
+ },
+ {
+  "nominal_lap": 87.36180877685547,
+  "nominal_crash_s": null,
+  "nominal_max_v": 56.98944091796875,
+  "dr_finished": 1.0,
+  "dr_lap_median": 88.04182434082031,
+  "dr_crash_s": [],
+  "iter": 200,
+  "file": "ckpt_00200.pt",
+  "wall_s": 814.7,
+  "steps": 52690944
+ },
+ {
+  "nominal_lap": 87.24180603027344,
+  "nominal_crash_s": null,
+  "nominal_max_v": 56.405296325683594,
+  "dr_finished": 1.0,
+  "dr_lap_median": 87.92182159423828,
+  "dr_crash_s": [],
+  "iter": 250,
+  "file": "ckpt_00250.pt",
+  "wall_s": 985.1,
+  "steps": 65798144
+ },
+ {
+  "nominal_lap": 86.04177856445312,
+  "nominal_crash_s": null,
+  "nominal_max_v": 57.19889831542969,
+  "dr_finished": 0.8064516129032258,
+  "dr_lap_median": 86.44178771972656,
+  "dr_crash_s": [
+   829,
+   830,
+   833,
+   1109,
+   3013,
+   3015
+  ],
+  "iter": 300,
+  "file": "ckpt_00300.pt",
+  "wall_s": 1142.5,
+  "steps": 78905344
+ },
+ {
+  "nominal_lap": 86.04177856445312,
+  "nominal_crash_s": null,
+  "nominal_max_v": 57.11362838745117,
+  "dr_finished": 0.967741935483871,
+  "dr_lap_median": 86.54179382324219,
+  "dr_crash_s": [
+   2523
+  ],
+  "iter": 350,
+  "file": "ckpt_00350.pt",
+  "wall_s": 1344.2,
+  "steps": 92012544
+ },
+ {
+  "nominal_lap": 85.76177215576172,
+  "nominal_crash_s": null,
+  "nominal_max_v": 57.3385124206543,
+  "dr_finished": 1.0,
+  "dr_lap_median": 86.28178405761719,
+  "dr_crash_s": [],
+  "iter": 400,
+  "file": "ckpt_00400.pt",
+  "wall_s": 1510.8,
+  "steps": 105119744
+ },
+ {
+  "nominal_lap": 85.60176849365234,
+  "nominal_crash_s": null,
+  "nominal_max_v": 57.22880935668945,
+  "dr_finished": 1.0,
+  "dr_lap_median": 86.08177947998047,
+  "dr_crash_s": [],
+  "iter": 450,
+  "file": "ckpt_00450.pt",
+  "wall_s": 1664.4,
+  "steps": 118226944
+ },
+ {
+  "nominal_lap": 85.60176849365234,
+  "nominal_crash_s": null,
+  "nominal_max_v": 57.14442443847656,
+  "dr_finished": 1.0,
+  "dr_lap_median": 86.12178039550781,
+  "dr_crash_s": [],
+  "iter": 500,
+  "file": "ckpt_00500.pt",
+  "wall_s": 1809.6,
+  "steps": 131334144
+ },
+ {
+  "nominal_lap": 85.80177307128906,
+  "nominal_crash_s": null,
+  "nominal_max_v": 56.61860275268555,
+  "dr_finished": 0.967741935483871,
+  "dr_lap_median": 86.00178527832031,
+  "dr_crash_s": [
+   2996
+  ],
+  "iter": 550,
+  "file": "ckpt_00550.pt",
+  "wall_s": 1964.3,
+  "steps": 144441344
+ },
+ {
+  "nominal_lap": 85.00175476074219,
+  "nominal_crash_s": null,
+  "nominal_max_v": 57.3972053527832,
+  "dr_finished": 1.0,
+  "dr_lap_median": 85.36176300048828,
+  "dr_crash_s": [],
+  "iter": 599,
+  "file": "final.pt",
+  "wall_s": 2103.9,
+  "steps": 157286400
+ }
+]

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+figures/regenerated/
+runs/
+drives/
+*.pt
+venv/
+/cwm2_checks/lap_*.json
+cwm/maps/

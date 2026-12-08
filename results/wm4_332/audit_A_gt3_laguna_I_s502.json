@@ -1,0 +1,142 @@
+{
+  "status": "PASS",
+  "source_sha256": "2a0571cfb4b98616aa7468beadade2c93b9e9af124257563c927990f6c658690",
+  "source_pins": {
+    "TRFC_data\\ac270\\cwm332\\acruns\\A_gt3_laguna_I_s502\\laps\\20261106_160358.498_states.parquet": "506fa26085f9d799d31809eae687a3bbffad28e72363724f58c2322508d3cf33",
+    "TRFC_data\\ac270\\cwm332\\acruns\\A_gt3_laguna_I_s502\\laps\\20261106_160705.252_states.parquet": "2596336b6304314010168d02fdbc38e7e23282917f4e630d31456eb816f56dd9"
+  },
+  "guards": [
+    "initial-partial-excluded",
+    "clean-lap-kept",
+    "identical-consecutive-value-unresolved",
+    "off-track-rejected",
+    "invalidated-rejected",
+    "lagging-timer-read-after-update",
+    "late-update-not-reused-by-next-crossing",
+    "leading-timer-read-before-counter",
+    "unchanged-timer-unresolved",
+    "truncated-trace-unresolved",
+    "elapsed-time-agreement-kept",
+    "elapsed-time-disagreement-unresolved"
+  ],
+  "episodes": [
+    {
+      "path": "TRFC_data\\ac270\\cwm332\\acruns\\A_gt3_laguna_I_s502\\laps\\20261106_160358.498_states.parquet",
+      "recorded_rows": 6940,
+      "crossings": [
+        {
+          "crossing_index": 2359,
+          "lap_count": 1,
+          "lap_time_s": 88.201,
+          "timer_lag_rows": 0,
+          "timer_event_row": 2359,
+          "v1_reading_s": 88.201,
+          "elapsed_wall_s": null,
+          "timer_minus_elapsed_s": null,
+          "complete_recorded_interval": false,
+          "maximum_observed_tyres_out": null,
+          "invalidated_observed": null,
+          "missing_server_steps": 0,
+          "unresolved_reason": null,
+          "eligible_recorded_flying_lap": false
+        },
+        {
+          "crossing_index": 4526,
+          "lap_count": 2,
+          "lap_time_s": 87.099,
+          "timer_lag_rows": 0,
+          "timer_event_row": 4526,
+          "v1_reading_s": 87.099,
+          "elapsed_wall_s": 87.13248590007424,
+          "timer_minus_elapsed_s": -0.033485900074239794,
+          "complete_recorded_interval": true,
+          "maximum_observed_tyres_out": 2,
+          "invalidated_observed": false,
+          "missing_server_steps": 0,
+          "unresolved_reason": null,
+          "eligible_recorded_flying_lap": true
+        }
+      ],
+      "observed_wall_span_s": 280.2587902001105,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 87.099
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm332\\acruns\\A_gt3_laguna_I_s502\\laps\\20261106_160705.252_states.parquet",
+      "recorded_rows": 4604,
+      "crossings": [
+        {
+          "crossing_index": 2437,
+          "lap_count": 3,
+          "lap_time_s": 198.121,
+          "timer_lag_rows": 1,
+          "timer_event_row": 2438,
+          "v1_reading_s": 87.099,
+          "elapsed_wall_s": null,
+          "timer_minus_elapsed_s": null,
+          "complete_recorded_interval": false,
+          "maximum_observed_tyres_out": null,
+          "invalidated_observed": null,
+          "missing_server_steps": 0,
+          "unresolved_reason": null,
+          "eligible_recorded_flying_lap": false
+        },
+        {
+          "crossing_index": 4603,
+          "lap_count": 4,
+          "lap_time_s": 87.04,
+          "timer_lag_rows": 0,
+          "timer_event_row": 4603,
+          "v1_reading_s": 87.04,
+          "elapsed_wall_s": 87.06582650006749,
+          "timer_minus_elapsed_s": -0.025826500067481106,
+          "complete_recorded_interval": true,
+          "maximum_observed_tyres_out": 2,
+          "invalidated_observed": false,
+          "missing_server_steps": 0,
+          "unresolved_reason": null,
+          "eligible_recorded_flying_lap": true
+        }
+      ],
+      "observed_wall_span_s": 184.96116050006822,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 2,
+      "best_lap_register_last_s": 87.04
+    }
+  ],
+  "summary": {
+    "episodes": 2,
+    "recorded_rows": 11544,
+    "recorded_eligible_flying_laps": 2,
+    "lap_times_s": [
+      87.099,
+      87.04
+    ],
+    "v1_readings_s": [
+      87.099,
+      87.04
+    ],
+    "timer_lag_rows": [
+      0,
+      0
+    ],
+    "elapsed_wall_s": [
+      87.13248590007424,
+      87.06582650006749
+    ],
+    "max_abs_timer_minus_elapsed_s": 0.033485900074239794,
+    "best_recorded_eligible_lap_s": 87.04,
+    "missing_server_steps": 0,
+    "unresolved_crossings": [],
+    "best_lap_register_last_s": [
+      87.099,
+      87.04
+    ]
+  },
+  "settings": {
+    "max_lag": 10,
+    "tol_s": 0.1
+  },
+  "scope": "recorded telemetry checks at sampled instants, no between-sample containment guarantee; every episode first crossing excluded as partial; no resets joined; lap time = the crossing's own iLastTime change (each change used once) within max_lag rows, corroborated by the wall-clock interval between crossings within tol_s; not fresh confirmation"
+}

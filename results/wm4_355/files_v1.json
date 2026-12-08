@@ -1,0 +1,26 @@
+{
+ "gt3": {
+  "file": "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+  "sha256": "2d31fc5f8be69f8feb3c6d9badd13b1d6b668256fe359c30e5ac558f8cb2355f",
+  "source": "TRFC_data/ac270/cwm344/datasheet/D_gt3.json",
+  "source_sha256": "63dc03cf3b31ba01397e756819a99ce7bf368c54f5a821bd8fb62fc06e0291bd",
+  "changed": [
+   "k_lsd"
+  ],
+  "k_lsd": 425.0,
+  "Iwr": 1.7,
+  "preload_reached_at_rad_s": 0.23529411764705882
+ },
+ "tatuus2": {
+  "file": "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+  "sha256": "78f3f3f4ca5841872547cdd34c59926a85df2f202b64735f50732ed7afde62b6",
+  "source": "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json",
+  "source_sha256": "06b0f90327c55c628c655144963b35b6a02f934cf3ec96b34889f5b3f7900771",
+  "changed": [
+   "k_lsd"
+  ],
+  "k_lsd": 112.5,
+  "Iwr": 0.45,
+  "preload_reached_at_rad_s": 0.35555555555555557
+ }
+}

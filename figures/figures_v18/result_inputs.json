@@ -1,0 +1,478 @@
+{
+  "transfer": [
+    {
+      "car": "gt3",
+      "track": "monza",
+      "unseen": false,
+      "seeds": [
+        501,
+        502,
+        503,
+        504,
+        505
+      ],
+      "median_laps_s": {
+        "default": [
+          116.705,
+          null,
+          null,
+          118.572,
+          null
+        ],
+        "datasheet": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "wide": [
+          null,
+          null,
+          null,
+          null,
+          124.908
+        ],
+        "identified": [
+          117.037,
+          118.134,
+          117.604,
+          120.775,
+          116.003
+        ]
+      }
+    },
+    {
+      "car": "gt3",
+      "track": "laguna",
+      "unseen": false,
+      "seeds": [
+        501,
+        502,
+        503,
+        504,
+        505
+      ],
+      "median_laps_s": {
+        "default": [
+          null,
+          89.833,
+          91.974,
+          null,
+          97.023
+        ],
+        "datasheet": [
+          null,
+          null,
+          108.538,
+          null,
+          null
+        ],
+        "wide": [
+          null,
+          null,
+          89.05,
+          null,
+          null
+        ],
+        "identified": [
+          87.49,
+          87.0695,
+          88.925,
+          88.649,
+          89.16
+        ]
+      }
+    },
+    {
+      "car": "tatuus2",
+      "track": "imola",
+      "unseen": false,
+      "seeds": [
+        501,
+        502,
+        503,
+        504,
+        505
+      ],
+      "median_laps_s": {
+        "default": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "datasheet": [
+          null,
+          null,
+          110.506,
+          110.218,
+          null
+        ],
+        "wide": [
+          113.875,
+          null,
+          111.403,
+          113.496,
+          112.371
+        ],
+        "identified": [
+          109.426,
+          108.179,
+          111.39,
+          108.696,
+          108.603
+        ]
+      }
+    },
+    {
+      "car": "miata",
+      "track": "silverstone",
+      "unseen": false,
+      "seeds": [
+        501,
+        502,
+        503,
+        504,
+        505
+      ],
+      "median_laps_s": {
+        "default": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "datasheet": [
+          187.562,
+          null,
+          null,
+          null,
+          null
+        ],
+        "wide": [
+          185.377,
+          186.381,
+          186.774,
+          186.192,
+          182.8535
+        ],
+        "identified": [
+          179.753,
+          180.683,
+          179.788,
+          180.728,
+          179.287
+        ]
+      }
+    },
+    {
+      "car": "gt3",
+      "track": "mugello",
+      "unseen": true,
+      "seeds": [
+        601,
+        602,
+        603
+      ],
+      "median_laps_s": {
+        "default": [
+          null,
+          null,
+          null
+        ],
+        "datasheet": [
+          null,
+          null,
+          null
+        ],
+        "wide": [
+          114.536,
+          113.24,
+          114.866
+        ],
+        "identified": [
+          113.884,
+          114.197,
+          113.244
+        ]
+      }
+    },
+    {
+      "car": "gt3",
+      "track": "spa",
+      "unseen": true,
+      "seeds": [
+        601,
+        602,
+        603
+      ],
+      "median_laps_s": {
+        "default": [
+          145.382,
+          null,
+          148.7925
+        ],
+        "datasheet": [
+          null,
+          null,
+          null
+        ],
+        "wide": [
+          148.703,
+          145.792,
+          null
+        ],
+        "identified": [
+          146.58499999999998,
+          147.539,
+          148.639
+        ]
+      }
+    },
+    {
+      "car": "miata",
+      "track": "mugello",
+      "unseen": true,
+      "seeds": [
+        601,
+        602,
+        603
+      ],
+      "median_laps_s": {
+        "default": [
+          null,
+          null,
+          null
+        ],
+        "datasheet": [
+          null,
+          null,
+          null
+        ],
+        "wide": [
+          161.788,
+          162.143,
+          162.561
+        ],
+        "identified": [
+          158.549,
+          null,
+          158.865
+        ]
+      }
+    },
+    {
+      "car": "miata",
+      "track": "spa",
+      "unseen": true,
+      "seeds": [
+        601,
+        602,
+        603
+      ],
+      "median_laps_s": {
+        "default": [
+          null,
+          null,
+          null
+        ],
+        "datasheet": [
+          null,
+          212.531,
+          215.741
+        ],
+        "wide": [
+          213.859,
+          210.563,
+          213.546
+        ],
+        "identified": [
+          207.515,
+          208.4195,
+          207.767
+        ]
+      }
+    },
+    {
+      "car": "tatuus2",
+      "track": "mugello",
+      "unseen": true,
+      "seeds": [
+        601,
+        602,
+        603
+      ],
+      "median_laps_s": {
+        "default": [
+          null,
+          null,
+          null
+        ],
+        "datasheet": [
+          111.639,
+          null,
+          null
+        ],
+        "wide": [
+          null,
+          111.159,
+          110.676
+        ],
+        "identified": [
+          109.896,
+          110.176,
+          110.131
+        ]
+      }
+    },
+    {
+      "car": "tatuus2",
+      "track": "spa",
+      "unseen": true,
+      "seeds": [
+        601,
+        602,
+        603
+      ],
+      "median_laps_s": {
+        "default": [
+          null,
+          null,
+          null
+        ],
+        "datasheet": [
+          146.733,
+          146.933,
+          147.705
+        ],
+        "wide": [
+          null,
+          147.571,
+          149.794
+        ],
+        "identified": [
+          147.329,
+          146.138,
+          147.213
+        ]
+      }
+    }
+  ],
+  "gt3_swap": {
+    "I": {
+      "parameter_file": "cwm286/C2LFm286_params.json",
+      "front_axle": {
+        "Fz0_fl": 3413.0483011587544,
+        "Fz0_fr": 3394.000906602096,
+        "kv2_fl": 0.3232487096724981,
+        "kv2_fr": 0.3331308111909781,
+        "mu0_f": 1.547603257794639,
+        "lamx_f": 0.8457945585250854,
+        "e_f": -0.09873108179327741
+      },
+      "completion_seeds_501_to_505": {
+        "monza": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "laguna": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "D": {
+      "parameter_file": "cwm344/datasheet/D_gt3.json",
+      "front_axle": {
+        "Fz0_fl": 3059.6748,
+        "Fz0_fr": 3059.6748,
+        "kv2_fl": 0.2,
+        "kv2_fr": 0.2,
+        "mu0_f": 1.764061,
+        "lamx_f": 1.0,
+        "e_f": -0.15
+      },
+      "completion_seeds_501_to_505": {
+        "monza": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "laguna": [
+          false,
+          false,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    "DGL": {
+      "parameter_file": "cwm349/params/DGL_gt3.json",
+      "front_axle": {
+        "Fz0_fl": 3413.0483011587544,
+        "Fz0_fr": 3394.000906602096,
+        "kv2_fl": 0.3232487096724981,
+        "kv2_fr": 0.3331308111909781,
+        "mu0_f": 1.547603257794639,
+        "lamx_f": 0.8457945585250854,
+        "e_f": -0.09873108179327741
+      },
+      "completion_seeds_501_to_505": {
+        "monza": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "laguna": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "ID": {
+      "parameter_file": "cwm349/params/ID_gt3.json",
+      "front_axle": {
+        "Fz0_fl": 3059.6748,
+        "Fz0_fr": 3059.6748,
+        "kv2_fl": 0.2,
+        "kv2_fr": 0.2,
+        "mu0_f": 1.764061,
+        "lamx_f": 1.0,
+        "e_f": -0.15
+      },
+      "completion_seeds_501_to_505": {
+        "monza": [
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        "laguna": [
+          true,
+          false,
+          true,
+          true,
+          false
+        ]
+      }
+    }
+  }
+}

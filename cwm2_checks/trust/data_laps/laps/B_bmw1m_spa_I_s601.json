@@ -1,0 +1,52 @@
+{
+ "n_members": 7,
+ "n_dr": 8,
+ "release_finish": true,
+ "release_lap": 169.75340270996094,
+ "member_share": 1.0,
+ "dr_share": 0.875,
+ "member_lap_spread": 0.83984375,
+ "max_tyres_out": 2,
+ "laps": [
+  169.75340270996094,
+  169.513427734375,
+  170.03334045410156,
+  169.19349670410156,
+  169.19349670410156,
+  169.59341430664062,
+  169.79339599609375,
+  169.513427734375,
+  170.39328002929688,
+  170.5532684326172,
+  null,
+  171.27313232421875,
+  171.9530029296875,
+  170.1933135986328,
+  169.2734832763672,
+  172.39291381835938
+ ],
+ "run": "B_bmw1m_spa_I_s601",
+ "car": "bmw1m",
+ "track": "spa",
+ "ckpt": "cwm332/train_v1/B_bmw1m_spa_I_s601/final.pt",
+ "params": "TRFC_data\\ac270\\cwm332\\bmw1m_joint\\params.json",
+ "resets": 0,
+ "finish": "laps_done",
+ "ac_lap_times": [
+  224.8,
+  173.0,
+  173.0,
+  173.0
+ ],
+ "train_eval": {
+  "nominal_lap": null,
+  "nominal_crash": true,
+  "dr_finished": 0.0,
+  "dr_lap_median": null,
+  "dr_lap_p90": null,
+  "max_tyres_out_nominal": 3
+ },
+ "novelty_p95": 3.017664777932816,
+ "novelty_median": 0.8164080956528541,
+ "seconds": 54.19629526138306
+}

@@ -1,0 +1,49 @@
+{
+ "car": "bmw_z4_gt3",
+ "track": "mugello",
+ "config_track": "",
+ "ai_level": 100,
+ "skin": "0_bmw_motorsport_2013_black",
+ "backup": "TRFC_data\\ac270\\cfg_backups\\20261109_160931_cwm323_ap",
+ "started": "2026-11-09 16:09:31",
+ "laps_log": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   115192,
+   115192
+  ],
+  [
+   2,
+   109742,
+   109742
+  ],
+  [
+   3,
+   109771,
+   109742
+  ],
+  [
+   4,
+   109734,
+   109734
+  ]
+ ],
+ "closed_clean": true,
+ "ai_laps_s": [
+  115.192,
+  109.742,
+  109.771,
+  109.734
+ ],
+ "ai_flying_s": [
+  109.742,
+  109.771,
+  109.734
+ ],
+ "ai_flying_best_s": 109.734
+}

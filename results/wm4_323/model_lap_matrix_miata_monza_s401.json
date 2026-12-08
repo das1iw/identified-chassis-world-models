@@ -1,0 +1,211 @@
+[
+ {
+  "nominal_lap": null,
+  "nominal_crash_s": 5527.83447265625,
+  "nominal_max_v": 45.362308502197266,
+  "dr_finished": 0.0,
+  "dr_lap_median": null,
+  "dr_crash_s": [
+   5525,
+   5525,
+   5526,
+   5527,
+   5528,
+   5529,
+   5529,
+   5529,
+   5529,
+   5530,
+   5530,
+   5530
+  ],
+  "iter": 0,
+  "file": "ckpt_00000.pt",
+  "wall_s": 6.4,
+  "steps": 262144
+ },
+ {
+  "nominal_lap": null,
+  "nominal_crash_s": 936.468994140625,
+  "nominal_max_v": 65.7758560180664,
+  "dr_finished": 0.0,
+  "dr_lap_median": null,
+  "dr_crash_s": [
+   936,
+   936,
+   936,
+   936,
+   936,
+   936,
+   936,
+   936,
+   936,
+   936,
+   936,
+   936
+  ],
+  "iter": 50,
+  "file": "ckpt_00050.pt",
+  "wall_s": 312.3,
+  "steps": 13369344
+ },
+ {
+  "nominal_lap": 173.03378295898438,
+  "nominal_crash_s": null,
+  "nominal_max_v": 48.40315628051758,
+  "dr_finished": 0.967741935483871,
+  "dr_lap_median": 173.7136688232422,
+  "dr_crash_s": [
+   2153
+  ],
+  "iter": 100,
+  "file": "ckpt_00100.pt",
+  "wall_s": 635.1,
+  "steps": 26476544
+ },
+ {
+  "nominal_lap": 168.194580078125,
+  "nominal_crash_s": null,
+  "nominal_max_v": 48.190250396728516,
+  "dr_finished": 0.9032258064516129,
+  "dr_lap_median": 168.97445678710938,
+  "dr_crash_s": [
+   2206,
+   2207,
+   2208
+  ],
+  "iter": 150,
+  "file": "ckpt_00150.pt",
+  "wall_s": 1041.4,
+  "steps": 39583744
+ },
+ {
+  "nominal_lap": 165.19509887695312,
+  "nominal_crash_s": null,
+  "nominal_max_v": 48.249874114990234,
+  "dr_finished": 0.967741935483871,
+  "dr_lap_median": 166.05496215820312,
+  "dr_crash_s": [
+   2632
+  ],
+  "iter": 200,
+  "file": "ckpt_00200.pt",
+  "wall_s": 1418.9,
+  "steps": 52690944
+ },
+ {
+  "nominal_lap": 163.35540771484375,
+  "nominal_crash_s": null,
+  "nominal_max_v": 47.65693283081055,
+  "dr_finished": 0.9032258064516129,
+  "dr_lap_median": 164.45523071289062,
+  "dr_crash_s": [
+   963,
+   2907,
+   2910
+  ],
+  "iter": 250,
+  "file": "ckpt_00250.pt",
+  "wall_s": 1750.0,
+  "steps": 65798144
+ },
+ {
+  "nominal_lap": 164.59519958496094,
+  "nominal_crash_s": null,
+  "nominal_max_v": 47.454673767089844,
+  "dr_finished": 0.8709677419354839,
+  "dr_lap_median": 165.2751007080078,
+  "dr_crash_s": [
+   2863,
+   2863,
+   2864,
+   2864
+  ],
+  "iter": 300,
+  "file": "ckpt_00300.pt",
+  "wall_s": 2078.6,
+  "steps": 78905344
+ },
+ {
+  "nominal_lap": 163.35540771484375,
+  "nominal_crash_s": null,
+  "nominal_max_v": 48.45846176147461,
+  "dr_finished": 1.0,
+  "dr_lap_median": 163.03546142578125,
+  "dr_crash_s": [],
+  "iter": 350,
+  "file": "ckpt_00350.pt",
+  "wall_s": 2388.2,
+  "steps": 92012544
+ },
+ {
+  "nominal_lap": 162.5555419921875,
+  "nominal_crash_s": null,
+  "nominal_max_v": 48.47754669189453,
+  "dr_finished": 0.9032258064516129,
+  "dr_lap_median": 163.65536499023438,
+  "dr_crash_s": [
+   2137,
+   2137,
+   2911
+  ],
+  "iter": 400,
+  "file": "ckpt_00400.pt",
+  "wall_s": 2702.5,
+  "steps": 105119744
+ },
+ {
+  "nominal_lap": 162.99546813964844,
+  "nominal_crash_s": null,
+  "nominal_max_v": 48.489131927490234,
+  "dr_finished": 1.0,
+  "dr_lap_median": 164.03529357910156,
+  "dr_crash_s": [],
+  "iter": 450,
+  "file": "ckpt_00450.pt",
+  "wall_s": 2961.6,
+  "steps": 118226944
+ },
+ {
+  "nominal_lap": 162.63552856445312,
+  "nominal_crash_s": null,
+  "nominal_max_v": 48.4753532409668,
+  "dr_finished": 1.0,
+  "dr_lap_median": 163.71534729003906,
+  "dr_crash_s": [],
+  "iter": 500,
+  "file": "ckpt_00500.pt",
+  "wall_s": 3224.0,
+  "steps": 131334144
+ },
+ {
+  "nominal_lap": 161.83566284179688,
+  "nominal_crash_s": null,
+  "nominal_max_v": 48.498905181884766,
+  "dr_finished": 0.967741935483871,
+  "dr_lap_median": 162.8354949951172,
+  "dr_crash_s": [
+   2635
+  ],
+  "iter": 550,
+  "file": "ckpt_00550.pt",
+  "wall_s": 3414.9,
+  "steps": 144441344
+ },
+ {
+  "nominal_lap": 162.95547485351562,
+  "nominal_crash_s": null,
+  "nominal_max_v": 48.4657096862793,
+  "dr_finished": 0.9032258064516129,
+  "dr_lap_median": 163.95530700683594,
+  "dr_crash_s": [
+   933,
+   961,
+   976
+  ],
+  "iter": 599,
+  "file": "final.pt",
+  "wall_s": 3659.7,
+  "steps": 157286400
+ }
+]

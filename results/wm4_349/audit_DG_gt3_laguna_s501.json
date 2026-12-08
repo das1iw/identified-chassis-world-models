@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "source_sha256": "2a0571cfb4b98616aa7468beadade2c93b9e9af124257563c927990f6c658690",
+  "source_pins": {
+    "TRFC_data\\ac270\\cwm349\\acruns\\DG_gt3_laguna_s501\\laps\\20261120_104742.819_states.parquet": "83a018526ba225bfcac151f0048b226b62cfccf325fb1873e9363ccff2c03f96",
+    "TRFC_data\\ac270\\cwm349\\acruns\\DG_gt3_laguna_s501\\laps\\20261120_104809.917_states.parquet": "7e4ecda207b1d8c61ce221bdb29f894c8add9a229aedd3add6f49484455ff213",
+    "TRFC_data\\ac270\\cwm349\\acruns\\DG_gt3_laguna_s501\\laps\\20261120_104925.652_states.parquet": "4c5bab8f8a866465614cffe7ff786367006082c068b51ffa20705e945711b503",
+    "TRFC_data\\ac270\\cwm349\\acruns\\DG_gt3_laguna_s501\\laps\\20261120_104952.917_states.parquet": "34006515e5a6ddb7b214d7489506093cadac96fafc0ec22df0556aec13eb8dfd",
+    "TRFC_data\\ac270\\cwm349\\acruns\\DG_gt3_laguna_s501\\laps\\20261120_105108.608_states.parquet": "ae4a6d9e3c51dbc91a7f8511860609ec1bdb4d06dbb7807d396f683f6c612a15"
+  },
+  "guards": [
+    "initial-partial-excluded",
+    "clean-lap-kept",
+    "identical-consecutive-value-unresolved",
+    "off-track-rejected",
+    "invalidated-rejected",
+    "lagging-timer-read-after-update",
+    "late-update-not-reused-by-next-crossing",
+    "leading-timer-read-before-counter",
+    "unchanged-timer-unresolved",
+    "truncated-trace-unresolved",
+    "elapsed-time-agreement-kept",
+    "elapsed-time-disagreement-unresolved"
+  ],
+  "episodes": [
+    {
+      "path": "TRFC_data\\ac270\\cwm349\\acruns\\DG_gt3_laguna_s501\\laps\\20261120_104742.819_states.parquet",
+      "recorded_rows": 1766,
+      "crossings": [],
+      "observed_wall_span_s": 71.0399901997298,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm349\\acruns\\DG_gt3_laguna_s501\\laps\\20261120_104809.917_states.parquet",
+      "recorded_rows": 635,
+      "crossings": [],
+      "observed_wall_span_s": 25.50198099995032,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm349\\acruns\\DG_gt3_laguna_s501\\laps\\20261120_104925.652_states.parquet",
+      "recorded_rows": 1846,
+      "crossings": [],
+      "observed_wall_span_s": 74.24020650004968,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm349\\acruns\\DG_gt3_laguna_s501\\laps\\20261120_104952.917_states.parquet",
+      "recorded_rows": 641,
+      "crossings": [],
+      "observed_wall_span_s": 25.759059899952263,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm349\\acruns\\DG_gt3_laguna_s501\\laps\\20261120_105108.608_states.parquet",
+      "recorded_rows": 1846,
+      "crossings": [],
+      "observed_wall_span_s": 74.21806570002809,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    }
+  ],
+  "summary": {
+    "episodes": 5,
+    "recorded_rows": 6734,
+    "recorded_eligible_flying_laps": 0,
+    "lap_times_s": [],
+    "v1_readings_s": [],
+    "timer_lag_rows": [],
+    "elapsed_wall_s": [],
+    "max_abs_timer_minus_elapsed_s": null,
+    "best_recorded_eligible_lap_s": null,
+    "missing_server_steps": 0,
+    "unresolved_crossings": [],
+    "best_lap_register_last_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "settings": {
+    "max_lag": 10,
+    "tol_s": 0.1
+  },
+  "scope": "recorded telemetry checks at sampled instants, no between-sample containment guarantee; every episode first crossing excluded as partial; no resets joined; lap time = the crossing's own iLastTime change (each change used once) within max_lag rows, corroborated by the wall-clock interval between crossings within tol_s; not fresh confirmation"
+}

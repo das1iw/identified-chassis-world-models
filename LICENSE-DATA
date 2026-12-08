@@ -1,0 +1,18 @@
+Data and documentation licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Dastan Kaldybayev, Yanzhao Su, Jin Huang, and Guangyu Tian
+
+The data and documentation in this repository are licensed under the Creative
+Commons Attribution 4.0 International License. You may share and adapt them for
+any purpose, including commercially, provided you give appropriate credit,
+provide a link to the licence, and indicate if changes were made.
+
+Summary:    https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Covered by this licence:
+- every *.json file (results/, figures/, cwm2_checks/, cwm/cars/, PROVENANCE.json)
+- every *.md file
+
+All source code (*.py, requirements.txt, .gitignore, .gitattributes) is licensed
+under the MIT licence in LICENSE.

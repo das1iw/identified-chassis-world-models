@@ -1,0 +1,103 @@
+{
+ "gt3": {
+  "n_d": 44,
+  "n_kept": 6,
+  "kept": {
+   "rpm_up": 8490.0,
+   "rpm_dn": 4030.0,
+   "rpm_limit": 8500.0,
+   "t_shift": 0.12,
+   "scale_e": 1.0,
+   "eta": 0.9
+  },
+  "static_sum_over_mg": 1.0,
+  "dx_from_u": {
+   "k_sw": [
+    13.0,
+    19.0
+   ],
+   "Tb_f": [
+    8660.0,
+    2900.0
+   ],
+   "Tb_r": [
+    4440.0,
+    1900.0
+   ]
+  },
+  "dx_file": "TRFC_data/ac270/cwm344/datasheet/DX_gt3.json",
+  "dx_sha256": "69d6560cbfd5679a9d03654fd0c1880c28eac809ef89ac449597db6420b61473",
+  "file": "TRFC_data/ac270/cwm344/datasheet/D_gt3.json",
+  "sha256": "63dc03cf3b31ba01397e756819a99ce7bf368c54f5a821bd8fb62fc06e0291bd",
+  "raw_sha256": "8101890ea3407e8d966bb11583124c19d2b92af4ef9d010674a77d51c0e92dd8"
+ },
+ "miata": {
+  "n_d": 44,
+  "n_kept": 8,
+  "kept": {
+   "rpm_up": 7140.0,
+   "rpm_dn": 3510.0,
+   "rpm_limit": 7250.0,
+   "t_shift": 0.28,
+   "t_up": 0.28,
+   "t_dn": 0.3,
+   "scale_e": 0.9,
+   "eta": 0.9
+  },
+  "static_sum_over_mg": 0.9999999998029535,
+  "dx_from_u": {
+   "k_sw": [
+    15.0,
+    15.0
+   ],
+   "Tb_f": [
+    2790.0,
+    1500.0
+   ],
+   "Tb_r": [
+    830.0,
+    900.0
+   ]
+  },
+  "dx_file": "TRFC_data/ac270/cwm344/datasheet/DX_miata.json",
+  "dx_sha256": "d6b251a817b49a1aada2d86de235be3872371918b96dddda6981975aa16eb92c",
+  "file": "TRFC_data/ac270/cwm344/datasheet/D_miata.json",
+  "sha256": "bb4ad498dd647d4cac0d25f1cc004c91efa152675c11c7ef0ddbe8daa906b290",
+  "raw_sha256": "7d23c163436ed9d57004ce3bb08a732894affdb2170d2f0c583ec7fda2b1a8f5"
+ },
+ "tatuus2": {
+  "n_d": 44,
+  "n_kept": 8,
+  "kept": {
+   "rpm_up": 6290.0,
+   "rpm_dn": 4515.0,
+   "rpm_limit": 6400.0,
+   "t_shift": 0.12,
+   "t_up": 0.12,
+   "t_dn": 0.18,
+   "scale_e": 0.9,
+   "eta": 0.9
+  },
+  "static_sum_over_mg": 1.0,
+  "dx_from_u": {
+   "k_sw": [
+    11.0,
+    12.0
+   ],
+   "Tb_f": [
+    2170.0,
+    1500.0
+   ],
+   "Tb_r": [
+    1280.0,
+    900.0
+   ]
+  },
+  "dx_file": "TRFC_data/ac270/cwm344/datasheet/DX_tatuus2.json",
+  "dx_sha256": "bcce3990bde15bd2000a38956dd1dd7e9e360b09e9baf1eb5de0a2bd16a7a604",
+  "file": "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json",
+  "sha256": "06b0f90327c55c628c655144963b35b6a02f934cf3ec96b34889f5b3f7900771",
+  "raw_sha256": "645857e906b1bb008ad7b5ebedcda41896fa8b3750796762aea68627b742a605"
+ },
+ "sources_sha256": "85f2499a3c24fb368935533b83e84e33d8780a7b3349ccdcf74c2b412f6f9e46"
+}

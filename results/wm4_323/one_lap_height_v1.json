@@ -1,0 +1,94 @@
+{
+ "monza": {
+  "lap_samples": 4133,
+  "bins_filled": 2877,
+  "bins": 2878,
+  "file": "TRFC_data\\ac270\\cwm323\\npz_matrix_v1\\miata_monza_s401\\miata_monza_s401__20261103_150842.612.npz",
+  "used_files": 1,
+  "used_samples": 16234,
+  "z_rms_m": 0.012787868465719393,
+  "z_max_m": 0.06616723594433638,
+  "grade_rms": 0.0007438200584338389,
+  "grade_rms_full": 0.0074956281927095365,
+  "factor_rms": 0.009806655863516527,
+  "factor_max": 0.09289845474648994,
+  "factor_range_full": [
+   0.9088253181789799,
+   1.1067422722729803
+  ],
+  "factor_range_onelap": [
+   0.9289419584844016,
+   1.1110355503753995
+  ],
+  "corr_factor": 0.7488891327137813
+ },
+ "silverstone": {
+  "lap_samples": 4569,
+  "bins_filled": 2893,
+  "bins": 2901,
+  "file": "TRFC_data\\ac270\\cwm323\\npz_matrix_v1\\miata_silverstone_s401\\miata_silverstone_s401__20261103_152200.428.npz",
+  "used_files": 2,
+  "used_samples": 24925,
+  "z_rms_m": 0.012687867073917218,
+  "z_max_m": 0.07843222316666972,
+  "grade_rms": 0.0006183008240278808,
+  "grade_rms_full": 0.009860206564397863,
+  "factor_rms": 0.006487894196500302,
+  "factor_max": 0.04697115442119537,
+  "factor_range_full": [
+   0.9214161291049062,
+   1.0753458928176134
+  ],
+  "factor_range_onelap": [
+   0.9384731714982554,
+   1.0762500317032448
+  ],
+  "corr_factor": 0.9120013655911239
+ },
+ "imola": {
+  "lap_samples": 3951,
+  "bins_filled": 2416,
+  "bins": 2431,
+  "file": "TRFC_data\\ac270\\cwm323\\npz_matrix_v1\\miata_imola_s401\\miata_imola_s401__20261103_204940.594.npz",
+  "used_files": 5,
+  "used_samples": 6014,
+  "z_rms_m": 0.02356785304411858,
+  "z_max_m": 0.16936998537736375,
+  "grade_rms": 0.0012070074249672159,
+  "grade_rms_full": 0.03264303165247378,
+  "factor_rms": 0.013242171252740157,
+  "factor_max": 0.06544627850199214,
+  "factor_range_full": [
+   0.857008137173709,
+   1.2187425799690281
+  ],
+  "factor_range_onelap": [
+   0.8668189583571362,
+   1.214568030946596
+  ],
+  "corr_factor": 0.8613849645882969
+ },
+ "laguna": {
+  "lap_samples": 3050,
+  "bins_filled": 1777,
+  "bins": 1777,
+  "file": "TRFC_data\\ac270\\cwm323\\npz_matrix_v1\\miata_laguna_s401\\miata_laguna_s401__20261103_203446.987.npz",
+  "used_files": 4,
+  "used_samples": 10141,
+  "z_rms_m": 0.04473169560673652,
+  "z_max_m": 0.43871968388085064,
+  "grade_rms": 0.003454358110534674,
+  "grade_rms_full": 0.05339604153196761,
+  "factor_rms": 0.041868873686282206,
+  "factor_max": 0.7751909540621124,
+  "factor_range_full": [
+   0.31281765959643026,
+   1.6
+  ],
+  "factor_range_onelap": [
+   0.39931175070293423,
+   1.4886682787386412
+  ],
+  "corr_factor": 0.8215215304391618
+ }
+}

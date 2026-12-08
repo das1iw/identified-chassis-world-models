@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "source_sha256": "0a52f60889655328048fc5fdd05ebd2ba1880055205cbffc07ad6be84d2357c1",
+  "source_pins": {
+    "TRFC_data\\ac270\\cwm288\\ac_k85s89tzp\\laps\\20261014_154848.346_states.parquet": "0425739ceeeada38a25c3d28ff2a6876ab2b7dd1420e5094d78839069ce736c8"
+  },
+  "guards": [
+    "initial-partial-clock-excluded",
+    "clean-full-lap-kept",
+    "unflagged-off-track-rejected",
+    "invalidated-full-lap-rejected"
+  ],
+  "episodes": [
+    {
+      "path": "TRFC_data\\ac270\\cwm288\\ac_k85s89tzp\\laps\\20261014_154848.346_states.parquet",
+      "recorded_rows": 11070,
+      "crossings": [
+        {
+          "crossing_index": 2747,
+          "lap_count": 73,
+          "lap_time_s": 120.945,
+          "complete_recorded_interval": false,
+          "maximum_observed_tyres_out": null,
+          "invalidated_observed": null,
+          "missing_server_steps": 0,
+          "eligible_recorded_flying_lap": false
+        },
+        {
+          "crossing_index": 5523,
+          "lap_count": 74,
+          "lap_time_s": 111.212,
+          "complete_recorded_interval": true,
+          "maximum_observed_tyres_out": 0,
+          "invalidated_observed": false,
+          "missing_server_steps": 0,
+          "eligible_recorded_flying_lap": true
+        },
+        {
+          "crossing_index": 8296,
+          "lap_count": 75,
+          "lap_time_s": 111.139,
+          "complete_recorded_interval": true,
+          "maximum_observed_tyres_out": 0,
+          "invalidated_observed": false,
+          "missing_server_steps": 0,
+          "eligible_recorded_flying_lap": true
+        },
+        {
+          "crossing_index": 11069,
+          "lap_count": 76,
+          "lap_time_s": 111.128,
+          "complete_recorded_interval": true,
+          "maximum_observed_tyres_out": 0,
+          "invalidated_observed": false,
+          "missing_server_steps": 0,
+          "eligible_recorded_flying_lap": true
+        }
+      ],
+      "observed_wall_span_s": 443.516002999997,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 1
+    }
+  ],
+  "summary": {
+    "episodes": 1,
+    "recorded_rows": 11070,
+    "recorded_eligible_flying_laps": 3,
+    "lap_times_s": [
+      111.212,
+      111.139,
+      111.128
+    ],
+    "best_recorded_eligible_lap_s": 111.128,
+    "missing_server_steps": 0
+  },
+  "scope": "recorded telemetry checks at sampled instants, no between-sample containment guarantee; every episode first crossing excluded as partial; no resets joined; not fresh confirmation"
+}

@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "source_sha256": "2a0571cfb4b98616aa7468beadade2c93b9e9af124257563c927990f6c658690",
+  "source_pins": {
+    "TRFC_data\\ac270\\cwm344\\acruns\\UB_miata_spa_U_s602\\laps\\20261114_090025.537_states.parquet": "a47586dbaf26d2da5320af33b9be3f6c953e251d964fd0b370da9c290f23154a",
+    "TRFC_data\\ac270\\cwm344\\acruns\\UB_miata_spa_U_s602\\laps\\20261114_090110.699_states.parquet": "e2e7971ef23663c3dfbef7a00d6dbcf8e2c660358ce040fca0739be3bd4088bf",
+    "TRFC_data\\ac270\\cwm344\\acruns\\UB_miata_spa_U_s602\\laps\\20261114_090207.718_states.parquet": "c8bb4370bd50b25b5397d6df1d2f2d4d15cae9e3f172428237596d0a16090045",
+    "TRFC_data\\ac270\\cwm344\\acruns\\UB_miata_spa_U_s602\\laps\\20261114_090235.488_states.parquet": "2087dbd418acb49676dba6e847a6e06967ce295d56dd65bc20efd797b0882091",
+    "TRFC_data\\ac270\\cwm344\\acruns\\UB_miata_spa_U_s602\\laps\\20261114_090301.288_states.parquet": "ec6c3375d2a9162d7bf8f829ae47749c5f6022681026cbb4a1fca8bd61e7ee3b"
+  },
+  "guards": [
+    "initial-partial-excluded",
+    "clean-lap-kept",
+    "identical-consecutive-value-unresolved",
+    "off-track-rejected",
+    "invalidated-rejected",
+    "lagging-timer-read-after-update",
+    "late-update-not-reused-by-next-crossing",
+    "leading-timer-read-before-counter",
+    "unchanged-timer-unresolved",
+    "truncated-trace-unresolved",
+    "elapsed-time-agreement-kept",
+    "elapsed-time-disagreement-unresolved"
+  ],
+  "episodes": [
+    {
+      "path": "TRFC_data\\ac270\\cwm344\\acruns\\UB_miata_spa_U_s602\\laps\\20261114_090025.537_states.parquet",
+      "recorded_rows": 1102,
+      "crossings": [],
+      "observed_wall_span_s": 44.25308050005697,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm344\\acruns\\UB_miata_spa_U_s602\\laps\\20261114_090110.699_states.parquet",
+      "recorded_rows": 1087,
+      "crossings": [],
+      "observed_wall_span_s": 43.63754320004955,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm344\\acruns\\UB_miata_spa_U_s602\\laps\\20261114_090207.718_states.parquet",
+      "recorded_rows": 1384,
+      "crossings": [],
+      "observed_wall_span_s": 55.529763699974865,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm344\\acruns\\UB_miata_spa_U_s602\\laps\\20261114_090235.488_states.parquet",
+      "recorded_rows": 654,
+      "crossings": [],
+      "observed_wall_span_s": 26.259787400020286,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm344\\acruns\\UB_miata_spa_U_s602\\laps\\20261114_090301.288_states.parquet",
+      "recorded_rows": 605,
+      "crossings": [],
+      "observed_wall_span_s": 24.308018499985337,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    }
+  ],
+  "summary": {
+    "episodes": 5,
+    "recorded_rows": 4832,
+    "recorded_eligible_flying_laps": 0,
+    "lap_times_s": [],
+    "v1_readings_s": [],
+    "timer_lag_rows": [],
+    "elapsed_wall_s": [],
+    "max_abs_timer_minus_elapsed_s": null,
+    "best_recorded_eligible_lap_s": null,
+    "missing_server_steps": 0,
+    "unresolved_crossings": [],
+    "best_lap_register_last_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "settings": {
+    "max_lag": 10,
+    "tol_s": 0.1
+  },
+  "scope": "recorded telemetry checks at sampled instants, no between-sample containment guarantee; every episode first crossing excluded as partial; no resets joined; lap time = the crossing's own iLastTime change (each change used once) within max_lag rows, corroborated by the wall-clock interval between crossings within tol_s; not fresh confirmation"
+}

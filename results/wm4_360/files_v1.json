@@ -1,0 +1,20 @@
+{
+ "gt3": {
+  "file": "TRFC_data/ac270/cwm360/params/D2_gt3.json",
+  "sha256": "735fbf06e0abe82a88c9bd0d8894399b9a5dc4e7795b335a4c41cfff6846023c",
+  "source": "<dev>/experiments/results/wm4_359/fit_gt3_v1.json",
+  "source_sha256": "9160cabfc0b79a467cb8b72df31a867ea85720546b478e8d93ca02e420fc299a"
+ },
+ "miata": {
+  "file": "TRFC_data/ac270/cwm360/params/D2_miata.json",
+  "sha256": "7a63dacfc6b607299618978b3b395a2f0eebdf7de8e23d5c5f411e294da02831",
+  "source": "<dev>/experiments/results/wm4_359/fit_miata_v1.json",
+  "source_sha256": "96b73de0e7d3365f3b49a60e304963c875ffa0831796143f4950280526367b80"
+ },
+ "tatuus2": {
+  "file": "TRFC_data/ac270/cwm360/params/D2_tatuus2.json",
+  "sha256": "4062b954dc67a8ce7f6c2588dd72a3e52b62e136bcd4fee5b4abd12e8b5e868b",
+  "source": "<dev>/experiments/results/wm4_359/fit_tatuus2_v1.json",
+  "source_sha256": "0df9f5fddc08fd8d38c7b3e26e8682a815bfebeccf819b53e7b675e567b13a10"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "n_members": 8,
+ "n_dr": 8,
+ "release_finish": true,
+ "release_lap": 85.00175476074219,
+ "member_share": 1.0,
+ "dr_share": 1.0,
+ "member_lap_spread": 0.28000640869140625,
+ "max_tyres_out": 2,
+ "laps": [
+  85.00175476074219,
+  85.12176513671875,
+  85.08175659179688,
+  85.2817611694336,
+  85.04175567626953,
+  85.04175567626953,
+  85.12175750732422,
+  85.04175567626953,
+  85.12175750732422,
+  85.52176666259766,
+  85.48177337646484,
+  85.04176330566406,
+  85.96177673339844,
+  85.56177520751953,
+  84.88175964355469,
+  84.68174743652344,
+  86.4417953491211
+ ],
+ "run": "tatuus2_laguna_s401",
+ "car": "tatuus2",
+ "track": "laguna",
+ "ckpt": "cwm323/matrix_v1/tatuus2_laguna_s401/final.pt",
+ "params": "TRFC_data\\ac270\\cwm323\\tatuus_joint_v3\\params.json",
+ "resets": 0,
+ "finish": "laps_done",
+ "ac_lap_times": [
+  85.7,
+  84.5,
+  84.4,
+  84.5
+ ],
+ "train_eval": {
+  "nominal_lap": null,
+  "nominal_crash": true,
+  "dr_finished": 0.0,
+  "dr_lap_median": null,
+  "dr_lap_p90": null,
+  "max_tyres_out_nominal": 3
+ },
+ "novelty_p95": 2.18232197764061,
+ "novelty_median": 0.4231201250548502,
+ "seconds": 25.557415008544922
+}

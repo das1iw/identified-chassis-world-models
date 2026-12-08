@@ -1,0 +1,90 @@
+{
+ "recount": {
+  "lapped": {
+   "I": 10,
+   "D": 1,
+   "W": 2,
+   "DGL": 0,
+   "DG": 0,
+   "ID": 5,
+   "DGLW": 5
+  },
+  "P1": "capacity not the cause",
+  "P2": "capacity does not explain",
+  "P3": "partial",
+  "P4": "reported",
+  "signs": {
+   "DGL>D": [
+    0,
+    1,
+    1.0
+   ],
+   "I>DGL": [
+    10,
+    10,
+    0.0009765625
+   ],
+   "DG>D": [
+    0,
+    1,
+    1.0
+   ],
+   "I>ID": [
+    5,
+    5,
+    0.03125
+   ],
+   "DGLW>W": [
+    4,
+    5,
+    0.1875
+   ]
+  }
+ },
+ "scorer": {
+  "lapped": {
+   "I": 10,
+   "D": 1,
+   "W": 2,
+   "DGL": 0,
+   "DG": 0,
+   "ID": 5,
+   "DGLW": 5
+  },
+  "P1": "capacity not the cause",
+  "P2": "capacity does not explain",
+  "P3": "partial",
+  "P4": "reported",
+  "signs": {
+   "DGL>D": [
+    0,
+    1,
+    1.0
+   ],
+   "I>DGL": [
+    10,
+    10,
+    0.0009765625
+   ],
+   "DG>D": [
+    0,
+    1,
+    1.0
+   ],
+   "I>ID": [
+    5,
+    5,
+    0.03125
+   ],
+   "DGLW>W": [
+    4,
+    5,
+    0.1875
+   ]
+  }
+ },
+ "missing": [],
+ "differences": [],
+ "frozen_changed": [],
+ "agree": true
+}

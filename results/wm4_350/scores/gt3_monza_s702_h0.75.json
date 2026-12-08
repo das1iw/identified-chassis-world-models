@@ -1,0 +1,73 @@
+{
+ "name": "gt3_monza_s702_h0.75",
+ "checkpoint": "TRFC_data\\ac270\\client_v1\\outputs\\20261125_191230.198\\model\\checkpoints\\step_00067500",
+ "episodes": [
+  {
+   "episode": 0,
+   "exit": 0,
+   "work_dir": "TRFC_data\\ac270\\client_v1\\outputs\\20261126_013304.213",
+   "rows": 590,
+   "crossings": 0,
+   "laps": [],
+   "ended_off_track": true,
+   "last_lapdist_m": 5135.555292384117,
+   "packet_gaps": 0,
+   "file": "TRFC_data\\ac270\\client_v1\\outputs\\20261126_013304.213\\laps\\20261126_013334.369_states.parquet"
+  },
+  {
+   "episode": 1,
+   "exit": 0,
+   "work_dir": "TRFC_data\\ac270\\client_v1\\outputs\\20261126_013344.172",
+   "rows": 726,
+   "crossings": 0,
+   "laps": [],
+   "ended_off_track": true,
+   "last_lapdist_m": 884.5747669713455,
+   "packet_gaps": 0,
+   "file": "TRFC_data\\ac270\\client_v1\\outputs\\20261126_013344.172\\laps\\20261126_013419.531_states.parquet"
+  },
+  {
+   "episode": 2,
+   "exit": 0,
+   "work_dir": "TRFC_data\\ac270\\client_v1\\outputs\\20261126_013429.241",
+   "rows": 562,
+   "crossings": 0,
+   "laps": [],
+   "ended_off_track": true,
+   "last_lapdist_m": 2136.6854738535767,
+   "packet_gaps": 0,
+   "file": "TRFC_data\\ac270\\client_v1\\outputs\\20261126_013429.241\\laps\\20261126_013458.221_states.parquet"
+  },
+  {
+   "episode": 3,
+   "exit": 0,
+   "work_dir": "TRFC_data\\ac270\\client_v1\\outputs\\20261126_013508.105",
+   "rows": 665,
+   "crossings": 0,
+   "laps": [],
+   "ended_off_track": true,
+   "last_lapdist_m": 2786.9224627780495,
+   "packet_gaps": 0,
+   "file": "TRFC_data\\ac270\\client_v1\\outputs\\20261126_013508.105\\laps\\20261126_013541.162_states.parquet"
+  },
+  {
+   "episode": 4,
+   "exit": 0,
+   "work_dir": "TRFC_data\\ac270\\client_v1\\outputs\\20261126_013550.956",
+   "rows": 630,
+   "crossings": 0,
+   "laps": [],
+   "ended_off_track": true,
+   "last_lapdist_m": 3938.7458256529935,
+   "packet_gaps": 0,
+   "file": "TRFC_data\\ac270\\client_v1\\outputs\\20261126_013550.956\\laps\\20261126_013622.458_states.parquet"
+  }
+ ],
+ "flying_laps_s": [],
+ "completed": false,
+ "clean": false,
+ "best_s": null,
+ "median_s": null,
+ "resets": 4,
+ "flags": 0
+}

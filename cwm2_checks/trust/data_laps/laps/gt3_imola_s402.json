@@ -1,0 +1,52 @@
+{
+ "n_members": 7,
+ "n_dr": 8,
+ "release_finish": false,
+ "release_lap": null,
+ "member_share": 0.125,
+ "dr_share": 0.5,
+ "member_lap_spread": null,
+ "max_tyres_out": 3,
+ "laps": [
+  null,
+  107.24219512939453,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  108.28221893310547,
+  107.84220886230469,
+  null,
+  null,
+  null,
+  107.16219329833984,
+  106.88218688964844,
+  null
+ ],
+ "run": "gt3_imola_s402",
+ "car": "gt3",
+ "track": "imola",
+ "ckpt": "cwm323/matrix_v1/gt3_imola_s402/final.pt",
+ "params": "TRFC_data/ac270/cwm286/C2LFm286_params.json",
+ "resets": 0,
+ "finish": "laps_done",
+ "ac_lap_times": [
+  113.7,
+  110.0,
+  109.9,
+  109.9
+ ],
+ "train_eval": {
+  "nominal_lap": null,
+  "nominal_crash": true,
+  "dr_finished": 0.45161290322580644,
+  "dr_lap_median": 107.36219787597656,
+  "dr_lap_p90": 108.5782241821289,
+  "max_tyres_out_nominal": 3
+ },
+ "novelty_p95": 0.8134339038359474,
+ "novelty_median": 0.23458585496708642,
+ "seconds": 34.6477427482605
+}

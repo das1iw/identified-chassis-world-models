@@ -1,0 +1,27 @@
+{
+ "recount": {
+  "lapped_I": 37,
+  "lapped_W": 26,
+  "cells_I_more": 6,
+  "W1": false,
+  "reading": "partial",
+  "p_one_sided": 0.0625,
+  "lapped_IW": 12,
+  "W2": true,
+  "lapped_D344": 10
+ },
+ "scorer": {
+  "lapped_I": 37,
+  "lapped_W": 26,
+  "cells_I_more": 6,
+  "W1": false,
+  "reading": "partial",
+  "p_one_sided": 0.0625,
+  "lapped_IW": 12,
+  "W2": true,
+  "lapped_D344": 10
+ },
+ "differences": [],
+ "frozen_changed": [],
+ "agree": true
+}

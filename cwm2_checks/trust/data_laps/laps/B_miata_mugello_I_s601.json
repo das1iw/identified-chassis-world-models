@@ -1,0 +1,51 @@
+{
+ "n_members": 6,
+ "n_dr": 8,
+ "release_finish": true,
+ "release_lap": 155.39698791503906,
+ "member_share": 1.0,
+ "dr_share": 1.0,
+ "member_lap_spread": 0.3599395751953125,
+ "max_tyres_out": 2,
+ "laps": [
+  155.39698791503906,
+  155.31700134277344,
+  155.5169677734375,
+  155.2370147705078,
+  155.27700805664062,
+  155.59695434570312,
+  155.5569610595703,
+  155.63694763183594,
+  155.91690063476562,
+  156.59678649902344,
+  156.95672607421875,
+  157.4766387939453,
+  156.07687377929688,
+  154.55712890625,
+  158.31649780273438
+ ],
+ "run": "B_miata_mugello_I_s601",
+ "car": "miata",
+ "track": "mugello",
+ "ckpt": "cwm332/train_v1/B_miata_mugello_I_s601/final.pt",
+ "params": "TRFC_data\\ac270\\cwm323\\joint_v2\\params.json",
+ "resets": 0,
+ "finish": "laps_done",
+ "ac_lap_times": [
+  164.4,
+  158.5,
+  158.5,
+  158.6
+ ],
+ "train_eval": {
+  "nominal_lap": null,
+  "nominal_crash": false,
+  "dr_finished": 0.0,
+  "dr_lap_median": null,
+  "dr_lap_p90": null,
+  "max_tyres_out_nominal": 2
+ },
+ "novelty_p95": 0.9742222781388412,
+ "novelty_median": 0.47109376949796483,
+ "seconds": 51.68637681007385
+}

@@ -1,0 +1,17 @@
+{
+ "open": {
+  "mean_dw": 0.4891864549223343,
+  "slip_fraction": null,
+  "steps": 398719,
+  "finite": true
+ },
+ "plate": {
+  "mean_dw": 0.2202717232019215,
+  "slip_fraction": 0.01074497485539967,
+  "steps": 397302,
+  "finite": true
+ },
+ "dw_drop": 0.5497182700267265,
+ "controller": "WA_tatuus2_imola_D_s501",
+ "pass_": true
+}

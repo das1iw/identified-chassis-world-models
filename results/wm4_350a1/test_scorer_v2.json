@@ -1,0 +1,220 @@
+{
+ "released_skip0": {
+  "first_lapdist_m": 375,
+  "crossings": 4,
+  "lapcount_increases": 4,
+  "laps": [
+   [
+    112.894,
+    112.895,
+    false
+   ],
+   [
+    112.788,
+    112.791,
+    false
+   ],
+   [
+    114.033,
+    114.03,
+    false
+   ]
+  ]
+ },
+ "released_skip1135": {
+  "first_lapdist_m": 2218,
+  "crossings": 4,
+  "lapcount_increases": 4,
+  "laps": [
+   [
+    112.894,
+    112.895,
+    false
+   ],
+   [
+    112.788,
+    112.791,
+    false
+   ],
+   [
+    114.033,
+    114.03,
+    false
+   ]
+  ]
+ },
+ "released_skip2270": {
+  "first_lapdist_m": 4421,
+  "crossings": 4,
+  "lapcount_increases": 4,
+  "laps": [
+   [
+    112.894,
+    112.895,
+    false
+   ],
+   [
+    112.788,
+    112.791,
+    false
+   ],
+   [
+    114.033,
+    114.03,
+    false
+   ]
+  ]
+ },
+ "released_skip3783": {
+  "first_lapdist_m": 1900,
+  "crossings": 3,
+  "lapcount_increases": 3,
+  "laps": [
+   [
+    112.788,
+    112.791,
+    false
+   ],
+   [
+    114.033,
+    114.03,
+    false
+   ]
+  ]
+ },
+ "gt3_monza_scores": {
+  "episodes": 60,
+  "crossings": 15,
+  "laps": 0
+ },
+ "miata_ref_s501": [
+  [
+   183.306,
+   183.228,
+   false,
+   2
+  ],
+  [
+   179.733,
+   179.734,
+   false,
+   2
+  ],
+  [
+   179.777,
+   179.772,
+   false,
+   2
+  ],
+  [
+   179.742,
+   null,
+   false,
+   2
+  ]
+ ],
+ "miata_ref_s502": [
+  [
+   184.479,
+   184.41,
+   false,
+   2
+  ],
+  [
+   180.683,
+   180.683,
+   false,
+   2
+  ],
+  [
+   180.696,
+   180.696,
+   false,
+   2
+  ],
+  [
+   180.678,
+   180.679,
+   false,
+   2
+  ]
+ ],
+ "miata_ref_s503": [
+  [
+   183.533,
+   183.461,
+   false,
+   2
+  ],
+  [
+   179.765,
+   179.764,
+   false,
+   2
+  ],
+  [
+   179.915,
+   179.916,
+   false,
+   2
+  ],
+  [
+   179.793,
+   179.788,
+   false,
+   2
+  ]
+ ],
+ "miata_ref_s504": [
+  [
+   184.401,
+   184.329,
+   false,
+   2
+  ],
+  [
+   180.743,
+   180.746,
+   false,
+   2
+  ],
+  [
+   180.693,
+   180.687,
+   false,
+   2
+  ],
+  [
+   180.723,
+   180.728,
+   false,
+   2
+  ]
+ ],
+ "miata_ref_s505": [
+  [
+   182.988,
+   182.907,
+   false,
+   1
+  ],
+  [
+   179.273,
+   179.279,
+   false,
+   2
+  ],
+  [
+   179.324,
+   179.327,
+   false,
+   2
+  ],
+  [
+   179.287,
+   179.287,
+   false,
+   2
+  ]
+ ]
+}

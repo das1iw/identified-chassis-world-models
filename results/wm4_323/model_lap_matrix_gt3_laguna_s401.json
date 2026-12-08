@@ -1,0 +1,202 @@
+[
+ {
+  "nominal_lap": null,
+  "nominal_crash_s": 3278.177978515625,
+  "nominal_max_v": 40.354862213134766,
+  "dr_finished": 0.0,
+  "dr_lap_median": null,
+  "dr_crash_s": [
+   3276,
+   3276,
+   3276,
+   3276,
+   3277,
+   3277,
+   3277,
+   3277,
+   3277,
+   3277,
+   3277,
+   3277
+  ],
+  "iter": 0,
+  "file": "ckpt_00000.pt",
+  "wall_s": 6.4,
+  "steps": 262144
+ },
+ {
+  "nominal_lap": 104.24220275878906,
+  "nominal_crash_s": null,
+  "nominal_max_v": 47.490543365478516,
+  "dr_finished": 0.967741935483871,
+  "dr_lap_median": 104.82221984863281,
+  "dr_crash_s": [
+   3246
+  ],
+  "iter": 50,
+  "file": "ckpt_00050.pt",
+  "wall_s": 305.0,
+  "steps": 13369344
+ },
+ {
+  "nominal_lap": 97.04203796386719,
+  "nominal_crash_s": null,
+  "nominal_max_v": 50.36121368408203,
+  "dr_finished": 1.0,
+  "dr_lap_median": 97.8820571899414,
+  "dr_crash_s": [],
+  "iter": 100,
+  "file": "ckpt_00100.pt",
+  "wall_s": 575.8,
+  "steps": 26476544
+ },
+ {
+  "nominal_lap": null,
+  "nominal_crash_s": 830.55810546875,
+  "nominal_max_v": 61.568660736083984,
+  "dr_finished": 0.0967741935483871,
+  "dr_lap_median": 90.64188385009766,
+  "dr_crash_s": [
+   500,
+   768,
+   768,
+   771,
+   772,
+   823,
+   823,
+   825,
+   825,
+   826,
+   826,
+   826
+  ],
+  "iter": 150,
+  "file": "ckpt_00150.pt",
+  "wall_s": 819.6,
+  "steps": 39583744
+ },
+ {
+  "nominal_lap": 90.12187194824219,
+  "nominal_crash_s": null,
+  "nominal_max_v": 60.632598876953125,
+  "dr_finished": 0.967741935483871,
+  "dr_lap_median": 90.70188903808594,
+  "dr_crash_s": [
+   2559
+  ],
+  "iter": 200,
+  "file": "ckpt_00200.pt",
+  "wall_s": 1044.4,
+  "steps": 52690944
+ },
+ {
+  "nominal_lap": 89.00184631347656,
+  "nominal_crash_s": null,
+  "nominal_max_v": 62.46646499633789,
+  "dr_finished": 0.967741935483871,
+  "dr_lap_median": 89.60186004638672,
+  "dr_crash_s": [
+   3286
+  ],
+  "iter": 250,
+  "file": "ckpt_00250.pt",
+  "wall_s": 1220.2,
+  "steps": 65798144
+ },
+ {
+  "nominal_lap": 89.08184814453125,
+  "nominal_crash_s": null,
+  "nominal_max_v": 62.15306854248047,
+  "dr_finished": 1.0,
+  "dr_lap_median": 89.88186645507812,
+  "dr_crash_s": [],
+  "iter": 300,
+  "file": "ckpt_00300.pt",
+  "wall_s": 1390.8,
+  "steps": 78905344
+ },
+ {
+  "nominal_lap": 88.84184265136719,
+  "nominal_crash_s": null,
+  "nominal_max_v": 61.87171173095703,
+  "dr_finished": 0.9354838709677419,
+  "dr_lap_median": 89.52185821533203,
+  "dr_crash_s": [
+   1518,
+   1519
+  ],
+  "iter": 350,
+  "file": "ckpt_00350.pt",
+  "wall_s": 1575.9,
+  "steps": 92012544
+ },
+ {
+  "nominal_lap": 88.24182891845703,
+  "nominal_crash_s": null,
+  "nominal_max_v": 62.28337478637695,
+  "dr_finished": 1.0,
+  "dr_lap_median": 88.84184265136719,
+  "dr_crash_s": [],
+  "iter": 400,
+  "file": "ckpt_00400.pt",
+  "wall_s": 1733.4,
+  "steps": 105119744
+ },
+ {
+  "nominal_lap": 88.28182983398438,
+  "nominal_crash_s": null,
+  "nominal_max_v": 62.69778823852539,
+  "dr_finished": 0.967741935483871,
+  "dr_lap_median": 88.92184448242188,
+  "dr_crash_s": [
+   565
+  ],
+  "iter": 450,
+  "file": "ckpt_00450.pt",
+  "wall_s": 1878.4,
+  "steps": 118226944
+ },
+ {
+  "nominal_lap": 89.32185363769531,
+  "nominal_crash_s": null,
+  "nominal_max_v": 62.662357330322266,
+  "dr_finished": 1.0,
+  "dr_lap_median": 89.44185638427734,
+  "dr_crash_s": [],
+  "iter": 500,
+  "file": "ckpt_00500.pt",
+  "wall_s": 2036.4,
+  "steps": 131334144
+ },
+ {
+  "nominal_lap": 88.80184173583984,
+  "nominal_crash_s": null,
+  "nominal_max_v": 62.60884094238281,
+  "dr_finished": 0.9032258064516129,
+  "dr_lap_median": 89.60186004638672,
+  "dr_crash_s": [
+   778,
+   778,
+   779
+  ],
+  "iter": 550,
+  "file": "ckpt_00550.pt",
+  "wall_s": 2180.3,
+  "steps": 144441344
+ },
+ {
+  "nominal_lap": 88.52183532714844,
+  "nominal_crash_s": null,
+  "nominal_max_v": 62.5031852722168,
+  "dr_finished": 0.9354838709677419,
+  "dr_lap_median": 89.08184814453125,
+  "dr_crash_s": [
+   3269,
+   3272
+  ],
+  "iter": 599,
+  "file": "final.pt",
+  "wall_s": 2325.5,
+  "steps": 157286400
+ }
+]

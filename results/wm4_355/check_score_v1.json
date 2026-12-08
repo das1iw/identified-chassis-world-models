@@ -1,0 +1,23 @@
+{
+ "recount": {
+  "K1": {
+   "I": 37,
+   "D": 6,
+   "cells": 10,
+   "pass_": true,
+   "gained": 0,
+   "lost": 4
+  },
+  "K2": {
+   "I": 37,
+   "D": 30,
+   "cells": 5,
+   "pass_": false,
+   "gained": 8,
+   "lost": 4
+  }
+ },
+ "differences": [],
+ "frozen_changed": [],
+ "agree": true
+}

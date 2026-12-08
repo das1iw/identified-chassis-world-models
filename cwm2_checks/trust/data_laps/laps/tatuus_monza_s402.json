@@ -1,0 +1,51 @@
+{
+ "n_members": 8,
+ "n_dr": 8,
+ "release_finish": false,
+ "release_lap": null,
+ "member_share": 0.0,
+ "dr_share": 0.0,
+ "member_lap_spread": null,
+ "max_tyres_out": 3,
+ "laps": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "run": "tatuus_monza_s402",
+ "car": "tatuus",
+ "track": "monza",
+ "ckpt": "cwm323/matrix_v1/tatuus_monza_s402/final.pt",
+ "params": "TRFC_data\\ac270\\cwm323\\tatuus_joint_v1\\params.json",
+ "resets": 3,
+ "finish": "max_time",
+ "ac_lap_times": [
+  349.9,
+  310.4
+ ],
+ "train_eval": {
+  "nominal_lap": null,
+  "nominal_crash": false,
+  "dr_finished": 0.0,
+  "dr_lap_median": null,
+  "dr_lap_p90": null,
+  "max_tyres_out_nominal": 2
+ },
+ "novelty_p95": 1.2338255123443966,
+ "novelty_median": 0.07185160231701028,
+ "seconds": 8.34535551071167
+}

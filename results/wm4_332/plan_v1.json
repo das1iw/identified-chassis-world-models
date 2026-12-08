@@ -1,0 +1,1210 @@
+{
+ "runs": [
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "monza",
+   "model": "I",
+   "seed": 501,
+   "name": "A_gt3_monza_I_s501"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "monza",
+   "model": "U",
+   "seed": 501,
+   "name": "A_gt3_monza_U_s501"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "monza",
+   "model": "S",
+   "seed": 501,
+   "name": "A_gt3_monza_S_s501"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "monza",
+   "model": "L",
+   "seed": 501,
+   "name": "A_gt3_monza_L_s501"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "monza",
+   "model": "I",
+   "seed": 502,
+   "name": "A_gt3_monza_I_s502"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "monza",
+   "model": "U",
+   "seed": 502,
+   "name": "A_gt3_monza_U_s502"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "monza",
+   "model": "S",
+   "seed": 502,
+   "name": "A_gt3_monza_S_s502"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "monza",
+   "model": "L",
+   "seed": 502,
+   "name": "A_gt3_monza_L_s502"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "monza",
+   "model": "I",
+   "seed": 503,
+   "name": "A_gt3_monza_I_s503"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "monza",
+   "model": "U",
+   "seed": 503,
+   "name": "A_gt3_monza_U_s503"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "monza",
+   "model": "S",
+   "seed": 503,
+   "name": "A_gt3_monza_S_s503"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "monza",
+   "model": "L",
+   "seed": 503,
+   "name": "A_gt3_monza_L_s503"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "monza",
+   "model": "I",
+   "seed": 504,
+   "name": "A_gt3_monza_I_s504"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "monza",
+   "model": "U",
+   "seed": 504,
+   "name": "A_gt3_monza_U_s504"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "monza",
+   "model": "S",
+   "seed": 504,
+   "name": "A_gt3_monza_S_s504"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "monza",
+   "model": "L",
+   "seed": 504,
+   "name": "A_gt3_monza_L_s504"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "monza",
+   "model": "I",
+   "seed": 505,
+   "name": "A_gt3_monza_I_s505"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "monza",
+   "model": "U",
+   "seed": 505,
+   "name": "A_gt3_monza_U_s505"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "monza",
+   "model": "S",
+   "seed": 505,
+   "name": "A_gt3_monza_S_s505"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "monza",
+   "model": "L",
+   "seed": 505,
+   "name": "A_gt3_monza_L_s505"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "I",
+   "seed": 501,
+   "name": "A_gt3_laguna_I_s501"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "U",
+   "seed": 501,
+   "name": "A_gt3_laguna_U_s501"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "S",
+   "seed": 501,
+   "name": "A_gt3_laguna_S_s501"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "L",
+   "seed": 501,
+   "name": "A_gt3_laguna_L_s501"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "I",
+   "seed": 502,
+   "name": "A_gt3_laguna_I_s502"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "U",
+   "seed": 502,
+   "name": "A_gt3_laguna_U_s502"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "S",
+   "seed": 502,
+   "name": "A_gt3_laguna_S_s502"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "L",
+   "seed": 502,
+   "name": "A_gt3_laguna_L_s502"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "I",
+   "seed": 503,
+   "name": "A_gt3_laguna_I_s503"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "U",
+   "seed": 503,
+   "name": "A_gt3_laguna_U_s503"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "S",
+   "seed": 503,
+   "name": "A_gt3_laguna_S_s503"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "L",
+   "seed": 503,
+   "name": "A_gt3_laguna_L_s503"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "I",
+   "seed": 504,
+   "name": "A_gt3_laguna_I_s504"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "U",
+   "seed": 504,
+   "name": "A_gt3_laguna_U_s504"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "S",
+   "seed": 504,
+   "name": "A_gt3_laguna_S_s504"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "L",
+   "seed": 504,
+   "name": "A_gt3_laguna_L_s504"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "I",
+   "seed": 505,
+   "name": "A_gt3_laguna_I_s505"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "U",
+   "seed": 505,
+   "name": "A_gt3_laguna_U_s505"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "S",
+   "seed": 505,
+   "name": "A_gt3_laguna_S_s505"
+  },
+  {
+   "part": "A",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "L",
+   "seed": 505,
+   "name": "A_gt3_laguna_L_s505"
+  },
+  {
+   "part": "A",
+   "car": "tatuus2",
+   "track": "imola",
+   "model": "I",
+   "seed": 501,
+   "name": "A_tatuus2_imola_I_s501"
+  },
+  {
+   "part": "A",
+   "car": "tatuus2",
+   "track": "imola",
+   "model": "U",
+   "seed": 501,
+   "name": "A_tatuus2_imola_U_s501"
+  },
+  {
+   "part": "A",
+   "car": "tatuus2",
+   "track": "imola",
+   "model": "S",
+   "seed": 501,
+   "name": "A_tatuus2_imola_S_s501"
+  },
+  {
+   "part": "A",
+   "car": "tatuus2",
+   "track": "imola",
+   "model": "L",
+   "seed": 501,
+   "name": "A_tatuus2_imola_L_s501"
+  },
+  {
+   "part": "A",
+   "car": "tatuus2",
+   "track": "imola",
+   "model": "I",
+   "seed": 502,
+   "name": "A_tatuus2_imola_I_s502"
+  },
+  {
+   "part": "A",
+   "car": "tatuus2",
+   "track": "imola",
+   "model": "U",
+   "seed": 502,
+   "name": "A_tatuus2_imola_U_s502"
+  },
+  {
+   "part": "A",
+   "car": "tatuus2",
+   "track": "imola",
+   "model": "S",
+   "seed": 502,
+   "name": "A_tatuus2_imola_S_s502"
+  },
+  {
+   "part": "A",
+   "car": "tatuus2",
+   "track": "imola",
+   "model": "L",
+   "seed": 502,
+   "name": "A_tatuus2_imola_L_s502"
+  },
+  {
+   "part": "A",
+   "car": "tatuus2",
+   "track": "imola",
+   "model": "I",
+   "seed": 503,
+   "name": "A_tatuus2_imola_I_s503"
+  },
+  {
+   "part": "A",
+   "car": "tatuus2",
+   "track": "imola",
+   "model": "U",
+   "seed": 503,
+   "name": "A_tatuus2_imola_U_s503"
+  },
+  {
+   "part": "A",
+   "car": "tatuus2",
+   "track": "imola",
+   "model": "S",
+   "seed": 503,
+   "name": "A_tatuus2_imola_S_s503"
+  },
+  {
+   "part": "A",
+   "car": "tatuus2",
+   "track": "imola",
+   "model": "L",
+   "seed": 503,
+   "name": "A_tatuus2_imola_L_s503"
+  },
+  {
+   "part": "A",
+   "car": "tatuus2",
+   "track": "imola",
+   "model": "I",
+   "seed": 504,
+   "name": "A_tatuus2_imola_I_s504"
+  },
+  {
+   "part": "A",
+   "car": "tatuus2",
+   "track": "imola",
+   "model": "U",
+   "seed": 504,
+   "name": "A_tatuus2_imola_U_s504"
+  },
+  {
+   "part": "A",
+   "car": "tatuus2",
+   "track": "imola",
+   "model": "S",
+   "seed": 504,
+   "name": "A_tatuus2_imola_S_s504"
+  },
+  {
+   "part": "A",
+   "car": "tatuus2",
+   "track": "imola",
+   "model": "L",
+   "seed": 504,
+   "name": "A_tatuus2_imola_L_s504"
+  },
+  {
+   "part": "A",
+   "car": "tatuus2",
+   "track": "imola",
+   "model": "I",
+   "seed": 505,
+   "name": "A_tatuus2_imola_I_s505"
+  },
+  {
+   "part": "A",
+   "car": "tatuus2",
+   "track": "imola",
+   "model": "U",
+   "seed": 505,
+   "name": "A_tatuus2_imola_U_s505"
+  },
+  {
+   "part": "A",
+   "car": "tatuus2",
+   "track": "imola",
+   "model": "S",
+   "seed": 505,
+   "name": "A_tatuus2_imola_S_s505"
+  },
+  {
+   "part": "A",
+   "car": "tatuus2",
+   "track": "imola",
+   "model": "L",
+   "seed": 505,
+   "name": "A_tatuus2_imola_L_s505"
+  },
+  {
+   "part": "A",
+   "car": "miata",
+   "track": "silverstone",
+   "model": "I",
+   "seed": 501,
+   "name": "A_miata_silverstone_I_s501"
+  },
+  {
+   "part": "A",
+   "car": "miata",
+   "track": "silverstone",
+   "model": "U",
+   "seed": 501,
+   "name": "A_miata_silverstone_U_s501"
+  },
+  {
+   "part": "A",
+   "car": "miata",
+   "track": "silverstone",
+   "model": "S",
+   "seed": 501,
+   "name": "A_miata_silverstone_S_s501"
+  },
+  {
+   "part": "A",
+   "car": "miata",
+   "track": "silverstone",
+   "model": "L",
+   "seed": 501,
+   "name": "A_miata_silverstone_L_s501"
+  },
+  {
+   "part": "A",
+   "car": "miata",
+   "track": "silverstone",
+   "model": "I",
+   "seed": 502,
+   "name": "A_miata_silverstone_I_s502"
+  },
+  {
+   "part": "A",
+   "car": "miata",
+   "track": "silverstone",
+   "model": "U",
+   "seed": 502,
+   "name": "A_miata_silverstone_U_s502"
+  },
+  {
+   "part": "A",
+   "car": "miata",
+   "track": "silverstone",
+   "model": "S",
+   "seed": 502,
+   "name": "A_miata_silverstone_S_s502"
+  },
+  {
+   "part": "A",
+   "car": "miata",
+   "track": "silverstone",
+   "model": "L",
+   "seed": 502,
+   "name": "A_miata_silverstone_L_s502"
+  },
+  {
+   "part": "A",
+   "car": "miata",
+   "track": "silverstone",
+   "model": "I",
+   "seed": 503,
+   "name": "A_miata_silverstone_I_s503"
+  },
+  {
+   "part": "A",
+   "car": "miata",
+   "track": "silverstone",
+   "model": "U",
+   "seed": 503,
+   "name": "A_miata_silverstone_U_s503"
+  },
+  {
+   "part": "A",
+   "car": "miata",
+   "track": "silverstone",
+   "model": "S",
+   "seed": 503,
+   "name": "A_miata_silverstone_S_s503"
+  },
+  {
+   "part": "A",
+   "car": "miata",
+   "track": "silverstone",
+   "model": "L",
+   "seed": 503,
+   "name": "A_miata_silverstone_L_s503"
+  },
+  {
+   "part": "A",
+   "car": "miata",
+   "track": "silverstone",
+   "model": "I",
+   "seed": 504,
+   "name": "A_miata_silverstone_I_s504"
+  },
+  {
+   "part": "A",
+   "car": "miata",
+   "track": "silverstone",
+   "model": "U",
+   "seed": 504,
+   "name": "A_miata_silverstone_U_s504"
+  },
+  {
+   "part": "A",
+   "car": "miata",
+   "track": "silverstone",
+   "model": "S",
+   "seed": 504,
+   "name": "A_miata_silverstone_S_s504"
+  },
+  {
+   "part": "A",
+   "car": "miata",
+   "track": "silverstone",
+   "model": "L",
+   "seed": 504,
+   "name": "A_miata_silverstone_L_s504"
+  },
+  {
+   "part": "A",
+   "car": "miata",
+   "track": "silverstone",
+   "model": "I",
+   "seed": 505,
+   "name": "A_miata_silverstone_I_s505"
+  },
+  {
+   "part": "A",
+   "car": "miata",
+   "track": "silverstone",
+   "model": "U",
+   "seed": 505,
+   "name": "A_miata_silverstone_U_s505"
+  },
+  {
+   "part": "A",
+   "car": "miata",
+   "track": "silverstone",
+   "model": "S",
+   "seed": 505,
+   "name": "A_miata_silverstone_S_s505"
+  },
+  {
+   "part": "A",
+   "car": "miata",
+   "track": "silverstone",
+   "model": "L",
+   "seed": 505,
+   "name": "A_miata_silverstone_L_s505"
+  },
+  {
+   "part": "C",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "F",
+   "seed": 501,
+   "name": "C_gt3_laguna_F_s501"
+  },
+  {
+   "part": "C",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "FG",
+   "seed": 501,
+   "name": "C_gt3_laguna_FG_s501"
+  },
+  {
+   "part": "C",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "FL",
+   "seed": 501,
+   "name": "C_gt3_laguna_FL_s501"
+  },
+  {
+   "part": "C",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "F",
+   "seed": 502,
+   "name": "C_gt3_laguna_F_s502"
+  },
+  {
+   "part": "C",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "FG",
+   "seed": 502,
+   "name": "C_gt3_laguna_FG_s502"
+  },
+  {
+   "part": "C",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "FL",
+   "seed": 502,
+   "name": "C_gt3_laguna_FL_s502"
+  },
+  {
+   "part": "C",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "F",
+   "seed": 503,
+   "name": "C_gt3_laguna_F_s503"
+  },
+  {
+   "part": "C",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "FG",
+   "seed": 503,
+   "name": "C_gt3_laguna_FG_s503"
+  },
+  {
+   "part": "C",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "FL",
+   "seed": 503,
+   "name": "C_gt3_laguna_FL_s503"
+  },
+  {
+   "part": "C",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "F",
+   "seed": 504,
+   "name": "C_gt3_laguna_F_s504"
+  },
+  {
+   "part": "C",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "FG",
+   "seed": 504,
+   "name": "C_gt3_laguna_FG_s504"
+  },
+  {
+   "part": "C",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "FL",
+   "seed": 504,
+   "name": "C_gt3_laguna_FL_s504"
+  },
+  {
+   "part": "C",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "F",
+   "seed": 505,
+   "name": "C_gt3_laguna_F_s505"
+  },
+  {
+   "part": "C",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "FG",
+   "seed": 505,
+   "name": "C_gt3_laguna_FG_s505"
+  },
+  {
+   "part": "C",
+   "car": "gt3",
+   "track": "laguna",
+   "model": "FL",
+   "seed": 505,
+   "name": "C_gt3_laguna_FL_s505"
+  },
+  {
+   "part": "B",
+   "car": "gt3",
+   "track": "mugello",
+   "model": "I",
+   "seed": 601,
+   "name": "B_gt3_mugello_I_s601"
+  },
+  {
+   "part": "B",
+   "car": "gt3",
+   "track": "mugello",
+   "model": "I",
+   "seed": 602,
+   "name": "B_gt3_mugello_I_s602"
+  },
+  {
+   "part": "B",
+   "car": "gt3",
+   "track": "mugello",
+   "model": "I",
+   "seed": 603,
+   "name": "B_gt3_mugello_I_s603"
+  },
+  {
+   "part": "B",
+   "car": "gt3",
+   "track": "spa",
+   "model": "I",
+   "seed": 601,
+   "name": "B_gt3_spa_I_s601"
+  },
+  {
+   "part": "B",
+   "car": "gt3",
+   "track": "spa",
+   "model": "I",
+   "seed": 602,
+   "name": "B_gt3_spa_I_s602"
+  },
+  {
+   "part": "B",
+   "car": "gt3",
+   "track": "spa",
+   "model": "I",
+   "seed": 603,
+   "name": "B_gt3_spa_I_s603"
+  },
+  {
+   "part": "B",
+   "car": "miata",
+   "track": "mugello",
+   "model": "I",
+   "seed": 601,
+   "name": "B_miata_mugello_I_s601"
+  },
+  {
+   "part": "B",
+   "car": "miata",
+   "track": "mugello",
+   "model": "I",
+   "seed": 602,
+   "name": "B_miata_mugello_I_s602"
+  },
+  {
+   "part": "B",
+   "car": "miata",
+   "track": "mugello",
+   "model": "I",
+   "seed": 603,
+   "name": "B_miata_mugello_I_s603"
+  },
+  {
+   "part": "B",
+   "car": "miata",
+   "track": "spa",
+   "model": "I",
+   "seed": 601,
+   "name": "B_miata_spa_I_s601"
+  },
+  {
+   "part": "B",
+   "car": "miata",
+   "track": "spa",
+   "model": "I",
+   "seed": 602,
+   "name": "B_miata_spa_I_s602"
+  },
+  {
+   "part": "B",
+   "car": "miata",
+   "track": "spa",
+   "model": "I",
+   "seed": 603,
+   "name": "B_miata_spa_I_s603"
+  },
+  {
+   "part": "B",
+   "car": "tatuus2",
+   "track": "mugello",
+   "model": "I",
+   "seed": 601,
+   "name": "B_tatuus2_mugello_I_s601"
+  },
+  {
+   "part": "B",
+   "car": "tatuus2",
+   "track": "mugello",
+   "model": "I",
+   "seed": 602,
+   "name": "B_tatuus2_mugello_I_s602"
+  },
+  {
+   "part": "B",
+   "car": "tatuus2",
+   "track": "mugello",
+   "model": "I",
+   "seed": 603,
+   "name": "B_tatuus2_mugello_I_s603"
+  },
+  {
+   "part": "B",
+   "car": "tatuus2",
+   "track": "spa",
+   "model": "I",
+   "seed": 601,
+   "name": "B_tatuus2_spa_I_s601"
+  },
+  {
+   "part": "B",
+   "car": "tatuus2",
+   "track": "spa",
+   "model": "I",
+   "seed": 602,
+   "name": "B_tatuus2_spa_I_s602"
+  },
+  {
+   "part": "B",
+   "car": "tatuus2",
+   "track": "spa",
+   "model": "I",
+   "seed": 603,
+   "name": "B_tatuus2_spa_I_s603"
+  },
+  {
+   "part": "B",
+   "car": "bmw1m",
+   "track": "mugello",
+   "model": "I",
+   "seed": 601,
+   "name": "B_bmw1m_mugello_I_s601"
+  },
+  {
+   "part": "B",
+   "car": "bmw1m",
+   "track": "mugello",
+   "model": "I",
+   "seed": 602,
+   "name": "B_bmw1m_mugello_I_s602"
+  },
+  {
+   "part": "B",
+   "car": "bmw1m",
+   "track": "mugello",
+   "model": "I",
+   "seed": 603,
+   "name": "B_bmw1m_mugello_I_s603"
+  },
+  {
+   "part": "B",
+   "car": "bmw1m",
+   "track": "spa",
+   "model": "I",
+   "seed": 601,
+   "name": "B_bmw1m_spa_I_s601"
+  },
+  {
+   "part": "B",
+   "car": "bmw1m",
+   "track": "spa",
+   "model": "I",
+   "seed": 602,
+   "name": "B_bmw1m_spa_I_s602"
+  },
+  {
+   "part": "B",
+   "car": "bmw1m",
+   "track": "spa",
+   "model": "I",
+   "seed": 603,
+   "name": "B_bmw1m_spa_I_s603"
+  },
+  {
+   "part": "B",
+   "car": "bmw1m",
+   "track": "monza",
+   "model": "I",
+   "seed": 601,
+   "name": "B_bmw1m_monza_I_s601"
+  },
+  {
+   "part": "B",
+   "car": "bmw1m",
+   "track": "monza",
+   "model": "I",
+   "seed": 602,
+   "name": "B_bmw1m_monza_I_s602"
+  },
+  {
+   "part": "B",
+   "car": "bmw1m",
+   "track": "monza",
+   "model": "I",
+   "seed": 603,
+   "name": "B_bmw1m_monza_I_s603"
+  },
+  {
+   "part": "B",
+   "car": "bmw1m",
+   "track": "silverstone",
+   "model": "I",
+   "seed": 601,
+   "name": "B_bmw1m_silverstone_I_s601"
+  },
+  {
+   "part": "B",
+   "car": "bmw1m",
+   "track": "silverstone",
+   "model": "I",
+   "seed": 602,
+   "name": "B_bmw1m_silverstone_I_s602"
+  },
+  {
+   "part": "B",
+   "car": "bmw1m",
+   "track": "silverstone",
+   "model": "I",
+   "seed": 603,
+   "name": "B_bmw1m_silverstone_I_s603"
+  }
+ ],
+ "drive_order": [
+  "A_gt3_monza_S_s501",
+  "A_gt3_monza_U_s501",
+  "A_gt3_monza_I_s501",
+  "A_gt3_monza_L_s501",
+  "A_gt3_monza_I_s502",
+  "A_gt3_monza_S_s502",
+  "A_gt3_monza_L_s502",
+  "A_gt3_monza_U_s502",
+  "A_gt3_monza_L_s503",
+  "A_gt3_monza_U_s503",
+  "A_gt3_monza_I_s503",
+  "A_gt3_monza_S_s503",
+  "A_gt3_monza_S_s504",
+  "A_gt3_monza_I_s504",
+  "A_gt3_monza_L_s504",
+  "A_gt3_monza_U_s504",
+  "A_gt3_monza_I_s505",
+  "A_gt3_monza_L_s505",
+  "A_gt3_monza_S_s505",
+  "A_gt3_monza_U_s505",
+  "A_gt3_laguna_S_s501",
+  "A_gt3_laguna_L_s501",
+  "C_gt3_laguna_F_s501",
+  "C_gt3_laguna_FG_s501",
+  "A_gt3_laguna_I_s501",
+  "C_gt3_laguna_FL_s501",
+  "A_gt3_laguna_U_s501",
+  "C_gt3_laguna_FG_s502",
+  "C_gt3_laguna_FL_s502",
+  "C_gt3_laguna_F_s502",
+  "A_gt3_laguna_U_s502",
+  "A_gt3_laguna_S_s502",
+  "A_gt3_laguna_I_s502",
+  "A_gt3_laguna_L_s502",
+  "A_gt3_laguna_U_s503",
+  "A_gt3_laguna_S_s503",
+  "A_gt3_laguna_L_s503",
+  "C_gt3_laguna_FG_s503",
+  "C_gt3_laguna_F_s503",
+  "A_gt3_laguna_I_s503",
+  "C_gt3_laguna_FL_s503",
+  "A_gt3_laguna_S_s504",
+  "C_gt3_laguna_F_s504",
+  "C_gt3_laguna_FG_s504",
+  "A_gt3_laguna_L_s504",
+  "A_gt3_laguna_U_s504",
+  "C_gt3_laguna_FL_s504",
+  "A_gt3_laguna_I_s504",
+  "C_gt3_laguna_F_s505",
+  "C_gt3_laguna_FL_s505",
+  "A_gt3_laguna_L_s505",
+  "A_gt3_laguna_I_s505",
+  "A_gt3_laguna_S_s505",
+  "A_gt3_laguna_U_s505",
+  "C_gt3_laguna_FG_s505",
+  "A_tatuus2_imola_S_s501",
+  "A_tatuus2_imola_I_s501",
+  "A_tatuus2_imola_U_s501",
+  "A_tatuus2_imola_L_s501",
+  "A_tatuus2_imola_S_s502",
+  "A_tatuus2_imola_I_s502",
+  "A_tatuus2_imola_U_s502",
+  "A_tatuus2_imola_L_s502",
+  "A_tatuus2_imola_L_s503",
+  "A_tatuus2_imola_S_s503",
+  "A_tatuus2_imola_U_s503",
+  "A_tatuus2_imola_I_s503",
+  "A_tatuus2_imola_S_s504",
+  "A_tatuus2_imola_L_s504",
+  "A_tatuus2_imola_U_s504",
+  "A_tatuus2_imola_I_s504",
+  "A_tatuus2_imola_U_s505",
+  "A_tatuus2_imola_L_s505",
+  "A_tatuus2_imola_I_s505",
+  "A_tatuus2_imola_S_s505",
+  "A_miata_silverstone_L_s501",
+  "A_miata_silverstone_U_s501",
+  "A_miata_silverstone_I_s501",
+  "A_miata_silverstone_S_s501",
+  "A_miata_silverstone_I_s502",
+  "A_miata_silverstone_S_s502",
+  "A_miata_silverstone_L_s502",
+  "A_miata_silverstone_U_s502",
+  "A_miata_silverstone_S_s503",
+  "A_miata_silverstone_U_s503",
+  "A_miata_silverstone_L_s503",
+  "A_miata_silverstone_I_s503",
+  "A_miata_silverstone_I_s504",
+  "A_miata_silverstone_S_s504",
+  "A_miata_silverstone_U_s504",
+  "A_miata_silverstone_L_s504",
+  "A_miata_silverstone_U_s505",
+  "A_miata_silverstone_I_s505",
+  "A_miata_silverstone_L_s505",
+  "A_miata_silverstone_S_s505",
+  "B_gt3_mugello_I_s601",
+  "B_gt3_mugello_I_s602",
+  "B_gt3_mugello_I_s603",
+  "B_gt3_spa_I_s601",
+  "B_gt3_spa_I_s602",
+  "B_gt3_spa_I_s603",
+  "B_miata_mugello_I_s601",
+  "B_miata_mugello_I_s602",
+  "B_miata_mugello_I_s603",
+  "B_miata_spa_I_s601",
+  "B_miata_spa_I_s602",
+  "B_miata_spa_I_s603",
+  "B_tatuus2_mugello_I_s601",
+  "B_tatuus2_mugello_I_s602",
+  "B_tatuus2_mugello_I_s603",
+  "B_tatuus2_spa_I_s601",
+  "B_tatuus2_spa_I_s602",
+  "B_tatuus2_spa_I_s603",
+  "B_bmw1m_mugello_I_s601",
+  "B_bmw1m_mugello_I_s602",
+  "B_bmw1m_mugello_I_s603",
+  "B_bmw1m_spa_I_s601",
+  "B_bmw1m_spa_I_s602",
+  "B_bmw1m_spa_I_s603",
+  "B_bmw1m_monza_I_s601",
+  "B_bmw1m_monza_I_s602",
+  "B_bmw1m_monza_I_s603",
+  "B_bmw1m_silverstone_I_s601",
+  "B_bmw1m_silverstone_I_s602",
+  "B_bmw1m_silverstone_I_s603"
+ ],
+ "cars": {
+  "gt3": {
+   "ac": "bmw_z4_gt3",
+   "module": "",
+   "I": "TRFC_data\\ac270\\cwm286\\C2LFm286_params.json",
+   "rpm": [
+    8490,
+    4030
+   ]
+  },
+  "miata": {
+   "ac": "ks_mazda_miata",
+   "module": "car_miata_ac323",
+   "I": "TRFC_data\\ac270\\cwm323\\joint_v2\\params.json",
+   "rpm": [
+    7140,
+    3510
+   ]
+  },
+  "tatuus2": {
+   "ac": "tatuusfa1",
+   "module": "car_tatuus_ac323_v2",
+   "I": "TRFC_data\\ac270\\cwm323\\tatuus_joint_v3\\params.json",
+   "rpm": [
+    6290,
+    4515
+   ]
+  },
+  "bmw1m": {
+   "ac": "bmw_1m",
+   "module": "car_bmw1m_ac332",
+   "I": "TRFC_data\\ac270\\cwm332\\bmw1m_joint\\params.json",
+   "rpm": null
+  }
+ },
+ "tracks": {
+  "monza": {
+   "ac": "monza",
+   "cfg": "",
+   "gym": "monza",
+   "height": "TRFC_data\\ac270\\cwm323\\height_monza_v1.npz",
+   "widen": "TRFC_data\\ac270\\cwm323\\widen_zero_monza.npz"
+  },
+  "silverstone": {
+   "ac": "ks_silverstone",
+   "cfg": "gp",
+   "gym": "ks_silverstone-gp",
+   "height": "TRFC_data\\ac270\\cwm323\\height_silverstone_v1.npz",
+   "widen": "TRFC_data\\ac270\\cwm323\\widen_zero_silverstone.npz"
+  },
+  "imola": {
+   "ac": "imola",
+   "cfg": "",
+   "gym": "imola",
+   "height": "TRFC_data\\ac270\\cwm323\\height_imola_v1.npz",
+   "widen": "TRFC_data\\ac270\\cwm323\\widen_zero_imola.npz"
+  },
+  "laguna": {
+   "ac": "ks_laguna_seca",
+   "cfg": "",
+   "gym": "ks_laguna_seca",
+   "height": "TRFC_data\\ac270\\cwm323\\height_laguna_v1.npz",
+   "widen": "TRFC_data\\ac270\\cwm323\\widen_zero_laguna.npz"
+  },
+  "mugello": {
+   "ac": "mugello",
+   "cfg": "",
+   "gym": "mugello",
+   "height": "TRFC_data\\ac270\\cwm332\\height_mugello_v1.npz",
+   "widen": "TRFC_data\\ac270\\cwm332\\widen_zero_mugello.npz"
+  },
+  "spa": {
+   "ac": "spa",
+   "cfg": "",
+   "gym": "spa",
+   "height": "TRFC_data\\ac270\\cwm332\\height_spa_v1.npz",
+   "widen": "TRFC_data\\ac270\\cwm332\\widen_zero_spa.npz"
+  }
+ }
+}

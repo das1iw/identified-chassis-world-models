@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "source_sha256": "2a0571cfb4b98616aa7468beadade2c93b9e9af124257563c927990f6c658690",
+  "source_pins": {
+    "TRFC_data\\ac270\\cwm355\\acruns\\WK_gt3_mugello_s601\\laps\\20261203_015824.485_states.parquet": "a89288e920e3d8b96409f4d8ac02be524efd1c343d64e81b7d631e6d37df8de0",
+    "TRFC_data\\ac270\\cwm355\\acruns\\WK_gt3_mugello_s601\\laps\\20261203_020022.757_states.parquet": "20663e44b2abb6000fd811366cb0a2265a2f1e528284fa624661332fb7b747ee",
+    "TRFC_data\\ac270\\cwm355\\acruns\\WK_gt3_mugello_s601\\laps\\20261203_020221.039_states.parquet": "5a30bfc2490ab155324328c14f8eb81b38df5f76db3e7fde9b0e4cd99cfedd2a",
+    "TRFC_data\\ac270\\cwm355\\acruns\\WK_gt3_mugello_s601\\laps\\20261203_020419.446_states.parquet": "a803081534cec736988d16dc4cc1294973021d8ae97b7a679da239853952e6c7",
+    "TRFC_data\\ac270\\cwm355\\acruns\\WK_gt3_mugello_s601\\laps\\20261203_020617.867_states.parquet": "34d056abf6c97cb12778fa948df5cd01c03f9f270de36851a065d6a7550848cb"
+  },
+  "guards": [
+    "initial-partial-excluded",
+    "clean-lap-kept",
+    "identical-consecutive-value-unresolved",
+    "off-track-rejected",
+    "invalidated-rejected",
+    "lagging-timer-read-after-update",
+    "late-update-not-reused-by-next-crossing",
+    "leading-timer-read-before-counter",
+    "unchanged-timer-unresolved",
+    "truncated-trace-unresolved",
+    "elapsed-time-agreement-kept",
+    "elapsed-time-disagreement-unresolved"
+  ],
+  "episodes": [
+    {
+      "path": "TRFC_data\\ac270\\cwm355\\acruns\\WK_gt3_mugello_s601\\laps\\20261203_015824.485_states.parquet",
+      "recorded_rows": 1847,
+      "crossings": [],
+      "observed_wall_span_s": 74.06153870001435,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm355\\acruns\\WK_gt3_mugello_s601\\laps\\20261203_020022.757_states.parquet",
+      "recorded_rows": 2907,
+      "crossings": [],
+      "observed_wall_span_s": 116.7085223000031,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm355\\acruns\\WK_gt3_mugello_s601\\laps\\20261203_020221.039_states.parquet",
+      "recorded_rows": 2909,
+      "crossings": [],
+      "observed_wall_span_s": 116.6727817999199,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm355\\acruns\\WK_gt3_mugello_s601\\laps\\20261203_020419.446_states.parquet",
+      "recorded_rows": 2913,
+      "crossings": [],
+      "observed_wall_span_s": 116.79703159991186,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm355\\acruns\\WK_gt3_mugello_s601\\laps\\20261203_020617.867_states.parquet",
+      "recorded_rows": 2911,
+      "crossings": [],
+      "observed_wall_span_s": 116.80497800000012,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    }
+  ],
+  "summary": {
+    "episodes": 5,
+    "recorded_rows": 13487,
+    "recorded_eligible_flying_laps": 0,
+    "lap_times_s": [],
+    "v1_readings_s": [],
+    "timer_lag_rows": [],
+    "elapsed_wall_s": [],
+    "max_abs_timer_minus_elapsed_s": null,
+    "best_recorded_eligible_lap_s": null,
+    "missing_server_steps": 0,
+    "unresolved_crossings": [],
+    "best_lap_register_last_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "settings": {
+    "max_lag": 10,
+    "tol_s": 0.1
+  },
+  "scope": "recorded telemetry checks at sampled instants, no between-sample containment guarantee; every episode first crossing excluded as partial; no resets joined; lap time = the crossing's own iLastTime change (each change used once) within max_lag rows, corroborated by the wall-clock interval between crossings within tol_s; not fresh confirmation"
+}

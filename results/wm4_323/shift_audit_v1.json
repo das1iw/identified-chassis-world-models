@@ -1,0 +1,302 @@
+{
+ "tatuus": {
+  "files": 45,
+  "used": 45,
+  "rpm_up_model": 6290.0,
+  "rpm_dn_model": 4515.0,
+  "ratio": {
+   "2": 9.979931200767357,
+   "3": 6.026013012992038,
+   "4": 4.841557894125816,
+   "5": 4.001701261444767,
+   "6": 3.411140817574453,
+   "7": 2.8523235827252154
+  },
+  "model_hunting": {
+   "2": {
+    "landing_rpm": 3798,
+    "rpm_dn": 4515.0,
+    "hunts": true,
+    "trap_speed_ratio": 0.604
+   },
+   "3": {
+    "landing_rpm": 5054,
+    "rpm_dn": 4515.0,
+    "hunts": false,
+    "trap_speed_ratio": 0.803
+   },
+   "4": {
+    "landing_rpm": 5199,
+    "rpm_dn": 4515.0,
+    "hunts": false,
+    "trap_speed_ratio": 0.827
+   },
+   "5": {
+    "landing_rpm": 5362,
+    "rpm_dn": 4515.0,
+    "hunts": false,
+    "trap_speed_ratio": 0.852
+   },
+   "6": {
+    "landing_rpm": 5260,
+    "rpm_dn": 4515.0,
+    "hunts": false,
+    "trap_speed_ratio": 0.836
+   }
+  },
+  "game_up": {
+   "2": {
+    "n": 42,
+    "rpm_before_p50": 6279.0,
+    "rpm_before_p05": 6230.0,
+    "rpm_after_p50": 5000.0
+   },
+   "3": {
+    "n": 122,
+    "rpm_before_p50": 6278.0,
+    "rpm_before_p05": 6141.0,
+    "rpm_after_p50": 4906.0
+   },
+   "4": {
+    "n": 139,
+    "rpm_before_p50": 6284.0,
+    "rpm_before_p05": 6211.0,
+    "rpm_after_p50": 5060.0
+   },
+   "5": {
+    "n": 151,
+    "rpm_before_p50": 6292.0,
+    "rpm_before_p05": 6262.0,
+    "rpm_after_p50": 5227.0
+   },
+   "6": {
+    "n": 106,
+    "rpm_before_p50": 6292.0,
+    "rpm_before_p05": 6270.0,
+    "rpm_after_p50": 5143.0
+   }
+  },
+  "game_dn": {
+   "3": {
+    "n": 5,
+    "rpm_before_p50": 3059.0,
+    "rpm_before_p95": 3205.0,
+    "rpm_after_p50": 3134.0
+   },
+   "4": {
+    "n": 101,
+    "rpm_before_p50": 4515.0,
+    "rpm_before_p95": 4565.0,
+    "rpm_after_p50": 5306.0
+   },
+   "5": {
+    "n": 119,
+    "rpm_before_p50": 4518.0,
+    "rpm_before_p95": 4563.0,
+    "rpm_after_p50": 5056.0
+   },
+   "6": {
+    "n": 143,
+    "rpm_before_p50": 4528.0,
+    "rpm_before_p95": 4581.0,
+    "rpm_after_p50": 4839.0
+   },
+   "7": {
+    "n": 102,
+    "rpm_before_p50": 4518.0,
+    "rpm_before_p95": 4574.0,
+    "rpm_after_p50": 4912.0
+   }
+  }
+ },
+ "miata": {
+  "files": 5,
+  "used": 5,
+  "rpm_up_model": 7140.0,
+  "rpm_dn_model": 3510.0,
+  "ratio": {
+   "2": 13.22274938111524,
+   "3": 7.746077011402074,
+   "4": 5.454806125847939,
+   "5": 4.10046397347079,
+   "6": 3.34,
+   "7": 3.34
+  },
+  "model_hunting": {
+   "2": {
+    "landing_rpm": 4183,
+    "rpm_dn": 3510.0,
+    "hunts": false,
+    "trap_speed_ratio": 0.586
+   },
+   "3": {
+    "landing_rpm": 5028,
+    "rpm_dn": 3510.0,
+    "hunts": false,
+    "trap_speed_ratio": 0.704
+   },
+   "4": {
+    "landing_rpm": 5367,
+    "rpm_dn": 3510.0,
+    "hunts": false,
+    "trap_speed_ratio": 0.752
+   },
+   "5": {
+    "landing_rpm": 5816,
+    "rpm_dn": 3510.0,
+    "hunts": false,
+    "trap_speed_ratio": 0.815
+   },
+   "6": {
+    "landing_rpm": 7140,
+    "rpm_dn": 3510.0,
+    "hunts": false,
+    "trap_speed_ratio": 1.0
+   }
+  },
+  "game_up": {
+   "2": {
+    "n": 5,
+    "rpm_before_p50": 7132.0,
+    "rpm_before_p05": 7103.0,
+    "rpm_after_p50": 4386.0
+   },
+   "3": {
+    "n": 53,
+    "rpm_before_p50": 7140.0,
+    "rpm_before_p05": 7126.0,
+    "rpm_after_p50": 5071.0
+   },
+   "4": {
+    "n": 52,
+    "rpm_before_p50": 7146.0,
+    "rpm_before_p05": 7136.0,
+    "rpm_after_p50": 5353.0
+   }
+  },
+  "game_dn": {
+   "4": {
+    "n": 48,
+    "rpm_before_p50": 3507.0,
+    "rpm_before_p95": 3531.0,
+    "rpm_after_p50": 4125.0
+   },
+   "5": {
+    "n": 50,
+    "rpm_before_p50": 3516.0,
+    "rpm_before_p95": 3536.0,
+    "rpm_after_p50": 4310.0
+   }
+  }
+ },
+ "gt3": {
+  "files": 12,
+  "used": 12,
+  "rpm_up_model": 8490.0,
+  "rpm_dn_model": 4030.0,
+  "ratio": {
+   "2": 11.691,
+   "3": 9.018,
+   "4": 6.855,
+   "5": 5.403,
+   "6": 4.642,
+   "7": 3.858
+  },
+  "model_hunting": {
+   "2": {
+    "landing_rpm": 6549,
+    "rpm_dn": 4030.0,
+    "hunts": false,
+    "trap_speed_ratio": 0.771
+   },
+   "3": {
+    "landing_rpm": 6454,
+    "rpm_dn": 4030.0,
+    "hunts": false,
+    "trap_speed_ratio": 0.76
+   },
+   "4": {
+    "landing_rpm": 6692,
+    "rpm_dn": 4030.0,
+    "hunts": false,
+    "trap_speed_ratio": 0.788
+   },
+   "5": {
+    "landing_rpm": 7294,
+    "rpm_dn": 4030.0,
+    "hunts": false,
+    "trap_speed_ratio": 0.859
+   },
+   "6": {
+    "landing_rpm": 7056,
+    "rpm_dn": 4030.0,
+    "hunts": false,
+    "trap_speed_ratio": 0.831
+   }
+  },
+  "game_up": {
+   "2": {
+    "n": 13,
+    "rpm_before_p50": 8466.0,
+    "rpm_before_p05": 8419.0,
+    "rpm_after_p50": 6925.0
+   },
+   "3": {
+    "n": 57,
+    "rpm_before_p50": 8473.0,
+    "rpm_before_p05": 8434.0,
+    "rpm_after_p50": 6518.0
+   },
+   "4": {
+    "n": 135,
+    "rpm_before_p50": 8487.0,
+    "rpm_before_p05": 8468.0,
+    "rpm_after_p50": 6709.0
+   },
+   "5": {
+    "n": 111,
+    "rpm_before_p50": 8491.0,
+    "rpm_before_p05": 8462.0,
+    "rpm_after_p50": 7279.0
+   },
+   "6": {
+    "n": 89,
+    "rpm_before_p50": 8495.0,
+    "rpm_before_p05": 8461.0,
+    "rpm_after_p50": 7035.0
+   }
+  },
+  "game_dn": {
+   "3": {
+    "n": 2,
+    "rpm_before_p50": 2628.0,
+    "rpm_before_p95": 2629.0,
+    "rpm_after_p50": 4135.0
+   },
+   "4": {
+    "n": 46,
+    "rpm_before_p50": 4008.0,
+    "rpm_before_p95": 4031.0,
+    "rpm_after_p50": 5086.0
+   },
+   "5": {
+    "n": 124,
+    "rpm_before_p50": 4017.0,
+    "rpm_before_p95": 4064.0,
+    "rpm_after_p50": 4831.0
+   },
+   "6": {
+    "n": 104,
+    "rpm_before_p50": 4021.0,
+    "rpm_before_p95": 4061.0,
+    "rpm_after_p50": 4338.0
+   },
+   "7": {
+    "n": 89,
+    "rpm_before_p50": 4009.0,
+    "rpm_before_p95": 4042.0,
+    "rpm_after_p50": 4646.0
+   }
+  }
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "name": "miata_silverstone_s701_h6.00",
+ "checkpoint": "TRFC_data\\ac270\\client_v1\\outputs\\20261126_083855.543\\model\\checkpoints\\step_00540000",
+ "episodes": [
+  {
+   "episode": 0,
+   "exit": 0,
+   "work_dir": "TRFC_data\\ac270\\client_v1\\outputs\\20261126_154137.225",
+   "rows": 15002,
+   "crossings": 3,
+   "lapcount_increases": 2,
+   "laps": [
+    {
+     "clock_s": 185.909,
+     "timer_s": 390.382,
+     "flag": true,
+     "driven_m": 5804.0,
+     "tyres_out_max": 2
+    },
+    {
+     "clock_s": 186.026,
+     "timer_s": 186.026,
+     "flag": false,
+     "driven_m": 5804.0,
+     "tyres_out_max": 2
+    }
+   ],
+   "driven_m": 18682.9,
+   "ended_off_track": false,
+   "tyres_out_last": 0,
+   "first_lapdist_m": 3855.809211746673,
+   "last_lapdist_m": 5131.472628628981,
+   "packet_gaps": 0,
+   "file": "TRFC_data\\ac270\\client_v1\\outputs\\20261126_154137.225\\laps\\20261126_155143.630_states.parquet"
+  },
+  {
+   "episode": 1,
+   "exit": 0,
+   "work_dir": "TRFC_data\\ac270\\client_v1\\outputs\\20261126_155153.234",
+   "rows": 15002,
+   "crossings": 4,
+   "lapcount_increases": 3,
+   "laps": [
+    {
+     "clock_s": 185.742,
+     "timer_s": 384.384,
+     "flag": true,
+     "driven_m": 5804.0,
+     "tyres_out_max": 2
+    },
+    {
+     "clock_s": 188.673,
+     "timer_s": 188.675,
+     "flag": false,
+     "driven_m": 5804.0,
+     "tyres_out_max": 2
+    },
+    {
+     "clock_s": 187.924,
+     "timer_s": 187.923,
+     "flag": false,
+     "driven_m": 5804.0,
+     "tyres_out_max": 2
+    }
+   ],
+   "driven_m": 18458.2,
+   "ended_off_track": false,
+   "tyres_out_last": 0,
+   "first_lapdist_m": 5312.6368412183365,
+   "last_lapdist_m": 560.9793004676612,
+   "packet_gaps": 0,
+   "file": "TRFC_data\\ac270\\client_v1\\outputs\\20261126_155153.234\\laps\\20261126_160158.784_states.parquet"
+  }
+ ],
+ "flying_laps_s": [
+  185.909,
+  186.026,
+  185.742,
+  188.673,
+  187.924
+ ],
+ "completed": true,
+ "clean": true,
+ "best_s": 185.742,
+ "median_s": 186.026,
+ "resets": 1,
+ "flags": 2
+}

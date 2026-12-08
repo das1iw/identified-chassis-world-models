@@ -1,0 +1,64 @@
+{
+ "car": "ks_mazda_miata",
+ "track": "monza",
+ "config_track": "",
+ "ai_level": 100,
+ "skin": "00_classic_red",
+ "backup": "TRFC_data\\ac270\\cfg_backups\\20261103_095452_cwm323_ai",
+ "started": "2026-11-03 09:54:52",
+ "closed_clean": true,
+ "session": {
+  "type": 3,
+  "lapstotal": [
+   0,
+   5
+  ],
+  "bestLaps": [
+   {
+    "car": 1,
+    "time": 160536,
+    "lap": 1
+   }
+  ]
+ },
+ "laps": [
+  {
+   "car": 1,
+   "lap": 0,
+   "time_ms": 161939,
+   "cuts": 0
+  },
+  {
+   "car": 1,
+   "lap": 1,
+   "time_ms": 160536,
+   "cuts": 0
+  },
+  {
+   "car": 1,
+   "lap": 2,
+   "time_ms": 160780,
+   "cuts": 0
+  },
+  {
+   "car": 1,
+   "lap": 3,
+   "time_ms": 161222,
+   "cuts": 0
+  },
+  {
+   "car": 1,
+   "lap": 4,
+   "time_ms": 161139,
+   "cuts": 0
+  }
+ ],
+ "ai_laps_s": [
+  161.939,
+  160.536,
+  160.78,
+  161.222,
+  161.139
+ ],
+ "ai_flying_best_s": 160.536
+}

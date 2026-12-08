@@ -1,0 +1,310 @@
+{
+ "cells": {
+  "gt3_monza": {
+   "ai": 111.141,
+   "start": 115.846,
+   "start_gap_pct": 4.23336122583025,
+   "curb": 114.247,
+   "curb_laps": [
+    114.247,
+    114.629,
+    114.348
+   ],
+   "curb_gap_pct": 2.794648239623536,
+   "curb_resets": 0,
+   "start_resets": 0,
+   "gain_s": 1.5990000000000038,
+   "gain_pct": 1.3802807175042762,
+   "in_arm_K": true
+  },
+  "gt3_silverstone": {
+   "ai": 125.563,
+   "start": 127.997,
+   "start_gap_pct": 1.9384691350158865,
+   "curb": 126.736,
+   "curb_laps": [
+    126.827,
+    126.794,
+    126.736
+   ],
+   "curb_gap_pct": 0.9341923974419231,
+   "curb_resets": 0,
+   "start_resets": 0,
+   "gain_s": 1.2609999999999957,
+   "gain_pct": 0.9851793401407811,
+   "in_arm_K": true
+  },
+  "gt3_imola": {
+   "ai": 106.65,
+   "start": 109.54,
+   "start_gap_pct": 2.709798406000938,
+   "curb": 108.38,
+   "curb_laps": [
+    108.56,
+    108.38,
+    108.538
+   ],
+   "curb_gap_pct": 1.6221284575714858,
+   "curb_resets": 0,
+   "start_resets": 0,
+   "gain_s": 1.1600000000000108,
+   "gain_pct": 1.0589738908161501,
+   "in_arm_K": true
+  },
+  "gt3_laguna": {
+   "ai": 85.069,
+   "start": 88.968,
+   "start_gap_pct": 4.583338231318107,
+   "curb": 87.592,
+   "curb_laps": [
+    87.708,
+    87.592
+   ],
+   "curb_gap_pct": 2.965827739834718,
+   "curb_resets": 2,
+   "start_resets": 1,
+   "gain_s": 1.3760000000000048,
+   "gain_pct": 1.5466235050804837,
+   "in_arm_K": true
+  },
+  "miata_monza": {
+   "ai": 162.343,
+   "start": 165.875,
+   "start_gap_pct": 2.1756404649415195,
+   "curb": 165.038,
+   "curb_laps": [
+    165.058,
+    165.038,
+    165.049
+   ],
+   "curb_gap_pct": 1.660065417049101,
+   "curb_resets": 0,
+   "start_resets": 0,
+   "gain_s": 0.8369999999999891,
+   "gain_pct": 0.5045968349660823,
+   "in_arm_K": true
+  },
+  "miata_silverstone": {
+   "ai": 178.622,
+   "start": 180.001,
+   "start_gap_pct": 0.7720213635498374,
+   "curb": 179.007,
+   "curb_laps": [
+    179.071,
+    179.007,
+    179.086
+   ],
+   "curb_gap_pct": 0.21553895936670223,
+   "curb_resets": 0,
+   "start_resets": 0,
+   "gain_s": 0.9939999999999998,
+   "gain_pct": 0.5522191543380313,
+   "in_arm_K": true
+  },
+  "miata_imola": {
+   "ai": 152.926,
+   "start": 154.001,
+   "start_gap_pct": 0.7029543700875045,
+   "curb": 153.149,
+   "curb_laps": [
+    153.149,
+    153.205,
+    153.221
+   ],
+   "curb_gap_pct": 0.14582216235304213,
+   "curb_resets": 0,
+   "start_resets": 0,
+   "gain_s": 0.8520000000000039,
+   "gain_pct": 0.5532431607586988,
+   "in_arm_K": true
+  },
+  "miata_laguna": {
+   "ai": 120.916,
+   "start": 120.288,
+   "start_gap_pct": -0.5193688180224288,
+   "curb": 118.356,
+   "curb_laps": [
+    118.371,
+    118.381,
+    118.356
+   ],
+   "curb_gap_pct": -2.117172251811177,
+   "curb_resets": 0,
+   "start_resets": 0,
+   "gain_s": 1.9320000000000022,
+   "gain_pct": 1.6061452513966499,
+   "in_arm_K": true
+  },
+  "tatuus2_monza": {
+   "ai": 114.515,
+   "start": 117.755,
+   "start_gap_pct": 2.8293236693882853,
+   "curb": 116.718,
+   "curb_laps": [
+    116.718,
+    116.878,
+    116.911
+   ],
+   "curb_gap_pct": 1.923765445574818,
+   "curb_resets": 0,
+   "start_resets": 0,
+   "gain_s": 1.036999999999992,
+   "gain_pct": 0.880642010954942,
+   "in_arm_K": true
+  },
+  "tatuus2_silverstone": {
+   "ai": 124.427,
+   "start": 125.52,
+   "start_gap_pct": 0.8784267080295991,
+   "curb": 124.79,
+   "curb_laps": [
+    124.79,
+    125.04,
+    124.942
+   ],
+   "curb_gap_pct": 0.2917373238927239,
+   "curb_resets": 0,
+   "start_resets": 0,
+   "gain_s": 0.7299999999999898,
+   "gain_pct": 0.5815806246016489,
+   "in_arm_K": true
+  },
+  "tatuus2_imola": {
+   "ai": 106.557,
+   "start": 109.977,
+   "start_gap_pct": 3.2095498184070514,
+   "curb": 107.702,
+   "curb_laps": [
+    107.739,
+    107.757,
+    107.702
+   ],
+   "curb_gap_pct": 1.0745422637649296,
+   "curb_resets": 0,
+   "start_resets": 2,
+   "gain_s": 2.2750000000000057,
+   "gain_pct": 2.06861434663612,
+   "in_arm_K": false
+  },
+  "tatuus2_laguna": {
+   "ai": 82.778,
+   "start": 84.438,
+   "start_gap_pct": 2.0053637439899448,
+   "curb": 83.981,
+   "curb_laps": [
+    83.981,
+    84.167
+   ],
+   "curb_gap_pct": 1.453284689168606,
+   "curb_resets": 1,
+   "start_resets": 0,
+   "gain_s": 0.45700000000000784,
+   "gain_pct": 0.5412255145787535,
+   "in_arm_K": true
+  }
+ },
+ "K": {
+  "n": 11,
+  "gain_s_range": [
+   0.45700000000000784,
+   1.9320000000000022
+  ],
+  "gain_pct_range": [
+   0.5045968349660823,
+   1.6061452513966499
+  ],
+  "gain_pct_median": 0.880642010954942,
+  "resets_start": 1,
+  "resets_K": 3
+ },
+ "twelve": {
+  "start_gap_range": [
+   -0.5193688180224288,
+   4.583338231318107
+  ],
+  "start_gap_mean": 2.1265731932113745,
+  "curb_gap_range": [
+   -2.117172251811177,
+   2.965827739834718
+  ],
+  "curb_gap_mean": 1.0803650703192007
+ },
+ "pooled": {
+  "n": 21,
+  "faster": 20,
+  "no_lap": [
+   {
+    "version": "S",
+    "cell": "gt3_silverstone",
+    "start": 127.997,
+    "best": null,
+    "resets": 4
+   }
+  ],
+  "not_faster": []
+ },
+ "version_S": {
+  "n": 5,
+  "faster": 4,
+  "gain_pct_median": 0.38004279959935106,
+  "gain_pct_range": [
+   0.07922026480348446,
+   1.6452877095454361
+  ]
+ },
+ "version_R": {
+  "n": 5,
+  "faster": 5,
+  "gain_pct_median": 0.6227232290699432,
+  "gain_pct_range": [
+   0.37895136646928435,
+   1.5461299874215795
+  ]
+ },
+ "version_K": {
+  "n": 11,
+  "faster": 11,
+  "gain_pct_median": 0.880642010954942,
+  "gain_pct_range": [
+   0.5045968349660823,
+   1.6061452513966499
+  ]
+ },
+ "minutes": {
+  "range": [
+   17.775527735551197,
+   55.493371681372324
+  ],
+  "median": 29.868439821402234,
+  "n": 24
+ },
+ "tatuus_repairs": {
+  "monza_s402": {
+   "laps": [
+    119.343,
+    119.465,
+    119.329
+   ],
+   "best": 119.329,
+   "resets": 0
+  },
+  "imola_s401": {
+   "laps": [
+    107.739,
+    107.757,
+    107.702
+   ],
+   "best": 107.702,
+   "resets": 0
+  },
+  "imola_s402": {
+   "laps": [
+    108.901,
+    109.238,
+    109.29
+   ],
+   "best": 108.901,
+   "resets": 0
+  }
+ }
+}

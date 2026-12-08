@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "source_sha256": "2a0571cfb4b98616aa7468beadade2c93b9e9af124257563c927990f6c658690",
+  "source_pins": {
+    "TRFC_data\\ac270\\cwm332m\\acruns\\M_miata_silverstone_M_s502\\laps\\20261110_124636.157_states.parquet": "c47031aae7e554ad06d612f2e6f1d9fec739cf0d56900af76ef7054df7adfac9",
+    "TRFC_data\\ac270\\cwm332m\\acruns\\M_miata_silverstone_M_s502\\laps\\20261110_124718.800_states.parquet": "e7cd8b144afa6ae2da813e4d16f65c2d5636359c23798a8c106145cbd1ad1043",
+    "TRFC_data\\ac270\\cwm332m\\acruns\\M_miata_silverstone_M_s502\\laps\\20261110_124958.312_states.parquet": "d64d0a3ee1e7f789b3a224b424f2d5656144dd5b51222f8b0d5707eb773cc092",
+    "TRFC_data\\ac270\\cwm332m\\acruns\\M_miata_silverstone_M_s502\\laps\\20261110_125041.027_states.parquet": "bdeef826e1cf73c3b33e02e5f390ddcdcdc361dd65ac67697f2b2b37abf5b8cf",
+    "TRFC_data\\ac270\\cwm332m\\acruns\\M_miata_silverstone_M_s502\\laps\\20261110_125320.513_states.parquet": "e36acafa43cbab7b87dc8af2c7e88bc468fc266f2702b0871fa43084b2adb9ae"
+  },
+  "guards": [
+    "initial-partial-excluded",
+    "clean-lap-kept",
+    "identical-consecutive-value-unresolved",
+    "off-track-rejected",
+    "invalidated-rejected",
+    "lagging-timer-read-after-update",
+    "late-update-not-reused-by-next-crossing",
+    "leading-timer-read-before-counter",
+    "unchanged-timer-unresolved",
+    "truncated-trace-unresolved",
+    "elapsed-time-agreement-kept",
+    "elapsed-time-disagreement-unresolved"
+  ],
+  "episodes": [
+    {
+      "path": "TRFC_data\\ac270\\cwm332m\\acruns\\M_miata_silverstone_M_s502\\laps\\20261110_124636.157_states.parquet",
+      "recorded_rows": 1709,
+      "crossings": [],
+      "observed_wall_span_s": 68.45920639997348,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm332m\\acruns\\M_miata_silverstone_M_s502\\laps\\20261110_124718.800_states.parquet",
+      "recorded_rows": 1027,
+      "crossings": [],
+      "observed_wall_span_s": 41.12201829999685,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm332m\\acruns\\M_miata_silverstone_M_s502\\laps\\20261110_124958.312_states.parquet",
+      "recorded_rows": 3942,
+      "crossings": [],
+      "observed_wall_span_s": 157.96846060012467,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm332m\\acruns\\M_miata_silverstone_M_s502\\laps\\20261110_125041.027_states.parquet",
+      "recorded_rows": 1028,
+      "crossings": [],
+      "observed_wall_span_s": 41.160413100151345,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm332m\\acruns\\M_miata_silverstone_M_s502\\laps\\20261110_125320.513_states.parquet",
+      "recorded_rows": 3941,
+      "crossings": [],
+      "observed_wall_span_s": 157.96325939986855,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    }
+  ],
+  "summary": {
+    "episodes": 5,
+    "recorded_rows": 11647,
+    "recorded_eligible_flying_laps": 0,
+    "lap_times_s": [],
+    "v1_readings_s": [],
+    "timer_lag_rows": [],
+    "elapsed_wall_s": [],
+    "max_abs_timer_minus_elapsed_s": null,
+    "best_recorded_eligible_lap_s": null,
+    "missing_server_steps": 0,
+    "unresolved_crossings": [],
+    "best_lap_register_last_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "settings": {
+    "max_lag": 10,
+    "tol_s": 0.1
+  },
+  "scope": "recorded telemetry checks at sampled instants, no between-sample containment guarantee; every episode first crossing excluded as partial; no resets joined; lap time = the crossing's own iLastTime change (each change used once) within max_lag rows, corroborated by the wall-clock interval between crossings within tol_s; not fresh confirmation"
+}

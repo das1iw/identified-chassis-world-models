@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "source_sha256": "2a0571cfb4b98616aa7468beadade2c93b9e9af124257563c927990f6c658690",
+  "source_pins": {
+    "TRFC_data\\ac270\\cwm355\\acruns\\NK_gt3_laguna_s502\\laps\\20261202_225622.237_states.parquet": "040b154653b3dce9689dddee02b5edffe3b1057e1476185d420cb52461c497f0",
+    "TRFC_data\\ac270\\cwm355\\acruns\\NK_gt3_laguna_s502\\laps\\20261202_225806.928_states.parquet": "cfa81de1f605444eba106adfe5b664a51f92e4259f130d8e989f9199910dc864",
+    "TRFC_data\\ac270\\cwm355\\acruns\\NK_gt3_laguna_s502\\laps\\20261202_225951.994_states.parquet": "0141e30c0f86124aae752b8fa57215cef76b76c0e68a36809cb78f3e81118008",
+    "TRFC_data\\ac270\\cwm355\\acruns\\NK_gt3_laguna_s502\\laps\\20261202_230136.553_states.parquet": "9c1a5a48991d03c79c9c96d8e6aa908a3b4a2c5656b64690d0faeea80c32fd72",
+    "TRFC_data\\ac270\\cwm355\\acruns\\NK_gt3_laguna_s502\\laps\\20261202_230321.173_states.parquet": "45daac977db3d5ebd9dd1cda48af5df7c7891e5b7f4914338d195d6a263cac64"
+  },
+  "guards": [
+    "initial-partial-excluded",
+    "clean-lap-kept",
+    "identical-consecutive-value-unresolved",
+    "off-track-rejected",
+    "invalidated-rejected",
+    "lagging-timer-read-after-update",
+    "late-update-not-reused-by-next-crossing",
+    "leading-timer-read-before-counter",
+    "unchanged-timer-unresolved",
+    "truncated-trace-unresolved",
+    "elapsed-time-agreement-kept",
+    "elapsed-time-disagreement-unresolved"
+  ],
+  "episodes": [
+    {
+      "path": "TRFC_data\\ac270\\cwm355\\acruns\\NK_gt3_laguna_s502\\laps\\20261202_225622.237_states.parquet",
+      "recorded_rows": 2503,
+      "crossings": [],
+      "observed_wall_span_s": 100.23073489998933,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm355\\acruns\\NK_gt3_laguna_s502\\laps\\20261202_225806.928_states.parquet",
+      "recorded_rows": 2575,
+      "crossings": [],
+      "observed_wall_span_s": 103.1124276999617,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm355\\acruns\\NK_gt3_laguna_s502\\laps\\20261202_225951.994_states.parquet",
+      "recorded_rows": 2584,
+      "crossings": [],
+      "observed_wall_span_s": 103.4989986999426,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm355\\acruns\\NK_gt3_laguna_s502\\laps\\20261202_230136.553_states.parquet",
+      "recorded_rows": 2569,
+      "crossings": [],
+      "observed_wall_span_s": 102.94983880000655,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm355\\acruns\\NK_gt3_laguna_s502\\laps\\20261202_230321.173_states.parquet",
+      "recorded_rows": 2569,
+      "crossings": [],
+      "observed_wall_span_s": 103.01535470003728,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    }
+  ],
+  "summary": {
+    "episodes": 5,
+    "recorded_rows": 12800,
+    "recorded_eligible_flying_laps": 0,
+    "lap_times_s": [],
+    "v1_readings_s": [],
+    "timer_lag_rows": [],
+    "elapsed_wall_s": [],
+    "max_abs_timer_minus_elapsed_s": null,
+    "best_recorded_eligible_lap_s": null,
+    "missing_server_steps": 0,
+    "unresolved_crossings": [],
+    "best_lap_register_last_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "settings": {
+    "max_lag": 10,
+    "tol_s": 0.1
+  },
+  "scope": "recorded telemetry checks at sampled instants, no between-sample containment guarantee; every episode first crossing excluded as partial; no resets joined; lap time = the crossing's own iLastTime change (each change used once) within max_lag rows, corroborated by the wall-clock interval between crossings within tol_s; not fresh confirmation"
+}

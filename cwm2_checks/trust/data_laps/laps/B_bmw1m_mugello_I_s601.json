@@ -1,0 +1,52 @@
+{
+ "n_members": 7,
+ "n_dr": 8,
+ "release_finish": true,
+ "release_lap": 133.20077514648438,
+ "member_share": 1.0,
+ "dr_share": 1.0,
+ "member_lap_spread": 0.5198974609375,
+ "max_tyres_out": 2,
+ "laps": [
+  133.20077514648438,
+  132.9608154296875,
+  133.28076171875,
+  132.7608642578125,
+  132.84085083007812,
+  133.04080200195312,
+  133.12078857421875,
+  133.08079528808594,
+  134.12063598632812,
+  133.3207550048828,
+  134.12062072753906,
+  134.560546875,
+  134.68052673339844,
+  133.40074157714844,
+  132.24093627929688,
+  135.5203857421875
+ ],
+ "run": "B_bmw1m_mugello_I_s601",
+ "car": "bmw1m",
+ "track": "mugello",
+ "ckpt": "cwm332/train_v1/B_bmw1m_mugello_I_s601/final.pt",
+ "params": "TRFC_data\\ac270\\cwm332\\bmw1m_joint\\params.json",
+ "resets": 0,
+ "finish": "laps_done",
+ "ac_lap_times": [
+  0.0,
+  135.9,
+  135.9,
+  135.8
+ ],
+ "train_eval": {
+  "nominal_lap": 133.08082580566406,
+  "nominal_crash": false,
+  "dr_finished": 1.0,
+  "dr_lap_median": 134.4805908203125,
+  "dr_lap_p90": 135.88035583496094,
+  "max_tyres_out_nominal": 2
+ },
+ "novelty_p95": 2.563992024678231,
+ "novelty_median": 0.7504775722796173,
+ "seconds": 44.74557375907898
+}

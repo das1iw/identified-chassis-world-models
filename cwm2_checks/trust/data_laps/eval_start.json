@@ -1,0 +1,158 @@
+{
+ "v_ok": 45.0,
+ "dev_v0": 55.0,
+ "by_car_circuit": {
+  "bmw1m|monza": {
+   "profile_at_start": 50.06549072265625,
+   "profile_min_run_in": 50.06549072265625,
+   "release_v0": 40.052392578125,
+   "dev_v0": 55.0
+  },
+  "bmw1m|laguna": {
+   "profile_at_start": 16.422632217407227,
+   "profile_min_run_in": 16.422632217407227,
+   "release_v0": 13.138105773925782,
+   "dev_v0": 55.0
+  },
+  "bmw1m|imola": {
+   "profile_at_start": 66.17912292480469,
+   "profile_min_run_in": 66.17912292480469,
+   "release_v0": 52.94329833984375,
+   "dev_v0": 55.0
+  },
+  "bmw1m|silverstone": {
+   "profile_at_start": 30.00124168395996,
+   "profile_min_run_in": 29.930931091308594,
+   "release_v0": 24.00099334716797,
+   "dev_v0": 55.0
+  },
+  "bmw1m|mugello": {
+   "profile_at_start": 66.56451416015625,
+   "profile_min_run_in": 66.56451416015625,
+   "release_v0": 53.251611328125,
+   "dev_v0": 55.0
+  },
+  "bmw1m|spa": {
+   "profile_at_start": 32.267845153808594,
+   "profile_min_run_in": 13.673704147338867,
+   "release_v0": 25.814276123046877,
+   "dev_v0": 55.0
+  },
+  "gt3|monza": {
+   "profile_at_start": 60.1129035949707,
+   "profile_min_run_in": 60.1129035949707,
+   "release_v0": 48.09032287597657,
+   "dev_v0": 55.0
+  },
+  "gt3|laguna": {
+   "profile_at_start": 20.44019889831543,
+   "profile_min_run_in": 20.44019889831543,
+   "release_v0": 16.352159118652345,
+   "dev_v0": 55.0
+  },
+  "gt3|imola": {
+   "profile_at_start": 68.99163055419922,
+   "profile_min_run_in": 68.99163055419922,
+   "release_v0": 55.19330444335938,
+   "dev_v0": 55.0
+  },
+  "gt3|silverstone": {
+   "profile_at_start": 37.23953628540039,
+   "profile_min_run_in": 37.23953628540039,
+   "release_v0": 29.791629028320315,
+   "dev_v0": 55.0
+  },
+  "gt3|mugello": {
+   "profile_at_start": 71.9333267211914,
+   "profile_min_run_in": 71.9333267211914,
+   "release_v0": 57.546661376953125,
+   "dev_v0": 55.0
+  },
+  "gt3|spa": {
+   "profile_at_start": 39.78413772583008,
+   "profile_min_run_in": 17.054105758666992,
+   "release_v0": 31.827310180664064,
+   "dev_v0": 55.0
+  },
+  "miata|monza": {
+   "profile_at_start": 50.06549072265625,
+   "profile_min_run_in": 50.06549072265625,
+   "release_v0": 40.052392578125,
+   "dev_v0": 55.0
+  },
+  "miata|laguna": {
+   "profile_at_start": 16.422632217407227,
+   "profile_min_run_in": 16.422632217407227,
+   "release_v0": 13.138105773925782,
+   "dev_v0": 55.0
+  },
+  "miata|imola": {
+   "profile_at_start": 66.17912292480469,
+   "profile_min_run_in": 66.17912292480469,
+   "release_v0": 52.94329833984375,
+   "dev_v0": 55.0
+  },
+  "miata|silverstone": {
+   "profile_at_start": 30.00124168395996,
+   "profile_min_run_in": 29.930931091308594,
+   "release_v0": 24.00099334716797,
+   "dev_v0": 55.0
+  },
+  "miata|mugello": {
+   "profile_at_start": 66.56451416015625,
+   "profile_min_run_in": 66.56451416015625,
+   "release_v0": 53.251611328125,
+   "dev_v0": 55.0
+  },
+  "miata|spa": {
+   "profile_at_start": 32.267845153808594,
+   "profile_min_run_in": 13.673704147338867,
+   "release_v0": 25.814276123046877,
+   "dev_v0": 55.0
+  },
+  "tatuus|monza": {
+   "profile_at_start": 60.1129035949707,
+   "profile_min_run_in": 60.1129035949707,
+   "release_v0": 48.09032287597657,
+   "dev_v0": 55.0
+  },
+  "tatuus|laguna": {
+   "profile_at_start": 20.44019889831543,
+   "profile_min_run_in": 20.44019889831543,
+   "release_v0": 16.352159118652345,
+   "dev_v0": 55.0
+  },
+  "tatuus|imola": {
+   "profile_at_start": 68.99163055419922,
+   "profile_min_run_in": 68.99163055419922,
+   "release_v0": 55.19330444335938,
+   "dev_v0": 55.0
+  },
+  "tatuus|silverstone": {
+   "profile_at_start": 37.23953628540039,
+   "profile_min_run_in": 37.23953628540039,
+   "release_v0": 29.791629028320315,
+   "dev_v0": 55.0
+  },
+  "tatuus|mugello": {
+   "profile_at_start": 71.9333267211914,
+   "profile_min_run_in": 71.9333267211914,
+   "release_v0": 57.546661376953125,
+   "dev_v0": 55.0
+  },
+  "tatuus|spa": {
+   "profile_at_start": 39.78413772583008,
+   "profile_min_run_in": 17.054105758666992,
+   "release_v0": 31.827310180664064,
+   "dev_v0": 55.0
+  }
+ },
+ "valid_start": {
+  "monza": true,
+  "laguna": false,
+  "imola": true,
+  "silverstone": false,
+  "mugello": true,
+  "spa": false
+ }
+}

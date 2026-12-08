@@ -1,0 +1,28 @@
+{
+ "case": "miata_mugello",
+ "car": "ks_mazda_miata",
+ "track": "mugello",
+ "exit": 0,
+ "files": [
+  {
+   "file": "miata_mugello__20261105_113413.972.npz",
+   "rows": 2071,
+   "rows_moving": 2006,
+   "s_range": [
+    0.00950860568081967,
+    5192.553156573998
+   ],
+   "n_abs_median": 0.3428357121653707,
+   "n_abs_max": 2.6446412847552727,
+   "tyres_out_share": 0.0,
+   "speed_max": 38.37947082519531,
+   "gears": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "steer_sw_abs_max": 46.01519775390625
+  }
+ ]
+}

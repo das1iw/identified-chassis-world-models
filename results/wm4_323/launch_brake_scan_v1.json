@@ -1,0 +1,244 @@
+{
+ "gt3_imola_s401": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "gt3_imola_s402": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "gt3_laguna_s401": {
+  "held_s": 0.0,
+  "resets": 1,
+  "resets_after_a_stand": 0,
+  "off": [
+   1550
+  ]
+ },
+ "gt3_laguna_s402": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "gt3_monza_s401": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "gt3_monza_s402": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "gt3_monza_s403_final": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "gt3_monza_s403_it1200": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "gt3_monza_s403_it1800": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "gt3_silverstone_s401": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "gt3_silverstone_s402": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "miata_imola_s401": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "miata_imola_s402": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "miata_laguna_s401": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "miata_laguna_s402": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "miata_monza_s401": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "miata_monza_s402": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "miata_silverstone_s401": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "miata_silverstone_s402": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "tatuus2_imola_s401": {
+  "held_s": 0.0,
+  "resets": 2,
+  "resets_after_a_stand": 0,
+  "off": [
+   1496,
+   1497
+  ]
+ },
+ "tatuus2_imola_s402": {
+  "held_s": 9.64,
+  "resets": 5,
+  "resets_after_a_stand": 5,
+  "off": [
+   4832,
+   1449,
+   1427,
+   1399,
+   1371
+  ]
+ },
+ "tatuus2_laguna_s401": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "tatuus2_laguna_s402": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "tatuus2_monza_s401": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "tatuus2_monza_s402": {
+  "held_s": 0.0,
+  "resets": 4,
+  "resets_after_a_stand": 0,
+  "off": [
+   997,
+   995,
+   995,
+   994
+  ]
+ },
+ "tatuus2_silverstone_s401": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "tatuus2_silverstone_s402": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "tatuus_imola_s401": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "tatuus_imola_s402": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "tatuus_laguna_s401": {
+  "held_s": 0.08,
+  "resets": 5,
+  "resets_after_a_stand": 1,
+  "off": [
+   2486,
+   2478,
+   2478,
+   2462,
+   2462
+  ]
+ },
+ "tatuus_laguna_s402": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "tatuus_monza_s401": {
+  "held_s": 0.0,
+  "resets": 5,
+  "resets_after_a_stand": 0,
+  "off": [
+   981,
+   973,
+   973,
+   975,
+   976
+  ]
+ },
+ "tatuus_monza_s402": {
+  "held_s": 0.0,
+  "resets": 3,
+  "resets_after_a_stand": 0,
+  "off": [
+   981,
+   980,
+   981
+  ]
+ },
+ "tatuus_silverstone_s401": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ },
+ "tatuus_silverstone_s402": {
+  "held_s": 0.0,
+  "resets": 0,
+  "resets_after_a_stand": 0,
+  "off": []
+ }
+}

@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "source_sha256": "2a0571cfb4b98616aa7468beadade2c93b9e9af124257563c927990f6c658690",
+  "source_pins": {
+    "TRFC_data\\ac270\\cwm332\\acruns\\A_gt3_monza_S_s501\\laps\\20261106_131720.108_states.parquet": "b3c803e60db76d48f21a198cc78a496bc8c45eaee15fdacbad1ff6f46b3658ce",
+    "TRFC_data\\ac270\\cwm332\\acruns\\A_gt3_monza_S_s501\\laps\\20261106_131752.749_states.parquet": "c1fd46d38e565d13b80a0d837a167d2df47f78114f33eeaf0c8c1ee1fe6fdb77",
+    "TRFC_data\\ac270\\cwm332\\acruns\\A_gt3_monza_S_s501\\laps\\20261106_131815.714_states.parquet": "e903004a13940518e22d4e3902ae57e1392e95147b9bb6826c15fb9f5957cd2a",
+    "TRFC_data\\ac270\\cwm332\\acruns\\A_gt3_monza_S_s501\\laps\\20261106_131846.827_states.parquet": "3fa6e279d708f73e0604fe4e779cef0450b55466cc5c9b9a1b36f6023d8a4ef2",
+    "TRFC_data\\ac270\\cwm332\\acruns\\A_gt3_monza_S_s501\\laps\\20261106_131913.572_states.parquet": "7c61c83ea508ab9f74bb14f8e2a61d83f550f12f0e4871d1844597ff6b7e4ea6"
+  },
+  "guards": [
+    "initial-partial-excluded",
+    "clean-lap-kept",
+    "identical-consecutive-value-unresolved",
+    "off-track-rejected",
+    "invalidated-rejected",
+    "lagging-timer-read-after-update",
+    "late-update-not-reused-by-next-crossing",
+    "leading-timer-read-before-counter",
+    "unchanged-timer-unresolved",
+    "truncated-trace-unresolved",
+    "elapsed-time-agreement-kept",
+    "elapsed-time-disagreement-unresolved"
+  ],
+  "episodes": [
+    {
+      "path": "TRFC_data\\ac270\\cwm332\\acruns\\A_gt3_monza_S_s501\\laps\\20261106_131720.108_states.parquet",
+      "recorded_rows": 494,
+      "crossings": [],
+      "observed_wall_span_s": 19.768324399832636,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm332\\acruns\\A_gt3_monza_S_s501\\laps\\20261106_131752.749_states.parquet",
+      "recorded_rows": 778,
+      "crossings": [],
+      "observed_wall_span_s": 31.15084660006687,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm332\\acruns\\A_gt3_monza_S_s501\\laps\\20261106_131815.714_states.parquet",
+      "recorded_rows": 537,
+      "crossings": [],
+      "observed_wall_span_s": 21.490893700160086,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm332\\acruns\\A_gt3_monza_S_s501\\laps\\20261106_131846.827_states.parquet",
+      "recorded_rows": 741,
+      "crossings": [],
+      "observed_wall_span_s": 29.66884519997984,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm332\\acruns\\A_gt3_monza_S_s501\\laps\\20261106_131913.572_states.parquet",
+      "recorded_rows": 632,
+      "crossings": [],
+      "observed_wall_span_s": 25.30597440013662,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    }
+  ],
+  "summary": {
+    "episodes": 5,
+    "recorded_rows": 3182,
+    "recorded_eligible_flying_laps": 0,
+    "lap_times_s": [],
+    "v1_readings_s": [],
+    "timer_lag_rows": [],
+    "elapsed_wall_s": [],
+    "max_abs_timer_minus_elapsed_s": null,
+    "best_recorded_eligible_lap_s": null,
+    "missing_server_steps": 0,
+    "unresolved_crossings": [],
+    "best_lap_register_last_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "settings": {
+    "max_lag": 10,
+    "tol_s": 0.1
+  },
+  "scope": "recorded telemetry checks at sampled instants, no between-sample containment guarantee; every episode first crossing excluded as partial; no resets joined; lap time = the crossing's own iLastTime change (each change used once) within max_lag rows, corroborated by the wall-clock interval between crossings within tol_s; not fresh confirmation"
+}

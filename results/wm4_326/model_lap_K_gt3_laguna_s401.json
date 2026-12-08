@@ -1,0 +1,26 @@
+[
+ {
+  "nominal_lap": 88.88184356689453,
+  "nominal_crash_s": null,
+  "nominal_max_v": 62.50593185424805,
+  "dr_finished": 1.0,
+  "dr_lap_median": 88.96184539794922,
+  "dr_crash_s": [],
+  "iter": 0,
+  "file": "ckpt_00000.pt",
+  "wall_s": 2.4,
+  "steps": 262144
+ },
+ {
+  "nominal_lap": 87.2018051147461,
+  "nominal_crash_s": null,
+  "nominal_max_v": 62.48221206665039,
+  "dr_finished": 1.0,
+  "dr_lap_median": 87.36180877685547,
+  "dr_crash_s": [],
+  "iter": 299,
+  "file": "final.pt",
+  "wall_s": 1265.7,
+  "steps": 78643200
+ }
+]

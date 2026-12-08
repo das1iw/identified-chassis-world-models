@@ -1,0 +1,51 @@
+{
+ "n_members": 8,
+ "n_dr": 8,
+ "release_finish": false,
+ "release_lap": null,
+ "member_share": 0.0,
+ "dr_share": 0.0,
+ "member_lap_spread": null,
+ "max_tyres_out": 3,
+ "laps": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "run": "M2_tatuus2_mugello_s601",
+ "car": "tatuus2",
+ "track": "mugello",
+ "ckpt": "cwm358/train_v1/M2_tatuus2_mugello_s601/final.pt",
+ "params": "TRFC_data/ac270/cwm357/params/M2_tatuus2.json",
+ "resets": 5,
+ "finish": "max_resets",
+ "ac_lap_times": [
+  115.0,
+  228.3
+ ],
+ "train_eval": {
+  "nominal_lap": 113.2423324584961,
+  "nominal_crash": false,
+  "dr_finished": 1.0,
+  "dr_lap_median": 113.5223388671875,
+  "dr_lap_p90": 115.52238464355469,
+  "max_tyres_out_nominal": 2
+ },
+ "novelty_p95": 1.606657509759703,
+ "novelty_median": 0.18478099968903805,
+ "seconds": 8.300898313522339
+}

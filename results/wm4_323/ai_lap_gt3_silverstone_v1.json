@@ -1,0 +1,21 @@
+{
+ "car": "bmw_z4_gt3",
+ "track": "ks_silverstone",
+ "config_track": "gp",
+ "ai_level": 100,
+ "skin": "0_bmw_motorsport_2013_black",
+ "backup": "TRFC_data\\ac270\\cfg_backups\\20261103_102348_cwm323_ai",
+ "started": "2026-11-03 10:23:48",
+ "closed_clean": true,
+ "session": {
+  "type": 3,
+  "lapstotal": [
+   0,
+   0
+  ],
+  "bestLaps": []
+ },
+ "laps": [],
+ "ai_laps_s": [],
+ "ai_flying_best_s": null
+}

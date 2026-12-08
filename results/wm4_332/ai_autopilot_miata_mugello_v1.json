@@ -1,0 +1,49 @@
+{
+ "car": "ks_mazda_miata",
+ "track": "mugello",
+ "config_track": "",
+ "ai_level": 100,
+ "skin": "00_classic_red",
+ "backup": "TRFC_data\\ac270\\cfg_backups\\20261109_093331_cwm323_ap",
+ "started": "2026-11-09 09:33:31",
+ "laps_log": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   164184,
+   164184
+  ],
+  [
+   2,
+   156744,
+   156744
+  ],
+  [
+   3,
+   156689,
+   156689
+  ],
+  [
+   4,
+   156697,
+   156689
+  ]
+ ],
+ "closed_clean": true,
+ "ai_laps_s": [
+  164.184,
+  156.744,
+  156.689,
+  156.697
+ ],
+ "ai_flying_s": [
+  156.744,
+  156.689,
+  156.697
+ ],
+ "ai_flying_best_s": 156.689
+}

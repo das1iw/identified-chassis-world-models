@@ -1,0 +1,223 @@
+{
+ "runs": {
+  "e2pp_cwm_s301": {
+   "status": "PASS",
+   "laps": [
+    112.62,
+    112.59,
+    112.639
+   ],
+   "lag": [
+    0,
+    0,
+    0
+   ],
+   "missing": 0,
+   "max_dev": 0.01988730000098826,
+   "unresolved": 0,
+   "resets": 0,
+   "finish": "laps_done"
+  },
+  "e2pp_cwm_s302": {
+   "status": "PASS",
+   "laps": [
+    112.299,
+    112.616,
+    112.66
+   ],
+   "lag": [
+    0,
+    0,
+    0
+   ],
+   "missing": 0,
+   "max_dev": 0.025254699997248053,
+   "unresolved": 0,
+   "resets": 0,
+   "finish": "laps_done"
+  },
+  "e2pp_cwm_s303": {
+   "status": "PASS",
+   "laps": [
+    112.866,
+    112.985,
+    112.791
+   ],
+   "lag": [
+    0,
+    0,
+    0
+   ],
+   "missing": 0,
+   "max_dev": 0.017189900013036663,
+   "unresolved": 0,
+   "resets": 0,
+   "finish": "laps_done"
+  },
+  "e2pp_c0_s301": {
+   "status": "PASS",
+   "laps": [
+    112.642,
+    112.708,
+    112.524
+   ],
+   "lag": [
+    0,
+    0,
+    0
+   ],
+   "missing": 0,
+   "max_dev": 0.026218699991119365,
+   "unresolved": 0,
+   "resets": 0,
+   "finish": "laps_done"
+  },
+  "e2pp_c0_s302": {
+   "status": "PASS",
+   "laps": [
+    112.41,
+    112.378,
+    112.366
+   ],
+   "lag": [
+    0,
+    0,
+    0
+   ],
+   "missing": 0,
+   "max_dev": 0.024631999995094134,
+   "unresolved": 0,
+   "resets": 0,
+   "finish": "laps_done"
+  },
+  "e2pp_c0_s303": {
+   "status": "PASS",
+   "laps": [
+    113.032,
+    113.059,
+    112.776
+   ],
+   "lag": [
+    0,
+    0,
+    0
+   ],
+   "missing": 0,
+   "max_dev": 0.015031199991582866,
+   "unresolved": 0,
+   "resets": 0,
+   "finish": "laps_done"
+  },
+  "e2pp_def_s301": {
+   "status": "PASS",
+   "laps": [
+    116.079,
+    115.879,
+    116.006
+   ],
+   "lag": [
+    0,
+    0,
+    0
+   ],
+   "missing": 0,
+   "max_dev": 0.020468699991127437,
+   "unresolved": 0,
+   "resets": 0,
+   "finish": "laps_done"
+  },
+  "e2pp_def_s302": {
+   "status": "PASS",
+   "laps": [
+    114.605,
+    114.474,
+    114.326
+   ],
+   "lag": [
+    0,
+    0,
+    0
+   ],
+   "missing": 0,
+   "max_dev": 0.026167699998481453,
+   "unresolved": 0,
+   "resets": 0,
+   "finish": "laps_done"
+  },
+  "e2pp_def_s303": {
+   "status": "PASS",
+   "laps": [
+    114.581,
+    114.577,
+    114.494
+   ],
+   "lag": [
+    0,
+    0,
+    0
+   ],
+   "missing": 0,
+   "max_dev": 0.023656799991613298,
+   "unresolved": 0,
+   "resets": 0,
+   "finish": "laps_done"
+  }
+ },
+ "arms": {
+  "CWM": {
+   "n": 9,
+   "laps": [
+    112.62,
+    112.59,
+    112.639,
+    112.299,
+    112.616,
+    112.66,
+    112.866,
+    112.985,
+    112.791
+   ],
+   "median": 112.639,
+   "mean": 112.674,
+   "best": 112.299,
+   "below_human": 0
+  },
+  "C0": {
+   "n": 9,
+   "laps": [
+    112.642,
+    112.708,
+    112.524,
+    112.41,
+    112.378,
+    112.366,
+    113.032,
+    113.059,
+    112.776
+   ],
+   "median": 112.642,
+   "mean": 112.655,
+   "best": 112.366,
+   "below_human": 0
+  },
+  "DEF": {
+   "n": 9,
+   "laps": [
+    116.079,
+    115.879,
+    116.006,
+    114.605,
+    114.474,
+    114.326,
+    114.581,
+    114.577,
+    114.494
+   ],
+   "median": 114.581,
+   "mean": 115.00233333333334,
+   "best": 114.326,
+   "below_human": 0
+  }
+ },
+ "human_best": 110.872
+}

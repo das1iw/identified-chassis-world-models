@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "source_sha256": "2a0571cfb4b98616aa7468beadade2c93b9e9af124257563c927990f6c658690",
+  "source_pins": {
+    "TRFC_data\\ac270\\cwm355\\acruns\\NK_gt3_mugello_s602\\laps\\20261203_022145.020_states.parquet": "ae7a4457aa34338c9191cc0d1ac95a19b946d3530f5242e02c6e95f998360835",
+    "TRFC_data\\ac270\\cwm355\\acruns\\NK_gt3_mugello_s602\\laps\\20261203_022216.335_states.parquet": "615dadd0f660f0f521db58b0c10eaab44c3d49cce1370554f97150679d5c9922",
+    "TRFC_data\\ac270\\cwm355\\acruns\\NK_gt3_mugello_s602\\laps\\20261203_022243.786_states.parquet": "e747f5fb5a1e51423a4b165517a087a2cb1b6802f631817e9a93224c6768bdba",
+    "TRFC_data\\ac270\\cwm355\\acruns\\NK_gt3_mugello_s602\\laps\\20261203_022335.560_states.parquet": "535f8be8c65c38980775269a9751f7fe32ef9dd23f8530d4e9a16183ddc47d02",
+    "TRFC_data\\ac270\\cwm355\\acruns\\NK_gt3_mugello_s602\\laps\\20261203_022359.948_states.parquet": "f977b1474375de5b54d4b43164adefa6a8b1b7681fd89231124be2ceec301426"
+  },
+  "guards": [
+    "initial-partial-excluded",
+    "clean-lap-kept",
+    "identical-consecutive-value-unresolved",
+    "off-track-rejected",
+    "invalidated-rejected",
+    "lagging-timer-read-after-update",
+    "late-update-not-reused-by-next-crossing",
+    "leading-timer-read-before-counter",
+    "unchanged-timer-unresolved",
+    "truncated-trace-unresolved",
+    "elapsed-time-agreement-kept",
+    "elapsed-time-disagreement-unresolved"
+  ],
+  "episodes": [
+    {
+      "path": "TRFC_data\\ac270\\cwm355\\acruns\\NK_gt3_mugello_s602\\laps\\20261203_022145.020_states.parquet",
+      "recorded_rows": 1044,
+      "crossings": [],
+      "observed_wall_span_s": 41.76029380003456,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm355\\acruns\\NK_gt3_mugello_s602\\laps\\20261203_022216.335_states.parquet",
+      "recorded_rows": 746,
+      "crossings": [],
+      "observed_wall_span_s": 29.837012500036508,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 4,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm355\\acruns\\NK_gt3_mugello_s602\\laps\\20261203_022243.786_states.parquet",
+      "recorded_rows": 650,
+      "crossings": [],
+      "observed_wall_span_s": 26.01041080011055,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm355\\acruns\\NK_gt3_mugello_s602\\laps\\20261203_022335.560_states.parquet",
+      "recorded_rows": 1256,
+      "crossings": [],
+      "observed_wall_span_s": 50.281522599980235,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm355\\acruns\\NK_gt3_mugello_s602\\laps\\20261203_022359.948_states.parquet",
+      "recorded_rows": 573,
+      "crossings": [],
+      "observed_wall_span_s": 22.91499229997862,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    }
+  ],
+  "summary": {
+    "episodes": 5,
+    "recorded_rows": 4269,
+    "recorded_eligible_flying_laps": 0,
+    "lap_times_s": [],
+    "v1_readings_s": [],
+    "timer_lag_rows": [],
+    "elapsed_wall_s": [],
+    "max_abs_timer_minus_elapsed_s": null,
+    "best_recorded_eligible_lap_s": null,
+    "missing_server_steps": 0,
+    "unresolved_crossings": [],
+    "best_lap_register_last_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "settings": {
+    "max_lag": 10,
+    "tol_s": 0.1
+  },
+  "scope": "recorded telemetry checks at sampled instants, no between-sample containment guarantee; every episode first crossing excluded as partial; no resets joined; lap time = the crossing's own iLastTime change (each change used once) within max_lag rows, corroborated by the wall-clock interval between crossings within tol_s; not fresh confirmation"
+}

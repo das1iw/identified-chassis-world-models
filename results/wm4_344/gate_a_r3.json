@@ -1,0 +1,15 @@
+{
+ "base": {
+  "rc": 0,
+  "file": "TRFC_data\\ac270\\cwm344\\dev\\gate_a\\r3\\gateA_base\\final.pt",
+  "exists": true
+ },
+ "patch": {
+  "rc": 0,
+  "file": "TRFC_data\\ac270\\cwm344\\dev\\gate_a\\r3\\gateA_patch\\final.pt",
+  "exists": true
+ },
+ "max_abs_diff": 0.0,
+ "identical": true,
+ "pass": true
+}

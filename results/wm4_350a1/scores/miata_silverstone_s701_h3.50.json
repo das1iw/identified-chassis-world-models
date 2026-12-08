@@ -1,0 +1,80 @@
+{
+ "name": "miata_silverstone_s701_h3.50",
+ "checkpoint": "TRFC_data\\ac270\\client_v1\\outputs\\20261126_083855.543\\model\\checkpoints\\step_00315000",
+ "episodes": [
+  {
+   "episode": 0,
+   "exit": 0,
+   "work_dir": "TRFC_data\\ac270\\client_v1\\outputs\\20261126_152107.964",
+   "rows": 15002,
+   "crossings": 3,
+   "lapcount_increases": 2,
+   "laps": [
+    {
+     "clock_s": 193.301,
+     "timer_s": 1920.36,
+     "flag": true,
+     "driven_m": 5804.0,
+     "tyres_out_max": 2
+    },
+    {
+     "clock_s": 189.635,
+     "timer_s": 189.634,
+     "flag": false,
+     "driven_m": 5804.0,
+     "tyres_out_max": 2
+    }
+   ],
+   "driven_m": 18134.5,
+   "ended_off_track": false,
+   "tyres_out_last": 0,
+   "first_lapdist_m": 2212.527176382282,
+   "last_lapdist_m": 2939.5087781782786,
+   "packet_gaps": 0,
+   "file": "TRFC_data\\ac270\\client_v1\\outputs\\20261126_152107.964\\laps\\20261126_153113.516_states.parquet"
+  },
+  {
+   "episode": 1,
+   "exit": 0,
+   "work_dir": "TRFC_data\\ac270\\client_v1\\outputs\\20261126_153122.996",
+   "rows": 15002,
+   "crossings": 3,
+   "lapcount_increases": 2,
+   "laps": [
+    {
+     "clock_s": 191.42,
+     "timer_s": 397.828,
+     "flag": true,
+     "driven_m": 5804.0,
+     "tyres_out_max": 2
+    },
+    {
+     "clock_s": 191.811,
+     "timer_s": 191.813,
+     "flag": false,
+     "driven_m": 5804.0,
+     "tyres_out_max": 2
+    }
+   ],
+   "driven_m": 18074.3,
+   "ended_off_track": false,
+   "tyres_out_last": 0,
+   "first_lapdist_m": 3116.680437738978,
+   "last_lapdist_m": 3783.8204467009928,
+   "packet_gaps": 0,
+   "file": "TRFC_data\\ac270\\client_v1\\outputs\\20261126_153122.996\\laps\\20261126_154128.635_states.parquet"
+  }
+ ],
+ "flying_laps_s": [
+  193.301,
+  189.635,
+  191.42,
+  191.811
+ ],
+ "completed": true,
+ "clean": true,
+ "best_s": 189.635,
+ "median_s": 191.6155,
+ "resets": 1,
+ "flags": 2
+}

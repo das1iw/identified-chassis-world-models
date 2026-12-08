@@ -1,0 +1,198 @@
+{
+ "runs": {
+  "e2p_cwm_s201": {
+   "laps": [
+    111.237,
+    111.375,
+    111.208
+   ],
+   "median": 111.237,
+   "resets": 0,
+   "finish": "laps_done",
+   "missing": 0
+  },
+  "e2p_cwm_s202": {
+   "laps": [
+    111.57,
+    111.446,
+    111.675
+   ],
+   "median": 111.57,
+   "resets": 0,
+   "finish": "laps_done",
+   "missing": 0
+  },
+  "e2p_cwm_s203": {
+   "laps": [
+    111.515,
+    111.819,
+    111.681
+   ],
+   "median": 111.681,
+   "resets": 0,
+   "finish": "laps_done",
+   "missing": 0
+  },
+  "e2p_c0_s201": {
+   "laps": [
+    112.034,
+    112.088,
+    111.985
+   ],
+   "median": 112.034,
+   "resets": 0,
+   "finish": "laps_done",
+   "missing": 0
+  },
+  "e2p_c0_s202": {
+   "laps": [
+    111.703,
+    111.74,
+    111.769
+   ],
+   "median": 111.74,
+   "resets": 0,
+   "finish": "laps_done",
+   "missing": 0
+  },
+  "e2p_c0_s203": {
+   "laps": [
+    112.508,
+    112.426,
+    112.429
+   ],
+   "median": 112.429,
+   "resets": 0,
+   "finish": "laps_done",
+   "missing": 0
+  },
+  "e2p_def_s201": {
+   "laps": [
+    114.203,
+    114.73,
+    114.333
+   ],
+   "median": 114.333,
+   "resets": 0,
+   "finish": "laps_done",
+   "missing": 0
+  },
+  "e2p_def_s202": {
+   "laps": [
+    114.031,
+    114.063,
+    114.119
+   ],
+   "median": 114.063,
+   "resets": 0,
+   "finish": "laps_done",
+   "missing": 0
+  },
+  "e2p_def_s203": {
+   "laps": [
+    114.074,
+    114.235,
+    114.296
+   ],
+   "median": 114.235,
+   "resets": 0,
+   "finish": "laps_done",
+   "missing": 0
+  }
+ },
+ "arms": {
+  "cwm": {
+   "run_medians": [
+    111.237,
+    111.57,
+    111.681
+   ],
+   "all_laps": [
+    111.237,
+    111.375,
+    111.208,
+    111.57,
+    111.446,
+    111.675,
+    111.515,
+    111.819,
+    111.681
+   ],
+   "pooled_median": 111.515,
+   "runs_without_laps": 0,
+   "resets": [
+    0,
+    0,
+    0
+   ]
+  },
+  "c0": {
+   "run_medians": [
+    112.034,
+    111.74,
+    112.429
+   ],
+   "all_laps": [
+    112.034,
+    112.088,
+    111.985,
+    111.703,
+    111.74,
+    111.769,
+    112.508,
+    112.426,
+    112.429
+   ],
+   "pooled_median": 112.034,
+   "runs_without_laps": 0,
+   "resets": [
+    0,
+    0,
+    0
+   ]
+  },
+  "def": {
+   "run_medians": [
+    114.333,
+    114.063,
+    114.235
+   ],
+   "all_laps": [
+    114.203,
+    114.73,
+    114.333,
+    114.031,
+    114.063,
+    114.119,
+    114.074,
+    114.235,
+    114.296
+   ],
+   "pooled_median": 114.203,
+   "runs_without_laps": 0,
+   "resets": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "H1": {
+  "pairs_cwm_ahead_of_def": 9,
+  "pairs": 9,
+  "passed": true,
+  "p_exact_if_passed": 0.05
+ },
+ "H2": {
+  "pairs_cwm_ahead_of_c0": 9,
+  "pairs": 9,
+  "passed": true,
+  "p_exact_if_passed": 0.05
+ },
+ "reference_start_policy_ac_2026_10_14": [
+  111.162,
+  111.213,
+  111.176
+ ],
+ "rule": "ranking and tests as frozen in research/291 (E2p design); failures rank last"
+}

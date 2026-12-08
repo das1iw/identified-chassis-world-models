@@ -1,0 +1,229 @@
+[
+ {
+  "nominal_lap": null,
+  "nominal_crash_s": 5553.77734375,
+  "nominal_max_v": 49.79431915283203,
+  "dr_finished": 0.0,
+  "dr_lap_median": null,
+  "dr_crash_s": [
+   5552,
+   5552,
+   5552,
+   5553,
+   5553,
+   5554,
+   5554,
+   5554,
+   5554,
+   5554,
+   5554,
+   5554
+  ],
+  "iter": 0,
+  "file": "ckpt_00000.pt",
+  "wall_s": 5.1,
+  "steps": 262144
+ },
+ {
+  "nominal_lap": 202.74822998046875,
+  "nominal_crash_s": null,
+  "nominal_max_v": 37.95044708251953,
+  "dr_finished": 0.3870967741935484,
+  "dr_lap_median": 204.26795959472656,
+  "dr_crash_s": [
+   940,
+   1844,
+   1845,
+   1846,
+   1847,
+   1851,
+   1852,
+   1855,
+   1858,
+   1859,
+   1865,
+   1876
+  ],
+  "iter": 50,
+  "file": "ckpt_00050.pt",
+  "wall_s": 258.7,
+  "steps": 13369344
+ },
+ {
+  "nominal_lap": 184.99134826660156,
+  "nominal_crash_s": null,
+  "nominal_max_v": 42.4151496887207,
+  "dr_finished": 0.967741935483871,
+  "dr_lap_median": 186.39111328125,
+  "dr_crash_s": [
+   823
+  ],
+  "iter": 100,
+  "file": "ckpt_00100.pt",
+  "wall_s": 511.9,
+  "steps": 26476544
+ },
+ {
+  "nominal_lap": null,
+  "nominal_crash_s": 812.458740234375,
+  "nominal_max_v": 56.131778717041016,
+  "dr_finished": 0.03225806451612903,
+  "dr_lap_median": 176.9127197265625,
+  "dr_crash_s": [
+   785,
+   788,
+   788,
+   789,
+   789,
+   789,
+   790,
+   790,
+   791,
+   791,
+   791,
+   791
+  ],
+  "iter": 150,
+  "file": "ckpt_00150.pt",
+  "wall_s": 727.8,
+  "steps": 39583744
+ },
+ {
+  "nominal_lap": 175.95286560058594,
+  "nominal_crash_s": null,
+  "nominal_max_v": 44.409725189208984,
+  "dr_finished": 0.967741935483871,
+  "dr_lap_median": 177.89254760742188,
+  "dr_crash_s": [
+   1860
+  ],
+  "iter": 200,
+  "file": "ckpt_00200.pt",
+  "wall_s": 937.9,
+  "steps": 52690944
+ },
+ {
+  "nominal_lap": 174.9930419921875,
+  "nominal_crash_s": null,
+  "nominal_max_v": 44.225181579589844,
+  "dr_finished": 1.0,
+  "dr_lap_median": 176.71273803710938,
+  "dr_crash_s": [],
+  "iter": 250,
+  "file": "ckpt_00250.pt",
+  "wall_s": 1138.8,
+  "steps": 65798144
+ },
+ {
+  "nominal_lap": 175.19300842285156,
+  "nominal_crash_s": null,
+  "nominal_max_v": 44.30406951904297,
+  "dr_finished": 0.8064516129032258,
+  "dr_lap_median": 176.8327178955078,
+  "dr_crash_s": [
+   776,
+   777,
+   777,
+   777,
+   5329,
+   5330
+  ],
+  "iter": 300,
+  "file": "ckpt_00300.pt",
+  "wall_s": 1331.5,
+  "steps": 78905344
+ },
+ {
+  "nominal_lap": 174.6331024169922,
+  "nominal_crash_s": null,
+  "nominal_max_v": 44.443397521972656,
+  "dr_finished": 1.0,
+  "dr_lap_median": 176.27281188964844,
+  "dr_crash_s": [],
+  "iter": 350,
+  "file": "ckpt_00350.pt",
+  "wall_s": 1501.2,
+  "steps": 92012544
+ },
+ {
+  "nominal_lap": 173.87322998046875,
+  "nominal_crash_s": null,
+  "nominal_max_v": 44.65218734741211,
+  "dr_finished": 0.5806451612903226,
+  "dr_lap_median": 175.093017578125,
+  "dr_crash_s": [
+   1909,
+   1910,
+   1910,
+   1911,
+   1921,
+   1922,
+   1926,
+   1933,
+   1935,
+   1935,
+   1937,
+   1937
+  ],
+  "iter": 400,
+  "file": "ckpt_00400.pt",
+  "wall_s": 1667.3,
+  "steps": 105119744
+ },
+ {
+  "nominal_lap": 173.7132568359375,
+  "nominal_crash_s": null,
+  "nominal_max_v": 44.589290618896484,
+  "dr_finished": 0.8709677419354839,
+  "dr_lap_median": 175.1929931640625,
+  "dr_crash_s": [
+   964,
+   965,
+   969,
+   3647
+  ],
+  "iter": 450,
+  "file": "ckpt_00450.pt",
+  "wall_s": 1817.3,
+  "steps": 118226944
+ },
+ {
+  "nominal_lap": 173.95321655273438,
+  "nominal_crash_s": null,
+  "nominal_max_v": 44.805938720703125,
+  "dr_finished": 1.0,
+  "dr_lap_median": 175.39295959472656,
+  "dr_crash_s": [],
+  "iter": 500,
+  "file": "ckpt_00500.pt",
+  "wall_s": 1971.1,
+  "steps": 131334144
+ },
+ {
+  "nominal_lap": 173.2733154296875,
+  "nominal_crash_s": null,
+  "nominal_max_v": 44.808834075927734,
+  "dr_finished": 1.0,
+  "dr_lap_median": 175.03302001953125,
+  "dr_crash_s": [],
+  "iter": 550,
+  "file": "ckpt_00550.pt",
+  "wall_s": 2130.5,
+  "steps": 144441344
+ },
+ {
+  "nominal_lap": 173.7532501220703,
+  "nominal_crash_s": null,
+  "nominal_max_v": 44.57036209106445,
+  "dr_finished": 0.9354838709677419,
+  "dr_lap_median": 175.5529327392578,
+  "dr_crash_s": [
+   3635,
+   3639
+  ],
+  "iter": 599,
+  "file": "final.pt",
+  "wall_s": 2278.7,
+  "steps": 157286400
+ }
+]

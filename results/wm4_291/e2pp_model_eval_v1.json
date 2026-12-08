@@ -1,0 +1,200 @@
+{
+ "models": {
+  "CWM": "TRFC_data/ac270/cwm286/C2LFm286_params.json",
+  "DEF": "TRFC_data/ac270/cwm291/default_params.json"
+ },
+ "policies": {
+  "start": "TRFC_data/ac270/cwm291/ppo_e2p_def_s203/final.pt",
+  "cwm_s301": "TRFC_data/ac270/cwm291/ppo_e2pp_cwm_s301/final.pt",
+  "cwm_s302": "TRFC_data/ac270/cwm291/ppo_e2pp_cwm_s302/final.pt",
+  "cwm_s303": "TRFC_data/ac270/cwm291/ppo_e2pp_cwm_s303/final.pt",
+  "c0_s301": "TRFC_data/ac270/cwm291/ppo_e2pp_c0_s301/final.pt",
+  "c0_s302": "TRFC_data/ac270/cwm291/ppo_e2pp_c0_s302/final.pt",
+  "c0_s303": "TRFC_data/ac270/cwm291/ppo_e2pp_c0_s303/final.pt",
+  "def_s301": "TRFC_data/ac270/cwm291/ppo_e2pp_def_s301/final.pt",
+  "def_s302": "TRFC_data/ac270/cwm291/ppo_e2pp_def_s302/final.pt",
+  "def_s303": "TRFC_data/ac270/cwm291/ppo_e2pp_def_s303/final.pt"
+ },
+ "results": {
+  "start": {
+   "CWM": {
+    "nominal_lap": 111.8823013305664,
+    "nominal_crash": false,
+    "dr_finished": 1.0,
+    "dr_lap_median": 112.08230590820312,
+    "dr_lap_p90": 112.48231506347656,
+    "max_tyres_out_nominal": 2
+   },
+   "DEF": {
+    "nominal_lap": null,
+    "nominal_crash": true,
+    "dr_finished": 0.0,
+    "dr_lap_median": null,
+    "dr_lap_p90": null,
+    "max_tyres_out_nominal": 3
+   }
+  },
+  "cwm_s301": {
+   "CWM": {
+    "nominal_lap": 111.48229217529297,
+    "nominal_crash": false,
+    "dr_finished": 1.0,
+    "dr_lap_median": 111.76229858398438,
+    "dr_lap_p90": 112.16230773925781,
+    "max_tyres_out_nominal": 2
+   },
+   "DEF": {
+    "nominal_lap": null,
+    "nominal_crash": true,
+    "dr_finished": 0.0,
+    "dr_lap_median": null,
+    "dr_lap_p90": null,
+    "max_tyres_out_nominal": 3
+   }
+  },
+  "cwm_s302": {
+   "CWM": {
+    "nominal_lap": 111.2422866821289,
+    "nominal_crash": false,
+    "dr_finished": 1.0,
+    "dr_lap_median": 111.52229309082031,
+    "dr_lap_p90": 111.92230224609375,
+    "max_tyres_out_nominal": 2
+   },
+   "DEF": {
+    "nominal_lap": null,
+    "nominal_crash": true,
+    "dr_finished": 0.0,
+    "dr_lap_median": null,
+    "dr_lap_p90": null,
+    "max_tyres_out_nominal": 3
+   }
+  },
+  "cwm_s303": {
+   "CWM": {
+    "nominal_lap": 111.56229400634766,
+    "nominal_crash": false,
+    "dr_finished": 1.0,
+    "dr_lap_median": 111.80229949951172,
+    "dr_lap_p90": 112.36231231689453,
+    "max_tyres_out_nominal": 2
+   },
+   "DEF": {
+    "nominal_lap": null,
+    "nominal_crash": true,
+    "dr_finished": 0.0,
+    "dr_lap_median": null,
+    "dr_lap_p90": null,
+    "max_tyres_out_nominal": 3
+   }
+  },
+  "c0_s301": {
+   "CWM": {
+    "nominal_lap": 111.602294921875,
+    "nominal_crash": false,
+    "dr_finished": 1.0,
+    "dr_lap_median": 111.80229949951172,
+    "dr_lap_p90": 112.20230865478516,
+    "max_tyres_out_nominal": 2
+   },
+   "DEF": {
+    "nominal_lap": null,
+    "nominal_crash": true,
+    "dr_finished": 0.0,
+    "dr_lap_median": null,
+    "dr_lap_p90": null,
+    "max_tyres_out_nominal": 3
+   }
+  },
+  "c0_s302": {
+   "CWM": {
+    "nominal_lap": 111.48229217529297,
+    "nominal_crash": false,
+    "dr_finished": 1.0,
+    "dr_lap_median": 111.72229766845703,
+    "dr_lap_p90": 112.32231140136719,
+    "max_tyres_out_nominal": 2
+   },
+   "DEF": {
+    "nominal_lap": null,
+    "nominal_crash": true,
+    "dr_finished": 0.0,
+    "dr_lap_median": null,
+    "dr_lap_p90": null,
+    "max_tyres_out_nominal": 3
+   }
+  },
+  "c0_s303": {
+   "CWM": {
+    "nominal_lap": 111.72229766845703,
+    "nominal_crash": false,
+    "dr_finished": 1.0,
+    "dr_lap_median": 112.00230407714844,
+    "dr_lap_p90": 112.44231414794922,
+    "max_tyres_out_nominal": 2
+   },
+   "DEF": {
+    "nominal_lap": null,
+    "nominal_crash": true,
+    "dr_finished": 0.0,
+    "dr_lap_median": null,
+    "dr_lap_p90": null,
+    "max_tyres_out_nominal": 3
+   }
+  },
+  "def_s301": {
+   "CWM": {
+    "nominal_lap": 113.20233154296875,
+    "nominal_crash": false,
+    "dr_finished": 1.0,
+    "dr_lap_median": 113.40233612060547,
+    "dr_lap_p90": 113.76234436035156,
+    "max_tyres_out_nominal": 2
+   },
+   "DEF": {
+    "nominal_lap": null,
+    "nominal_crash": true,
+    "dr_finished": 0.03225806451612903,
+    "dr_lap_median": 114.8023681640625,
+    "dr_lap_p90": 114.8023681640625,
+    "max_tyres_out_nominal": 2
+   }
+  },
+  "def_s302": {
+   "CWM": {
+    "nominal_lap": 112.96232604980469,
+    "nominal_crash": false,
+    "dr_finished": 1.0,
+    "dr_lap_median": 113.12232971191406,
+    "dr_lap_p90": 113.5223388671875,
+    "max_tyres_out_nominal": 2
+   },
+   "DEF": {
+    "nominal_lap": 114.40235900878906,
+    "nominal_crash": false,
+    "dr_finished": 0.8064516129032258,
+    "dr_lap_median": 114.64236450195312,
+    "dr_lap_p90": 115.3703842163086,
+    "max_tyres_out_nominal": 2
+   }
+  },
+  "def_s303": {
+   "CWM": {
+    "nominal_lap": 112.68231964111328,
+    "nominal_crash": false,
+    "dr_finished": 0.9032258064516129,
+    "dr_lap_median": 113.06233215332031,
+    "dr_lap_p90": 113.28233337402344,
+    "max_tyres_out_nominal": 2
+   },
+   "DEF": {
+    "nominal_lap": null,
+    "nominal_crash": true,
+    "dr_finished": 0.0,
+    "dr_lap_median": null,
+    "dr_lap_p90": null,
+    "max_tyres_out_nominal": 2
+   }
+  }
+ }
+}

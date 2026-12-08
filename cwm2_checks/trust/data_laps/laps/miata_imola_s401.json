@@ -1,0 +1,51 @@
+{
+ "n_members": 6,
+ "n_dr": 8,
+ "release_finish": true,
+ "release_lap": 148.99806213378906,
+ "member_share": 1.0,
+ "dr_share": 0.75,
+ "member_lap_spread": 0.4399261474609375,
+ "max_tyres_out": 2,
+ "laps": [
+  148.99806213378906,
+  148.71810913085938,
+  148.91807556152344,
+  148.71810913085938,
+  148.63812255859375,
+  148.998046875,
+  149.0780487060547,
+  148.63812255859375,
+  149.47796630859375,
+  150.5577850341797,
+  150.3178253173828,
+  151.15768432617188,
+  null,
+  null,
+  151.63760375976562
+ ],
+ "run": "miata_imola_s401",
+ "car": "miata",
+ "track": "imola",
+ "ckpt": "cwm323/matrix_v1/miata_imola_s401/final.pt",
+ "params": "TRFC_data\\ac270\\cwm323\\joint_v2\\params.json",
+ "resets": 0,
+ "finish": "laps_done",
+ "ac_lap_times": [
+  159.5,
+  154.0,
+  154.0,
+  154.0
+ ],
+ "train_eval": {
+  "nominal_lap": null,
+  "nominal_crash": false,
+  "dr_finished": 0.0,
+  "dr_lap_median": null,
+  "dr_lap_p90": null,
+  "max_tyres_out_nominal": 2
+ },
+ "novelty_p95": 1.522992393444507,
+ "novelty_median": 0.3576377603533821,
+ "seconds": 52.7227783203125
+}

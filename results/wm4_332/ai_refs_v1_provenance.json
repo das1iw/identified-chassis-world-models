@@ -1,0 +1,15 @@
+{
+ "note": "first attempt per cell with a flying lap; GT3 Mugello v1 no lap, v2-v4 Steam launch failures (07 2026-11-09 16:03, 16:11)",
+ "source": {
+  "gt3_mugello": "ai_autopilot_gt3_mugello_v5.json",
+  "gt3_spa": "ai_autopilot_gt3_spa_v1.json",
+  "miata_mugello": "ai_autopilot_miata_mugello_v1.json",
+  "miata_spa": "ai_autopilot_miata_spa_v1.json",
+  "tatuus2_mugello": "ai_autopilot_tatuus2_mugello_v1.json",
+  "tatuus2_spa": "ai_autopilot_tatuus2_spa_v1.json",
+  "bmw1m_mugello": "ai_autopilot_bmw1m_mugello_v1.json",
+  "bmw1m_spa": "ai_autopilot_bmw1m_spa_v1.json",
+  "bmw1m_monza": "ai_autopilot_bmw1m_monza_v1.json",
+  "bmw1m_silverstone": "ai_autopilot_bmw1m_silverstone_v1.json"
+ }
+}

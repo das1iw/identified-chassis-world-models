@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "source_sha256": "2a0571cfb4b98616aa7468beadade2c93b9e9af124257563c927990f6c658690",
+  "source_pins": {
+    "TRFC_data\\ac270\\cwm344\\acruns\\DB_miata_mugello_D_s602\\laps\\20261114_080321.179_states.parquet": "7a6694f5e4364bc4274a4be55f360f8921c0bd33914ccbfc90763696a2b88f5f",
+    "TRFC_data\\ac270\\cwm344\\acruns\\DB_miata_mugello_D_s602\\laps\\20261114_080615.319_states.parquet": "d90b74cb2aaf295a7b5173c7e53a61c3d069426cd7a00948c76ea0e7ec5a44d6",
+    "TRFC_data\\ac270\\cwm344\\acruns\\DB_miata_mugello_D_s602\\laps\\20261114_080909.513_states.parquet": "bdab77f3af2db0b205d7c54fbd3421805a637efbcef38c9ace3f3ae5e7205c41",
+    "TRFC_data\\ac270\\cwm344\\acruns\\DB_miata_mugello_D_s602\\laps\\20261114_081203.662_states.parquet": "51ae955451d9af25412c992951ebd1d89c4cb9a459857dcb026dafc352d86dce",
+    "TRFC_data\\ac270\\cwm344\\acruns\\DB_miata_mugello_D_s602\\laps\\20261114_081458.103_states.parquet": "567cb2eceb29aa87ce3bdd90af3dbac112698e291cb9ba1669ba513fe8c8b5fe"
+  },
+  "guards": [
+    "initial-partial-excluded",
+    "clean-lap-kept",
+    "identical-consecutive-value-unresolved",
+    "off-track-rejected",
+    "invalidated-rejected",
+    "lagging-timer-read-after-update",
+    "late-update-not-reused-by-next-crossing",
+    "leading-timer-read-before-counter",
+    "unchanged-timer-unresolved",
+    "truncated-trace-unresolved",
+    "elapsed-time-agreement-kept",
+    "elapsed-time-disagreement-unresolved"
+  ],
+  "episodes": [
+    {
+      "path": "TRFC_data\\ac270\\cwm344\\acruns\\DB_miata_mugello_D_s602\\laps\\20261114_080321.179_states.parquet",
+      "recorded_rows": 2437,
+      "crossings": [],
+      "observed_wall_span_s": 97.91836369992234,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm344\\acruns\\DB_miata_mugello_D_s602\\laps\\20261114_080615.319_states.parquet",
+      "recorded_rows": 4294,
+      "crossings": [],
+      "observed_wall_span_s": 172.51445580017753,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm344\\acruns\\DB_miata_mugello_D_s602\\laps\\20261114_080909.513_states.parquet",
+      "recorded_rows": 4294,
+      "crossings": [],
+      "observed_wall_span_s": 172.48816630011424,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm344\\acruns\\DB_miata_mugello_D_s602\\laps\\20261114_081203.662_states.parquet",
+      "recorded_rows": 4294,
+      "crossings": [],
+      "observed_wall_span_s": 172.46401460003108,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 3,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm344\\acruns\\DB_miata_mugello_D_s602\\laps\\20261114_081458.103_states.parquet",
+      "recorded_rows": 4297,
+      "crossings": [],
+      "observed_wall_span_s": 172.71359939989634,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 4,
+      "best_lap_register_last_s": 0.0
+    }
+  ],
+  "summary": {
+    "episodes": 5,
+    "recorded_rows": 19616,
+    "recorded_eligible_flying_laps": 0,
+    "lap_times_s": [],
+    "v1_readings_s": [],
+    "timer_lag_rows": [],
+    "elapsed_wall_s": [],
+    "max_abs_timer_minus_elapsed_s": null,
+    "best_recorded_eligible_lap_s": null,
+    "missing_server_steps": 0,
+    "unresolved_crossings": [],
+    "best_lap_register_last_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "settings": {
+    "max_lag": 10,
+    "tol_s": 0.1
+  },
+  "scope": "recorded telemetry checks at sampled instants, no between-sample containment guarantee; every episode first crossing excluded as partial; no resets joined; lap time = the crossing's own iLastTime change (each change used once) within max_lag rows, corroborated by the wall-clock interval between crossings within tol_s; not fresh confirmation"
+}

@@ -1,0 +1,51 @@
+{
+ "n_members": 6,
+ "n_dr": 8,
+ "release_finish": true,
+ "release_lap": 174.39312744140625,
+ "member_share": 1.0,
+ "dr_share": 0.75,
+ "member_lap_spread": 0.7198638916015625,
+ "max_tyres_out": 2,
+ "laps": [
+  174.39312744140625,
+  173.83322143554688,
+  173.79322814941406,
+  173.6732635498047,
+  173.6732635498047,
+  174.11317443847656,
+  173.99319458007812,
+  null,
+  175.31295776367188,
+  null,
+  177.23265075683594,
+  177.3526153564453,
+  174.5531005859375,
+  173.15333557128906,
+  177.632568359375
+ ],
+ "run": "D2_miata_silverstone_s501",
+ "car": "miata",
+ "track": "silverstone",
+ "ckpt": "cwm360/train_v1/D2_miata_silverstone_s501/final.pt",
+ "params": "TRFC_data/ac270/cwm360/params/D2_miata.json",
+ "resets": 0,
+ "finish": "laps_done",
+ "ac_lap_times": [
+  185.0,
+  181.7,
+  182.0,
+  181.8
+ ],
+ "train_eval": {
+  "nominal_lap": null,
+  "nominal_crash": true,
+  "dr_finished": 0.0,
+  "dr_lap_median": null,
+  "dr_lap_p90": null,
+  "max_tyres_out_nominal": 3
+ },
+ "novelty_p95": 1.827179234473958,
+ "novelty_median": 0.314662542025599,
+ "seconds": 50.95089149475098
+}

@@ -1,0 +1,52 @@
+{
+ "n_members": 7,
+ "n_dr": 8,
+ "release_finish": false,
+ "release_lap": null,
+ "member_share": 0.0,
+ "dr_share": 0.25,
+ "member_lap_spread": null,
+ "max_tyres_out": 4,
+ "laps": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  114.40235137939453,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  115.60237884521484
+ ],
+ "run": "B_gt3_mugello_I_s602",
+ "car": "gt3",
+ "track": "mugello",
+ "ckpt": "cwm332/train_v1/B_gt3_mugello_I_s602/final.pt",
+ "params": "TRFC_data\\ac270\\cwm286\\C2LFm286_params.json",
+ "resets": 0,
+ "finish": "laps_done",
+ "ac_lap_times": [
+  118.3,
+  114.2,
+  114.2,
+  114.2
+ ],
+ "train_eval": {
+  "nominal_lap": null,
+  "nominal_crash": true,
+  "dr_finished": 0.41935483870967744,
+  "dr_lap_median": 114.64236450195312,
+  "dr_lap_p90": 115.50638580322266,
+  "max_tyres_out_nominal": 4
+ },
+ "novelty_p95": 0.6938050739370432,
+ "novelty_median": 0.2035418126156084,
+ "seconds": 39.35817861557007
+}

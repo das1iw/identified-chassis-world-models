@@ -1,0 +1,2458 @@
+{
+ "n_runs": 125,
+ "missing": 0,
+ "part_A": {
+  "U": {
+   "other": "U",
+   "p_raw": 4.00543212890625e-05,
+   "n_nonzero": 20,
+   "median_gain_pct": Infinity,
+   "median_gain_common_laps_pct": 3.173901308724632,
+   "lapped_I": 20,
+   "lapped_other": 5,
+   "clean_I": 18,
+   "clean_other": 5,
+   "bar_met": true,
+   "bar_by": "speed",
+   "pairs": [
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 501,
+     "I": 117.037,
+     "other": 116.705,
+     "diff_pct": -0.2836709758452522,
+     "one_no_lap": false
+    },
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 502,
+     "I": 118.134,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 503,
+     "I": 117.604,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 504,
+     "I": 120.775,
+     "other": 118.572,
+     "diff_pct": -1.8240529910991536,
+     "one_no_lap": false
+    },
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 505,
+     "I": 116.003,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 501,
+     "I": 87.49,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 502,
+     "I": 87.0695,
+     "other": 89.833,
+     "diff_pct": 3.173901308724632,
+     "one_no_lap": false
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 503,
+     "I": 88.925,
+     "other": 91.974,
+     "diff_pct": 3.428732077593485,
+     "one_no_lap": false
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 504,
+     "I": 88.649,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 505,
+     "I": 89.16,
+     "other": 97.023,
+     "diff_pct": 8.818977119784657,
+     "one_no_lap": false
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 501,
+     "I": 109.426,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 502,
+     "I": 108.179,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 503,
+     "I": 111.39,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 504,
+     "I": 108.696,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 505,
+     "I": 108.603,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 501,
+     "I": 179.753,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 502,
+     "I": 180.683,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 503,
+     "I": 179.788,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 504,
+     "I": 180.728,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 505,
+     "I": 179.287,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    }
+   ],
+   "p_holm": 4.00543212890625e-05,
+   "significant": true
+  },
+  "S": {
+   "other": "S",
+   "p_raw": 3.814697265625e-06,
+   "n_nonzero": 20,
+   "median_gain_pct": Infinity,
+   "median_gain_common_laps_pct": 0.6893449536125944,
+   "lapped_I": 20,
+   "lapped_other": 3,
+   "clean_I": 18,
+   "clean_other": 3,
+   "bar_met": true,
+   "bar_by": "speed",
+   "pairs": [
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 501,
+     "I": 117.037,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 502,
+     "I": 118.134,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 503,
+     "I": 117.604,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 504,
+     "I": 120.775,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 505,
+     "I": 116.003,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 501,
+     "I": 87.49,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 502,
+     "I": 87.0695,
+     "other": 87.854,
+     "diff_pct": 0.901004370072177,
+     "one_no_lap": false
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 503,
+     "I": 88.925,
+     "other": 89.538,
+     "diff_pct": 0.6893449536125944,
+     "one_no_lap": false
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 504,
+     "I": 88.649,
+     "other": 88.473,
+     "diff_pct": -0.1985357984861667,
+     "one_no_lap": false
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 505,
+     "I": 89.16,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 501,
+     "I": 109.426,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 502,
+     "I": 108.179,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 503,
+     "I": 111.39,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 504,
+     "I": 108.696,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 505,
+     "I": 108.603,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 501,
+     "I": 179.753,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 502,
+     "I": 180.683,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 503,
+     "I": 179.788,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 504,
+     "I": 180.728,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 505,
+     "I": 179.287,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    }
+   ],
+   "p_holm": 7.62939453125e-06,
+   "significant": true
+  },
+  "L": {
+   "other": "L",
+   "p_raw": 1.9073486328125e-06,
+   "n_nonzero": 20,
+   "median_gain_pct": Infinity,
+   "median_gain_common_laps_pct": null,
+   "lapped_I": 20,
+   "lapped_other": 0,
+   "clean_I": 18,
+   "clean_other": 0,
+   "bar_met": true,
+   "bar_by": "speed",
+   "pairs": [
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 501,
+     "I": 117.037,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 502,
+     "I": 118.134,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 503,
+     "I": 117.604,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 504,
+     "I": 120.775,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 505,
+     "I": 116.003,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 501,
+     "I": 87.49,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 502,
+     "I": 87.0695,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 503,
+     "I": 88.925,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 504,
+     "I": 88.649,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 505,
+     "I": 89.16,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 501,
+     "I": 109.426,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 502,
+     "I": 108.179,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 503,
+     "I": 111.39,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 504,
+     "I": 108.696,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 505,
+     "I": 108.603,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 501,
+     "I": 179.753,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 502,
+     "I": 180.683,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 503,
+     "I": 179.788,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 504,
+     "I": 180.728,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 505,
+     "I": 179.287,
+     "other": null,
+     "diff_pct": null,
+     "one_no_lap": true
+    }
+   ],
+   "p_holm": 5.7220458984375e-06,
+   "significant": true
+  },
+  "P1_pass": true,
+  "P2_pass": true,
+  "P3_pass": true
+ },
+ "part_B": {
+  "runs": [
+   {
+    "name": "B_gt3_mugello_I_s601",
+    "car": "gt3",
+    "track": "mugello",
+    "lapped": true,
+    "best": 113.851,
+    "resets": 0,
+    "gap_pct": 3.7517998068055523,
+    "ai": 109.734
+   },
+   {
+    "name": "B_gt3_mugello_I_s602",
+    "car": "gt3",
+    "track": "mugello",
+    "lapped": true,
+    "best": 114.167,
+    "resets": 0,
+    "gap_pct": 4.0397688956932285,
+    "ai": 109.734
+   },
+   {
+    "name": "B_gt3_mugello_I_s603",
+    "car": "gt3",
+    "track": "mugello",
+    "lapped": true,
+    "best": 113.188,
+    "resets": 0,
+    "gap_pct": 3.147611496892493,
+    "ai": 109.734
+   },
+   {
+    "name": "B_gt3_spa_I_s601",
+    "car": "gt3",
+    "track": "spa",
+    "lapped": true,
+    "best": 146.558,
+    "resets": 0,
+    "gap_pct": 2.931509158332402,
+    "ai": 142.384
+   },
+   {
+    "name": "B_gt3_spa_I_s602",
+    "car": "gt3",
+    "track": "spa",
+    "lapped": true,
+    "best": 147.533,
+    "resets": 0,
+    "gap_pct": 3.6162771097876174,
+    "ai": 142.384
+   },
+   {
+    "name": "B_gt3_spa_I_s603",
+    "car": "gt3",
+    "track": "spa",
+    "lapped": true,
+    "best": 148.567,
+    "resets": 0,
+    "gap_pct": 4.342482301382193,
+    "ai": 142.384
+   },
+   {
+    "name": "B_miata_mugello_I_s601",
+    "car": "miata",
+    "track": "mugello",
+    "lapped": true,
+    "best": 158.533,
+    "resets": 0,
+    "gap_pct": 1.1768535123716368,
+    "ai": 156.689
+   },
+   {
+    "name": "B_miata_mugello_I_s602",
+    "car": "miata",
+    "track": "mugello",
+    "lapped": false,
+    "best": null,
+    "resets": 5,
+    "gap_pct": null,
+    "ai": 156.689
+   },
+   {
+    "name": "B_miata_mugello_I_s603",
+    "car": "miata",
+    "track": "mugello",
+    "lapped": true,
+    "best": 158.831,
+    "resets": 0,
+    "gap_pct": 1.3670391667570767,
+    "ai": 156.689
+   },
+   {
+    "name": "B_miata_spa_I_s601",
+    "car": "miata",
+    "track": "spa",
+    "lapped": true,
+    "best": 207.503,
+    "resets": 0,
+    "gap_pct": 0.5875195718669206,
+    "ai": 206.291
+   },
+   {
+    "name": "B_miata_spa_I_s602",
+    "car": "miata",
+    "track": "spa",
+    "lapped": true,
+    "best": 208.393,
+    "resets": 0,
+    "gap_pct": 1.0189489604490762,
+    "ai": 206.291
+   },
+   {
+    "name": "B_miata_spa_I_s603",
+    "car": "miata",
+    "track": "spa",
+    "lapped": true,
+    "best": 207.758,
+    "resets": 0,
+    "gap_pct": 0.7111313629775478,
+    "ai": 206.291
+   },
+   {
+    "name": "B_tatuus2_mugello_I_s601",
+    "car": "tatuus2",
+    "track": "mugello",
+    "lapped": true,
+    "best": 109.828,
+    "resets": 0,
+    "gap_pct": 1.2202315122023133,
+    "ai": 108.504
+   },
+   {
+    "name": "B_tatuus2_mugello_I_s602",
+    "car": "tatuus2",
+    "track": "mugello",
+    "lapped": true,
+    "best": 110.102,
+    "resets": 1,
+    "gap_pct": 1.4727567647275666,
+    "ai": 108.504
+   },
+   {
+    "name": "B_tatuus2_mugello_I_s603",
+    "car": "tatuus2",
+    "track": "mugello",
+    "lapped": true,
+    "best": 110.024,
+    "resets": 0,
+    "gap_pct": 1.4008700140086965,
+    "ai": 108.504
+   },
+   {
+    "name": "B_tatuus2_spa_I_s601",
+    "car": "tatuus2",
+    "track": "spa",
+    "lapped": true,
+    "best": 147.306,
+    "resets": 0,
+    "gap_pct": 2.36549874219957,
+    "ai": 143.902
+   },
+   {
+    "name": "B_tatuus2_spa_I_s602",
+    "car": "tatuus2",
+    "track": "spa",
+    "lapped": true,
+    "best": 146.041,
+    "resets": 0,
+    "gap_pct": 1.4864282636794557,
+    "ai": 143.902
+   },
+   {
+    "name": "B_tatuus2_spa_I_s603",
+    "car": "tatuus2",
+    "track": "spa",
+    "lapped": true,
+    "best": 147.117,
+    "resets": 0,
+    "gap_pct": 2.2341593584522825,
+    "ai": 143.902
+   },
+   {
+    "name": "B_bmw1m_mugello_I_s601",
+    "car": "bmw1m",
+    "track": "mugello",
+    "lapped": true,
+    "best": 135.844,
+    "resets": 0,
+    "gap_pct": 1.460922562141483,
+    "ai": 133.888
+   },
+   {
+    "name": "B_bmw1m_mugello_I_s602",
+    "car": "bmw1m",
+    "track": "mugello",
+    "lapped": true,
+    "best": 136.148,
+    "resets": 0,
+    "gap_pct": 1.6879780114722684,
+    "ai": 133.888
+   },
+   {
+    "name": "B_bmw1m_mugello_I_s603",
+    "car": "bmw1m",
+    "track": "mugello",
+    "lapped": true,
+    "best": 135.4,
+    "resets": 0,
+    "gap_pct": 1.1293021032504784,
+    "ai": 133.888
+   },
+   {
+    "name": "B_bmw1m_spa_I_s601",
+    "car": "bmw1m",
+    "track": "spa",
+    "lapped": true,
+    "best": 172.975,
+    "resets": 0,
+    "gap_pct": 0.1493773050712908,
+    "ai": 172.717
+   },
+   {
+    "name": "B_bmw1m_spa_I_s602",
+    "car": "bmw1m",
+    "track": "spa",
+    "lapped": true,
+    "best": 174.153,
+    "resets": 0,
+    "gap_pct": 0.8314178685363794,
+    "ai": 172.717
+   },
+   {
+    "name": "B_bmw1m_spa_I_s603",
+    "car": "bmw1m",
+    "track": "spa",
+    "lapped": true,
+    "best": 174.333,
+    "resets": 0,
+    "gap_pct": 0.9356345930047334,
+    "ai": 172.717
+   },
+   {
+    "name": "B_bmw1m_monza_I_s601",
+    "car": "bmw1m",
+    "track": "monza",
+    "lapped": true,
+    "best": 134.893,
+    "resets": 0,
+    "gap_pct": 1.6709879706955388,
+    "ai": 132.676
+   },
+   {
+    "name": "B_bmw1m_monza_I_s602",
+    "car": "bmw1m",
+    "track": "monza",
+    "lapped": true,
+    "best": 133.981,
+    "resets": 0,
+    "gap_pct": 0.9835991437788348,
+    "ai": 132.676
+   },
+   {
+    "name": "B_bmw1m_monza_I_s603",
+    "car": "bmw1m",
+    "track": "monza",
+    "lapped": true,
+    "best": 135.377,
+    "resets": 1,
+    "gap_pct": 2.035786427085548,
+    "ai": 132.676
+   },
+   {
+    "name": "B_bmw1m_silverstone_I_s601",
+    "car": "bmw1m",
+    "track": "silverstone",
+    "lapped": true,
+    "best": 152.144,
+    "resets": 0,
+    "gap_pct": 0.7142620726177524,
+    "ai": 151.065
+   },
+   {
+    "name": "B_bmw1m_silverstone_I_s602",
+    "car": "bmw1m",
+    "track": "silverstone",
+    "lapped": true,
+    "best": 153.642,
+    "resets": 1,
+    "gap_pct": 1.7058881938238495,
+    "ai": 151.065
+   },
+   {
+    "name": "B_bmw1m_silverstone_I_s603",
+    "car": "bmw1m",
+    "track": "silverstone",
+    "lapped": true,
+    "best": 151.433,
+    "resets": 0,
+    "gap_pct": 0.2436037467315361,
+    "ai": 151.065
+   }
+  ],
+  "lapped": 29,
+  "of": 30,
+  "median_gap_pct": 1.460922562141483,
+  "cells_without_lap": 0,
+  "B1_pass": true,
+  "B2_pass": true,
+  "B3_pass": true,
+  "B4_laps_pass": true
+ },
+ "part_C": {
+  "H": {
+   "median": 88.649,
+   "clean": 4
+  },
+  "F": {
+   "median": 93.2335,
+   "clean": 1,
+   "slower_than_H_pct": 5.171519137271718
+  },
+  "FG": {
+   "median": 89.571,
+   "clean": 3,
+   "slower_than_H_pct": 1.0400568534331995
+  },
+  "FL": {
+   "median": 89.156,
+   "clean": 5,
+   "slower_than_H_pct": 0.5719184649573091
+  },
+  "C1_pass": true,
+  "C2_pass": true,
+  "C3_pass": false
+ },
+ "runs": {
+  "A_gt3_monza_I_s501": {
+   "name": "A_gt3_monza_I_s501",
+   "laps": [
+    117.032,
+    117.052,
+    117.037
+   ],
+   "resets": 0,
+   "score": 117.037,
+   "best": 117.032,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_gt3_monza_U_s501": {
+   "name": "A_gt3_monza_U_s501",
+   "laps": [
+    117.014,
+    116.678,
+    116.705
+   ],
+   "resets": 0,
+   "score": 116.705,
+   "best": 116.678,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_gt3_monza_S_s501": {
+   "name": "A_gt3_monza_S_s501",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_gt3_monza_L_s501": {
+   "name": "A_gt3_monza_L_s501",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_gt3_monza_I_s502": {
+   "name": "A_gt3_monza_I_s502",
+   "laps": [
+    118.143,
+    118.053,
+    118.134
+   ],
+   "resets": 0,
+   "score": 118.134,
+   "best": 118.053,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_gt3_monza_U_s502": {
+   "name": "A_gt3_monza_U_s502",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_gt3_monza_S_s502": {
+   "name": "A_gt3_monza_S_s502",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_gt3_monza_L_s502": {
+   "name": "A_gt3_monza_L_s502",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_gt3_monza_I_s503": {
+   "name": "A_gt3_monza_I_s503",
+   "laps": [
+    117.609,
+    117.598,
+    117.604
+   ],
+   "resets": 0,
+   "score": 117.604,
+   "best": 117.598,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_gt3_monza_U_s503": {
+   "name": "A_gt3_monza_U_s503",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_gt3_monza_S_s503": {
+   "name": "A_gt3_monza_S_s503",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_gt3_monza_L_s503": {
+   "name": "A_gt3_monza_L_s503",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_gt3_monza_I_s504": {
+   "name": "A_gt3_monza_I_s504",
+   "laps": [
+    120.775,
+    120.758,
+    120.81
+   ],
+   "resets": 0,
+   "score": 120.775,
+   "best": 120.758,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_gt3_monza_U_s504": {
+   "name": "A_gt3_monza_U_s504",
+   "laps": [
+    118.629,
+    118.552,
+    118.572
+   ],
+   "resets": 0,
+   "score": 118.572,
+   "best": 118.552,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_gt3_monza_S_s504": {
+   "name": "A_gt3_monza_S_s504",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_gt3_monza_L_s504": {
+   "name": "A_gt3_monza_L_s504",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_gt3_monza_I_s505": {
+   "name": "A_gt3_monza_I_s505",
+   "laps": [
+    116.045,
+    116.003,
+    115.977
+   ],
+   "resets": 0,
+   "score": 116.003,
+   "best": 115.977,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_gt3_monza_U_s505": {
+   "name": "A_gt3_monza_U_s505",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_gt3_monza_S_s505": {
+   "name": "A_gt3_monza_S_s505",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_gt3_monza_L_s505": {
+   "name": "A_gt3_monza_L_s505",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_gt3_laguna_I_s501": {
+   "name": "A_gt3_laguna_I_s501",
+   "laps": [
+    87.532,
+    87.49,
+    87.476
+   ],
+   "resets": 0,
+   "score": 87.49,
+   "best": 87.476,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_gt3_laguna_U_s501": {
+   "name": "A_gt3_laguna_U_s501",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_gt3_laguna_S_s501": {
+   "name": "A_gt3_laguna_S_s501",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_gt3_laguna_L_s501": {
+   "name": "A_gt3_laguna_L_s501",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_gt3_laguna_I_s502": {
+   "name": "A_gt3_laguna_I_s502",
+   "laps": [
+    87.099,
+    87.04
+   ],
+   "resets": 1,
+   "score": 87.0695,
+   "best": 87.04,
+   "lapped": true,
+   "clean": false,
+   "finish_reason": "laps_done"
+  },
+  "A_gt3_laguna_U_s502": {
+   "name": "A_gt3_laguna_U_s502",
+   "laps": [
+    89.833,
+    89.205,
+    90.027
+   ],
+   "resets": 0,
+   "score": 89.833,
+   "best": 89.205,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_gt3_laguna_S_s502": {
+   "name": "A_gt3_laguna_S_s502",
+   "laps": [
+    87.856,
+    87.854,
+    87.591
+   ],
+   "resets": 0,
+   "score": 87.854,
+   "best": 87.591,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_gt3_laguna_L_s502": {
+   "name": "A_gt3_laguna_L_s502",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_gt3_laguna_I_s503": {
+   "name": "A_gt3_laguna_I_s503",
+   "laps": [
+    88.972,
+    88.925,
+    88.896
+   ],
+   "resets": 0,
+   "score": 88.925,
+   "best": 88.896,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_gt3_laguna_U_s503": {
+   "name": "A_gt3_laguna_U_s503",
+   "laps": [
+    91.76,
+    92.486,
+    91.974
+   ],
+   "resets": 0,
+   "score": 91.974,
+   "best": 91.76,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_gt3_laguna_S_s503": {
+   "name": "A_gt3_laguna_S_s503",
+   "laps": [
+    89.538,
+    89.504,
+    89.552
+   ],
+   "resets": 0,
+   "score": 89.538,
+   "best": 89.504,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_gt3_laguna_L_s503": {
+   "name": "A_gt3_laguna_L_s503",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_gt3_laguna_I_s504": {
+   "name": "A_gt3_laguna_I_s504",
+   "laps": [
+    88.649,
+    88.617,
+    88.695
+   ],
+   "resets": 0,
+   "score": 88.649,
+   "best": 88.617,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_gt3_laguna_U_s504": {
+   "name": "A_gt3_laguna_U_s504",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_gt3_laguna_S_s504": {
+   "name": "A_gt3_laguna_S_s504",
+   "laps": [
+    88.472,
+    88.473,
+    88.757
+   ],
+   "resets": 0,
+   "score": 88.473,
+   "best": 88.472,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_gt3_laguna_L_s504": {
+   "name": "A_gt3_laguna_L_s504",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_gt3_laguna_I_s505": {
+   "name": "A_gt3_laguna_I_s505",
+   "laps": [
+    89.158,
+    89.29,
+    89.16
+   ],
+   "resets": 0,
+   "score": 89.16,
+   "best": 89.158,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_gt3_laguna_U_s505": {
+   "name": "A_gt3_laguna_U_s505",
+   "laps": [
+    97.023,
+    94.806,
+    98.077
+   ],
+   "resets": 0,
+   "score": 97.023,
+   "best": 94.806,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_gt3_laguna_S_s505": {
+   "name": "A_gt3_laguna_S_s505",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_gt3_laguna_L_s505": {
+   "name": "A_gt3_laguna_L_s505",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_tatuus2_imola_I_s501": {
+   "name": "A_tatuus2_imola_I_s501",
+   "laps": [
+    109.426,
+    109.491,
+    109.394
+   ],
+   "resets": 0,
+   "score": 109.426,
+   "best": 109.394,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_tatuus2_imola_U_s501": {
+   "name": "A_tatuus2_imola_U_s501",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_tatuus2_imola_S_s501": {
+   "name": "A_tatuus2_imola_S_s501",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_tatuus2_imola_L_s501": {
+   "name": "A_tatuus2_imola_L_s501",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_tatuus2_imola_I_s502": {
+   "name": "A_tatuus2_imola_I_s502",
+   "laps": [
+    108.029,
+    108.192,
+    108.179
+   ],
+   "resets": 0,
+   "score": 108.179,
+   "best": 108.029,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_tatuus2_imola_U_s502": {
+   "name": "A_tatuus2_imola_U_s502",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_tatuus2_imola_S_s502": {
+   "name": "A_tatuus2_imola_S_s502",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_tatuus2_imola_L_s502": {
+   "name": "A_tatuus2_imola_L_s502",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_tatuus2_imola_I_s503": {
+   "name": "A_tatuus2_imola_I_s503",
+   "laps": [
+    111.352,
+    111.529,
+    111.39
+   ],
+   "resets": 0,
+   "score": 111.39,
+   "best": 111.352,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_tatuus2_imola_U_s503": {
+   "name": "A_tatuus2_imola_U_s503",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_tatuus2_imola_S_s503": {
+   "name": "A_tatuus2_imola_S_s503",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_tatuus2_imola_L_s503": {
+   "name": "A_tatuus2_imola_L_s503",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_tatuus2_imola_I_s504": {
+   "name": "A_tatuus2_imola_I_s504",
+   "laps": [
+    108.946,
+    108.635,
+    108.696
+   ],
+   "resets": 1,
+   "score": 108.696,
+   "best": 108.635,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_tatuus2_imola_U_s504": {
+   "name": "A_tatuus2_imola_U_s504",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_tatuus2_imola_S_s504": {
+   "name": "A_tatuus2_imola_S_s504",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_tatuus2_imola_L_s504": {
+   "name": "A_tatuus2_imola_L_s504",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_tatuus2_imola_I_s505": {
+   "name": "A_tatuus2_imola_I_s505",
+   "laps": [
+    108.543,
+    108.675,
+    108.603
+   ],
+   "resets": 0,
+   "score": 108.603,
+   "best": 108.543,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_tatuus2_imola_U_s505": {
+   "name": "A_tatuus2_imola_U_s505",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_tatuus2_imola_S_s505": {
+   "name": "A_tatuus2_imola_S_s505",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_tatuus2_imola_L_s505": {
+   "name": "A_tatuus2_imola_L_s505",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_miata_silverstone_I_s501": {
+   "name": "A_miata_silverstone_I_s501",
+   "laps": [
+    179.734,
+    179.772
+   ],
+   "resets": 0,
+   "score": 179.753,
+   "best": 179.734,
+   "lapped": true,
+   "clean": false,
+   "finish_reason": "laps_done"
+  },
+  "A_miata_silverstone_U_s501": {
+   "name": "A_miata_silverstone_U_s501",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_miata_silverstone_S_s501": {
+   "name": "A_miata_silverstone_S_s501",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_miata_silverstone_L_s501": {
+   "name": "A_miata_silverstone_L_s501",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_miata_silverstone_I_s502": {
+   "name": "A_miata_silverstone_I_s502",
+   "laps": [
+    180.683,
+    180.696,
+    180.679
+   ],
+   "resets": 0,
+   "score": 180.683,
+   "best": 180.679,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_miata_silverstone_U_s502": {
+   "name": "A_miata_silverstone_U_s502",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_miata_silverstone_S_s502": {
+   "name": "A_miata_silverstone_S_s502",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_miata_silverstone_L_s502": {
+   "name": "A_miata_silverstone_L_s502",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_miata_silverstone_I_s503": {
+   "name": "A_miata_silverstone_I_s503",
+   "laps": [
+    179.764,
+    179.916,
+    179.788
+   ],
+   "resets": 0,
+   "score": 179.788,
+   "best": 179.764,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_miata_silverstone_U_s503": {
+   "name": "A_miata_silverstone_U_s503",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_miata_silverstone_S_s503": {
+   "name": "A_miata_silverstone_S_s503",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_miata_silverstone_L_s503": {
+   "name": "A_miata_silverstone_L_s503",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_miata_silverstone_I_s504": {
+   "name": "A_miata_silverstone_I_s504",
+   "laps": [
+    180.746,
+    180.687,
+    180.728
+   ],
+   "resets": 0,
+   "score": 180.728,
+   "best": 180.687,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_miata_silverstone_U_s504": {
+   "name": "A_miata_silverstone_U_s504",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_miata_silverstone_S_s504": {
+   "name": "A_miata_silverstone_S_s504",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_miata_silverstone_L_s504": {
+   "name": "A_miata_silverstone_L_s504",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_miata_silverstone_I_s505": {
+   "name": "A_miata_silverstone_I_s505",
+   "laps": [
+    179.279,
+    179.327,
+    179.287
+   ],
+   "resets": 0,
+   "score": 179.287,
+   "best": 179.279,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "A_miata_silverstone_U_s505": {
+   "name": "A_miata_silverstone_U_s505",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_miata_silverstone_S_s505": {
+   "name": "A_miata_silverstone_S_s505",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "A_miata_silverstone_L_s505": {
+   "name": "A_miata_silverstone_L_s505",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "C_gt3_laguna_F_s501": {
+   "name": "C_gt3_laguna_F_s501",
+   "laps": [
+    92.364
+   ],
+   "resets": 4,
+   "score": 92.364,
+   "best": 92.364,
+   "lapped": true,
+   "clean": false,
+   "finish_reason": "max_time"
+  },
+  "C_gt3_laguna_FG_s501": {
+   "name": "C_gt3_laguna_FG_s501",
+   "laps": [
+    89.526,
+    89.163,
+    89.252
+   ],
+   "resets": 0,
+   "score": 89.252,
+   "best": 89.163,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "C_gt3_laguna_FL_s501": {
+   "name": "C_gt3_laguna_FL_s501",
+   "laps": [
+    88.367,
+    88.378,
+    88.377
+   ],
+   "resets": 0,
+   "score": 88.377,
+   "best": 88.367,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "C_gt3_laguna_F_s502": {
+   "name": "C_gt3_laguna_F_s502",
+   "laps": [
+    93.754,
+    94.452
+   ],
+   "resets": 1,
+   "score": 94.10300000000001,
+   "best": 93.754,
+   "lapped": true,
+   "clean": false,
+   "finish_reason": "laps_done"
+  },
+  "C_gt3_laguna_FG_s502": {
+   "name": "C_gt3_laguna_FG_s502",
+   "laps": [
+    88.876,
+    88.88,
+    88.851
+   ],
+   "resets": 0,
+   "score": 88.876,
+   "best": 88.851,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "C_gt3_laguna_FL_s502": {
+   "name": "C_gt3_laguna_FL_s502",
+   "laps": [
+    89.156,
+    89.021,
+    89.3
+   ],
+   "resets": 0,
+   "score": 89.156,
+   "best": 89.021,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "C_gt3_laguna_F_s503": {
+   "name": "C_gt3_laguna_F_s503",
+   "laps": [
+    99.376
+   ],
+   "resets": 2,
+   "score": 99.376,
+   "best": 99.376,
+   "lapped": true,
+   "clean": false,
+   "finish_reason": "laps_done"
+  },
+  "C_gt3_laguna_FG_s503": {
+   "name": "C_gt3_laguna_FG_s503",
+   "laps": [
+    90.291,
+    90.314,
+    90.281
+   ],
+   "resets": 0,
+   "score": 90.291,
+   "best": 90.281,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "C_gt3_laguna_FL_s503": {
+   "name": "C_gt3_laguna_FL_s503",
+   "laps": [
+    90.312,
+    89.999,
+    90.317
+   ],
+   "resets": 0,
+   "score": 90.312,
+   "best": 89.999,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "C_gt3_laguna_F_s504": {
+   "name": "C_gt3_laguna_F_s504",
+   "laps": [
+    89.403,
+    89.594,
+    92.064
+   ],
+   "resets": 0,
+   "score": 89.594,
+   "best": 89.403,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "C_gt3_laguna_FG_s504": {
+   "name": "C_gt3_laguna_FG_s504",
+   "laps": [
+    89.718,
+    90.062
+   ],
+   "resets": 1,
+   "score": 89.89,
+   "best": 89.718,
+   "lapped": true,
+   "clean": false,
+   "finish_reason": "laps_done"
+  },
+  "C_gt3_laguna_FL_s504": {
+   "name": "C_gt3_laguna_FL_s504",
+   "laps": [
+    88.696,
+    88.692,
+    88.739
+   ],
+   "resets": 0,
+   "score": 88.696,
+   "best": 88.692,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "C_gt3_laguna_F_s505": {
+   "name": "C_gt3_laguna_F_s505",
+   "laps": [],
+   "resets": 0,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_time"
+  },
+  "C_gt3_laguna_FG_s505": {
+   "name": "C_gt3_laguna_FG_s505",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "C_gt3_laguna_FL_s505": {
+   "name": "C_gt3_laguna_FL_s505",
+   "laps": [
+    90.612,
+    90.377,
+    90.029
+   ],
+   "resets": 0,
+   "score": 90.377,
+   "best": 90.029,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_gt3_mugello_I_s601": {
+   "name": "B_gt3_mugello_I_s601",
+   "laps": [
+    113.884,
+    113.851,
+    113.923
+   ],
+   "resets": 0,
+   "score": 113.884,
+   "best": 113.851,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_gt3_mugello_I_s602": {
+   "name": "B_gt3_mugello_I_s602",
+   "laps": [
+    114.197,
+    114.167,
+    114.23
+   ],
+   "resets": 0,
+   "score": 114.197,
+   "best": 114.167,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_gt3_mugello_I_s603": {
+   "name": "B_gt3_mugello_I_s603",
+   "laps": [
+    113.265,
+    113.188,
+    113.244
+   ],
+   "resets": 0,
+   "score": 113.244,
+   "best": 113.188,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_gt3_spa_I_s601": {
+   "name": "B_gt3_spa_I_s601",
+   "laps": [
+    146.558,
+    146.612
+   ],
+   "resets": 0,
+   "score": 146.58499999999998,
+   "best": 146.558,
+   "lapped": true,
+   "clean": false,
+   "finish_reason": "laps_done"
+  },
+  "B_gt3_spa_I_s602": {
+   "name": "B_gt3_spa_I_s602",
+   "laps": [
+    147.533,
+    147.539,
+    147.594
+   ],
+   "resets": 0,
+   "score": 147.539,
+   "best": 147.533,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_gt3_spa_I_s603": {
+   "name": "B_gt3_spa_I_s603",
+   "laps": [
+    148.639,
+    148.668,
+    148.567
+   ],
+   "resets": 0,
+   "score": 148.639,
+   "best": 148.567,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_miata_mugello_I_s601": {
+   "name": "B_miata_mugello_I_s601",
+   "laps": [
+    158.533,
+    158.549,
+    158.574
+   ],
+   "resets": 0,
+   "score": 158.549,
+   "best": 158.533,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_miata_mugello_I_s602": {
+   "name": "B_miata_mugello_I_s602",
+   "laps": [],
+   "resets": 5,
+   "score": null,
+   "best": null,
+   "lapped": false,
+   "clean": false,
+   "finish_reason": "max_resets"
+  },
+  "B_miata_mugello_I_s603": {
+   "name": "B_miata_mugello_I_s603",
+   "laps": [
+    158.865,
+    158.831,
+    158.87
+   ],
+   "resets": 0,
+   "score": 158.865,
+   "best": 158.831,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_miata_spa_I_s601": {
+   "name": "B_miata_spa_I_s601",
+   "laps": [
+    207.503,
+    207.515,
+    207.524
+   ],
+   "resets": 0,
+   "score": 207.515,
+   "best": 207.503,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_miata_spa_I_s602": {
+   "name": "B_miata_spa_I_s602",
+   "laps": [
+    208.393,
+    208.446
+   ],
+   "resets": 0,
+   "score": 208.4195,
+   "best": 208.393,
+   "lapped": true,
+   "clean": false,
+   "finish_reason": "laps_done"
+  },
+  "B_miata_spa_I_s603": {
+   "name": "B_miata_spa_I_s603",
+   "laps": [
+    207.806,
+    207.767,
+    207.758
+   ],
+   "resets": 0,
+   "score": 207.767,
+   "best": 207.758,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_tatuus2_mugello_I_s601": {
+   "name": "B_tatuus2_mugello_I_s601",
+   "laps": [
+    109.828,
+    109.896,
+    109.917
+   ],
+   "resets": 0,
+   "score": 109.896,
+   "best": 109.828,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_tatuus2_mugello_I_s602": {
+   "name": "B_tatuus2_mugello_I_s602",
+   "laps": [
+    110.176,
+    110.102,
+    110.18
+   ],
+   "resets": 1,
+   "score": 110.176,
+   "best": 110.102,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_tatuus2_mugello_I_s603": {
+   "name": "B_tatuus2_mugello_I_s603",
+   "laps": [
+    110.208,
+    110.024,
+    110.131
+   ],
+   "resets": 0,
+   "score": 110.131,
+   "best": 110.024,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_tatuus2_spa_I_s601": {
+   "name": "B_tatuus2_spa_I_s601",
+   "laps": [
+    147.306,
+    147.329,
+    147.359
+   ],
+   "resets": 0,
+   "score": 147.329,
+   "best": 147.306,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_tatuus2_spa_I_s602": {
+   "name": "B_tatuus2_spa_I_s602",
+   "laps": [
+    146.041,
+    146.138,
+    146.145
+   ],
+   "resets": 0,
+   "score": 146.138,
+   "best": 146.041,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_tatuus2_spa_I_s603": {
+   "name": "B_tatuus2_spa_I_s603",
+   "laps": [
+    147.117,
+    147.213,
+    147.312
+   ],
+   "resets": 0,
+   "score": 147.213,
+   "best": 147.117,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_bmw1m_mugello_I_s601": {
+   "name": "B_bmw1m_mugello_I_s601",
+   "laps": [
+    135.891,
+    135.908,
+    135.844
+   ],
+   "resets": 0,
+   "score": 135.891,
+   "best": 135.844,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_bmw1m_mugello_I_s602": {
+   "name": "B_bmw1m_mugello_I_s602",
+   "laps": [
+    136.148,
+    136.28,
+    136.213
+   ],
+   "resets": 0,
+   "score": 136.213,
+   "best": 136.148,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_bmw1m_mugello_I_s603": {
+   "name": "B_bmw1m_mugello_I_s603",
+   "laps": [
+    135.4,
+    135.401,
+    135.461
+   ],
+   "resets": 0,
+   "score": 135.401,
+   "best": 135.4,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_bmw1m_spa_I_s601": {
+   "name": "B_bmw1m_spa_I_s601",
+   "laps": [
+    172.975,
+    172.99,
+    173.049
+   ],
+   "resets": 0,
+   "score": 172.99,
+   "best": 172.975,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_bmw1m_spa_I_s602": {
+   "name": "B_bmw1m_spa_I_s602",
+   "laps": [
+    174.177,
+    174.203,
+    174.153
+   ],
+   "resets": 0,
+   "score": 174.177,
+   "best": 174.153,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_bmw1m_spa_I_s603": {
+   "name": "B_bmw1m_spa_I_s603",
+   "laps": [
+    174.372,
+    174.365,
+    174.333
+   ],
+   "resets": 0,
+   "score": 174.365,
+   "best": 174.333,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_bmw1m_monza_I_s601": {
+   "name": "B_bmw1m_monza_I_s601",
+   "laps": [
+    134.893,
+    134.938,
+    134.992
+   ],
+   "resets": 0,
+   "score": 134.938,
+   "best": 134.893,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_bmw1m_monza_I_s602": {
+   "name": "B_bmw1m_monza_I_s602",
+   "laps": [
+    133.981,
+    134.052,
+    134.045
+   ],
+   "resets": 0,
+   "score": 134.045,
+   "best": 133.981,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_bmw1m_monza_I_s603": {
+   "name": "B_bmw1m_monza_I_s603",
+   "laps": [
+    135.385,
+    135.393,
+    135.377
+   ],
+   "resets": 1,
+   "score": 135.385,
+   "best": 135.377,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_bmw1m_silverstone_I_s601": {
+   "name": "B_bmw1m_silverstone_I_s601",
+   "laps": [
+    152.144,
+    152.148,
+    152.235
+   ],
+   "resets": 0,
+   "score": 152.148,
+   "best": 152.144,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  },
+  "B_bmw1m_silverstone_I_s602": {
+   "name": "B_bmw1m_silverstone_I_s602",
+   "laps": [
+    153.642,
+    153.76
+   ],
+   "resets": 1,
+   "score": 153.701,
+   "best": 153.642,
+   "lapped": true,
+   "clean": false,
+   "finish_reason": "laps_done"
+  },
+  "B_bmw1m_silverstone_I_s603": {
+   "name": "B_bmw1m_silverstone_I_s603",
+   "laps": [
+    151.45,
+    151.683,
+    151.433
+   ],
+   "resets": 0,
+   "score": 151.45,
+   "best": 151.433,
+   "lapped": true,
+   "clean": true,
+   "finish_reason": "laps_done"
+  }
+ },
+ "plan_sha256": "93f2b599245b60e9a0d7c18a255cfbe93d647028a54ff388d77fb900733e97bf"
+}

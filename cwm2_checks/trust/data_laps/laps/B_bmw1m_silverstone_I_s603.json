@@ -1,0 +1,52 @@
+{
+ "n_members": 7,
+ "n_dr": 8,
+ "release_finish": true,
+ "release_lap": 144.9582977294922,
+ "member_share": 1.0,
+ "dr_share": 1.0,
+ "member_lap_spread": 0.5199127197265625,
+ "max_tyres_out": 2,
+ "laps": [
+  144.9582977294922,
+  144.75833129882812,
+  145.0382843017578,
+  144.51837158203125,
+  144.51837158203125,
+  144.79832458496094,
+  144.87831115722656,
+  144.75833129882812,
+  145.7981719970703,
+  145.47821044921875,
+  145.9181365966797,
+  146.47804260253906,
+  146.47804260253906,
+  145.23825073242188,
+  144.19842529296875,
+  147.39788818359375
+ ],
+ "run": "B_bmw1m_silverstone_I_s603",
+ "car": "bmw1m",
+ "track": "silverstone",
+ "ckpt": "cwm332/train_v1/B_bmw1m_silverstone_I_s603/final.pt",
+ "params": "TRFC_data\\ac270\\cwm332\\bmw1m_joint\\params.json",
+ "resets": 0,
+ "finish": "laps_done",
+ "ac_lap_times": [
+  153.6,
+  151.4,
+  151.7,
+  151.4
+ ],
+ "train_eval": {
+  "nominal_lap": null,
+  "nominal_crash": true,
+  "dr_finished": 0.0,
+  "dr_lap_median": null,
+  "dr_lap_p90": null,
+  "max_tyres_out_nominal": 3
+ },
+ "novelty_p95": 2.9261387985417335,
+ "novelty_median": 0.6493261494504423,
+ "seconds": 50.57266020774841
+}

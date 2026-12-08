@@ -1,0 +1,167 @@
+{
+ "prefix": "e2pp",
+ "runs": {
+  "e2pp_cwm_s301": {
+   "laps": [
+    112.62,
+    112.59,
+    112.639
+   ],
+   "median": 112.62,
+   "resets": 0,
+   "finish": "laps_done",
+   "missing": 0
+  },
+  "e2pp_cwm_s302": {
+   "laps": [
+    112.299,
+    112.616,
+    112.66
+   ],
+   "median": 112.616,
+   "resets": 0,
+   "finish": "laps_done",
+   "missing": 0
+  },
+  "e2pp_cwm_s303": {
+   "laps": [
+    112.866,
+    112.985,
+    112.791
+   ],
+   "median": 112.866,
+   "resets": 0,
+   "finish": "laps_done",
+   "missing": 0
+  },
+  "e2pp_c0_s301": {
+   "laps": [
+    112.642,
+    112.708,
+    112.524
+   ],
+   "median": 112.642,
+   "resets": 0,
+   "finish": "laps_done",
+   "missing": 0
+  },
+  "e2pp_c0_s302": {
+   "laps": [
+    112.41,
+    112.378,
+    112.366
+   ],
+   "median": 112.378,
+   "resets": 0,
+   "finish": "laps_done",
+   "missing": 0
+  },
+  "e2pp_c0_s303": {
+   "laps": [
+    113.032,
+    113.059,
+    112.776
+   ],
+   "median": 113.032,
+   "resets": 0,
+   "finish": "laps_done",
+   "missing": 0
+  },
+  "e2pp_def_s301": {
+   "laps": [
+    116.079,
+    115.879,
+    116.006
+   ],
+   "median": 116.006,
+   "resets": 0,
+   "finish": "laps_done",
+   "missing": 0
+  },
+  "e2pp_def_s302": {
+   "laps": [
+    114.605,
+    114.474,
+    114.326
+   ],
+   "median": 114.474,
+   "resets": 0,
+   "finish": "laps_done",
+   "missing": 0
+  },
+  "e2pp_def_s303": {
+   "laps": [
+    114.581,
+    114.577,
+    114.494
+   ],
+   "median": 114.577,
+   "resets": 0,
+   "finish": "laps_done",
+   "missing": 0
+  }
+ },
+ "arms": {
+  "cwm": {
+   "run_medians": [
+    112.62,
+    112.616,
+    112.866
+   ],
+   "pooled_median": 112.639,
+   "runs_without_laps": 0,
+   "resets": [
+    0,
+    0,
+    0
+   ]
+  },
+  "c0": {
+   "run_medians": [
+    112.642,
+    112.378,
+    113.032
+   ],
+   "pooled_median": 112.642,
+   "runs_without_laps": 0,
+   "resets": [
+    0,
+    0,
+    0
+   ]
+  },
+  "def": {
+   "run_medians": [
+    116.006,
+    114.474,
+    114.577
+   ],
+   "pooled_median": 114.581,
+   "runs_without_laps": 0,
+   "resets": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "H1": {
+  "pairs_cwm_ahead_of_def": 9,
+  "pairs": 9,
+  "passed": true,
+  "p_exact_if_passed": 0.05
+ },
+ "H2": {
+  "pairs_cwm_ahead_of_c0": 5,
+  "pairs": 9,
+  "passed": false,
+  "p_exact_if_passed": 0.05
+ },
+ "H3": {
+  "cwm_runs_below_start": 3,
+  "runs": 3,
+  "start_median": 114.235,
+  "passed": true
+ },
+ "rule": "frozen in research/291; failures rank last; ties count against the hypothesis"
+}

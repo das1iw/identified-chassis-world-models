@@ -1,0 +1,52 @@
+{
+ "n_members": 7,
+ "n_dr": 8,
+ "release_finish": true,
+ "release_lap": 87.4818115234375,
+ "member_share": 1.0,
+ "dr_share": 0.875,
+ "member_lap_spread": 0.6800155639648438,
+ "max_tyres_out": 2,
+ "laps": [
+  87.4818115234375,
+  87.32180786132812,
+  87.00180053710938,
+  87.16180419921875,
+  87.16180419921875,
+  87.68181610107422,
+  87.28180694580078,
+  87.08180236816406,
+  88.04182434082031,
+  87.92182159423828,
+  null,
+  88.4018325805664,
+  88.08182525634766,
+  87.44181060791016,
+  87.28180694580078,
+  88.96184539794922
+ ],
+ "run": "A_gt3_laguna_I_s502",
+ "car": "gt3",
+ "track": "laguna",
+ "ckpt": "cwm332/train_v1/A_gt3_laguna_I_s502/final.pt",
+ "params": "TRFC_data\\ac270\\cwm286\\C2LFm286_params.json",
+ "resets": 1,
+ "finish": "laps_done",
+ "ac_lap_times": [
+  88.2,
+  87.1,
+  87.1,
+  87.0
+ ],
+ "train_eval": {
+  "nominal_lap": null,
+  "nominal_crash": true,
+  "dr_finished": 0.0,
+  "dr_lap_median": null,
+  "dr_lap_p90": null,
+  "max_tyres_out_nominal": 3
+ },
+ "novelty_p95": 0.8581334333199712,
+ "novelty_median": 0.2901444380859732,
+ "seconds": 27.752461433410645
+}

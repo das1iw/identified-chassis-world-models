@@ -1,0 +1,13 @@
+{
+ "base": {
+  "rc": 1,
+  "file": "TRFC_data\\ac270\\cwm344\\dev\\gate_a\\gateA_base\\final.pt",
+  "exists": true
+ },
+ "patch": {
+  "rc": 1,
+  "file": "TRFC_data\\ac270\\cwm344\\dev\\gate_a\\gateA_patch\\final.pt",
+  "exists": true
+ },
+ "pass": false
+}

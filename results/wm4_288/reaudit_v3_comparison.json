@@ -1,0 +1,2303 @@
+{
+ "summary": {
+  "runs": 133,
+  "runs_changed": 0,
+  "laps_v2": 357,
+  "laps_v3": 357,
+  "max_abs_timer_minus_elapsed_s": 0.040193500001734606,
+  "unresolved_reasons": [
+   "no own timer event within max_lag rows (unchanged register, late update or truncated trace)"
+  ]
+ },
+ "changed": [],
+ "runs": [
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_C2LFk85_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_C2LFk85_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_C2LFk85",
+   "v2_laps": [
+    111.803,
+    111.778,
+    111.821
+   ],
+   "v3_laps": [
+    111.803,
+    111.778,
+    111.821
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.007746399998808329,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_cf1_A1_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_cf1_A1_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_cf1_A1",
+   "v2_laps": [
+    110.844,
+    110.983,
+    110.863
+   ],
+   "v3_laps": [
+    110.844,
+    110.983,
+    110.863
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.016581900002904604,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_cf1_A2_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_cf1_A2_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_cf1_A2",
+   "v2_laps": [
+    110.847,
+    110.916,
+    110.844
+   ],
+   "v3_laps": [
+    110.847,
+    110.916,
+    110.844
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.012708900000021117,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_cf1_A3_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_cf1_A3_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_cf1_A3",
+   "v2_laps": [
+    111.03,
+    110.979,
+    111.001
+   ],
+   "v3_laps": [
+    111.03,
+    110.979,
+    111.001
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.03269959999650496,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_cf1_A4_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_cf1_A4_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_cf1_A4",
+   "v2_laps": [
+    111.001,
+    110.823,
+    110.843
+   ],
+   "v3_laps": [
+    111.001,
+    110.823,
+    110.843
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.019956400000253893,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_cf1_B1_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_cf1_B1_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_cf1_B1",
+   "v2_laps": [
+    111.106,
+    111.084,
+    111.086
+   ],
+   "v3_laps": [
+    111.106,
+    111.084,
+    111.086
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.01943279999954939,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_cf1_B2_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_cf1_B2_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_cf1_B2",
+   "v2_laps": [
+    111.012,
+    111.127,
+    111.056
+   ],
+   "v3_laps": [
+    111.012,
+    111.127,
+    111.056
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.021562999997229326,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_cf1_B3_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_cf1_B3_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_cf1_B3",
+   "v2_laps": [
+    111.084,
+    111.087,
+    111.077
+   ],
+   "v3_laps": [
+    111.084,
+    111.087,
+    111.077
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.02187919999461485,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_cf1_B4_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_cf1_B4_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_cf1_B4",
+   "v2_laps": [
+    111.078,
+    111.087,
+    111.132
+   ],
+   "v3_laps": [
+    111.078,
+    111.087,
+    111.132
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.019525500000341367,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_g0z3c_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_g0z3c_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_g0z3c",
+   "v2_laps": [
+    111.351,
+    112.446,
+    111.307
+   ],
+   "v3_laps": [
+    111.351,
+    112.446,
+    111.307
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.025878999997161145,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k69tz_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k69tz_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k69tz",
+   "v2_laps": [
+    111.211,
+    111.133,
+    111.173
+   ],
+   "v3_laps": [
+    111.211,
+    111.133,
+    111.173
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.019408499998647244,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k85s88tz_b_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k85s88tz_b_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k85s88tz_b",
+   "v2_laps": [
+    111.04,
+    111.07,
+    111.03
+   ],
+   "v3_laps": [
+    111.04,
+    111.07,
+    111.03
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.015163100000506802,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k85s88tz_c_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k85s88tz_c_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k85s88tz_c",
+   "v2_laps": [
+    111.025,
+    111.066
+   ],
+   "v3_laps": [
+    111.025,
+    111.066
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.03296870000011154,
+   "v3_unresolved": [
+    {
+     "path": "TRFC_data\\ac270\\cwm288\\ac_k85s88tz_c\\laps\\20261014_155622.250_states.parquet",
+     "crossing_index": 11060,
+     "reason": "no own timer event within max_lag rows (unchanged register, late update or truncated trace)"
+    }
+   ]
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k85s88tz_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k85s88tz_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k85s88tz",
+   "v2_laps": [
+    111.019,
+    111.075,
+    111.123
+   ],
+   "v3_laps": [
+    111.019,
+    111.075,
+    111.123
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.035396999998923206,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k85s89tz_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k85s89tz_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k85s89tz",
+   "v2_laps": [
+    111.249,
+    111.257,
+    111.162
+   ],
+   "v3_laps": [
+    111.249,
+    111.257,
+    111.162
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.02934339999754343,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k85s89tzp_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k85s89tzp_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k85s89tzp",
+   "v2_laps": [
+    111.212,
+    111.139,
+    111.128
+   ],
+   "v3_laps": [
+    111.212,
+    111.139,
+    111.128
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.023456700000068054,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k85s90tz_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k85s90tz_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k85s90tz",
+   "v2_laps": [
+    111.228,
+    111.203,
+    111.224
+   ],
+   "v3_laps": [
+    111.228,
+    111.203,
+    111.224
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.016661999999840305,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k88tz_bm733_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k88tz_bm733_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k88tz_bm733",
+   "v2_laps": [],
+   "v3_laps": [],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": null,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k88tz_bm738_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k88tz_bm738_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k88tz_bm738",
+   "v2_laps": [],
+   "v3_laps": [],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": null,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k88tz_bm742_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k88tz_bm742_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k88tz_bm742",
+   "v2_laps": [],
+   "v3_laps": [],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": null,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k88tz_bm746_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k88tz_bm746_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k88tz_bm746",
+   "v2_laps": [],
+   "v3_laps": [],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": null,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k88tz_gh_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k88tz_gh_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k88tz_gh",
+   "v2_laps": [
+    111.582,
+    111.627,
+    111.492
+   ],
+   "v3_laps": [
+    111.582,
+    111.627,
+    111.492
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.032634500001037736,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k88tz_ghu_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k88tz_ghu_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k88tz_ghu",
+   "v2_laps": [
+    111.148,
+    111.061,
+    111.011
+   ],
+   "v3_laps": [
+    111.148,
+    111.061,
+    111.011
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.024358899999725736,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k88tz_pp738_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k88tz_pp738_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k88tz_pp738",
+   "v2_laps": [
+    111.798,
+    111.636,
+    111.397
+   ],
+   "v3_laps": [
+    111.798,
+    111.636,
+    111.397
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.040193500001734606,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k88tz_pp738g_L2773_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k88tz_pp738g_L2773_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k88tz_pp738g_L2773",
+   "v2_laps": [
+    111.108,
+    110.979,
+    111.096
+   ],
+   "v3_laps": [
+    111.108,
+    110.979,
+    111.096
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.009248099995431858,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k88tz_pp738g_L2773ff_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k88tz_pp738g_L2773ff_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k88tz_pp738g_L2773ff",
+   "v2_laps": [
+    110.854,
+    110.886,
+    110.83
+   ],
+   "v3_laps": [
+    110.854,
+    110.886,
+    110.83
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.024739200002571238,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k88tz_pp738g_L2773p_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k88tz_pp738g_L2773p_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k88tz_pp738g_L2773p",
+   "v2_laps": [
+    111.178,
+    111.016,
+    111.043
+   ],
+   "v3_laps": [
+    111.178,
+    111.016,
+    111.043
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.014759199996134953,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k88tz_pp738g_L2776_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k88tz_pp738g_L2776_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k88tz_pp738g_L2776",
+   "v2_laps": [
+    111.011,
+    110.927,
+    110.937
+   ],
+   "v3_laps": [
+    111.011,
+    110.927,
+    110.937
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.030802700001103744,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k88tz_pp738g_L2776ff_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k88tz_pp738g_L2776ff_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k88tz_pp738g_L2776ff",
+   "v2_laps": [
+    111.134,
+    110.901,
+    110.933
+   ],
+   "v3_laps": [
+    111.134,
+    110.901,
+    110.933
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.019118400004103364,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k88tz_pp738g_r2_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k88tz_pp738g_r2_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k88tz_pp738g_r2",
+   "v2_laps": [
+    110.912,
+    111.107,
+    110.923
+   ],
+   "v3_laps": [
+    110.912,
+    111.107,
+    110.923
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.017924299999549476,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k88tz_pp738g_rog_pcap_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k88tz_pp738g_rog_pcap_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k88tz_pp738g_rog_pcap",
+   "v2_laps": [
+    111.141,
+    111.024,
+    111.041
+   ],
+   "v3_laps": [
+    111.141,
+    111.024,
+    111.041
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.009357699996670021,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k88tz_pp738g_rog_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k88tz_pp738g_rog_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k88tz_pp738g_rog",
+   "v2_laps": [
+    110.996,
+    111.009,
+    111.037
+   ],
+   "v3_laps": [
+    110.996,
+    111.009,
+    111.037
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.01858160000200826,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k88tz_pp738g_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k88tz_pp738g_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k88tz_pp738g",
+   "v2_laps": [
+    110.938,
+    110.922,
+    110.934
+   ],
+   "v3_laps": [
+    110.938,
+    110.922,
+    110.934
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.02152850000263129,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k88tz_pp741_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k88tz_pp741_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k88tz_pp741",
+   "v2_laps": [
+    112.31,
+    112.444,
+    111.713
+   ],
+   "v3_laps": [
+    112.31,
+    112.444,
+    111.713
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.007526099997861024,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_k88tz_pp742g_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_k88tz_pp742g_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_k88tz_pp742g",
+   "v2_laps": [
+    111.091,
+    111.007,
+    110.917
+   ],
+   "v3_laps": [
+    111.091,
+    111.007,
+    110.917
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.019372899999837045,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_m286k69_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_m286k69_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_m286k69",
+   "v2_laps": [
+    111.495,
+    111.262,
+    111.439
+   ],
+   "v3_laps": [
+    111.495,
+    111.262,
+    111.439
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.02426990000063256,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_m286k85_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_m286k85_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_m286k85",
+   "v2_laps": [
+    111.197,
+    111.674,
+    111.404
+   ],
+   "v3_laps": [
+    111.197,
+    111.674,
+    111.404
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.015675999999189116,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_m286k85s89_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_m286k85s89_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_m286k85s89",
+   "v2_laps": [
+    111.467,
+    111.432,
+    111.46
+   ],
+   "v3_laps": [
+    111.467,
+    111.432,
+    111.46
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.030069299999880172,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_m286kdef_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_m286kdef_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_m286kdef",
+   "v2_laps": [
+    112.13,
+    112.26,
+    112.112
+   ],
+   "v3_laps": [
+    112.13,
+    112.26,
+    112.112
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.014213100000148415,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_m286kz_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_m286kz_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_m286kz",
+   "v2_laps": [
+    111.731,
+    111.985,
+    111.817
+   ],
+   "v3_laps": [
+    111.731,
+    111.985,
+    111.817
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.02502099999969687,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_rec_b_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_rec_b_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_rec_b",
+   "v2_laps": [
+    111.254,
+    111.198,
+    111.186
+   ],
+   "v3_laps": [
+    111.254,
+    111.198,
+    111.186
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.012738300001416292,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_rec_c_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_rec_c_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_rec_c",
+   "v2_laps": [
+    111.208,
+    111.155,
+    111.134
+   ],
+   "v3_laps": [
+    111.208,
+    111.155,
+    111.134
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.02658570000002669,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_rec_d_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_rec_d_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_rec_d",
+   "v2_laps": [
+    111.193,
+    111.146,
+    111.206
+   ],
+   "v3_laps": [
+    111.193,
+    111.146,
+    111.206
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.0275366000004027,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_rec_gh_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_rec_gh_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_rec_gh",
+   "v2_laps": [
+    111.54,
+    111.613,
+    111.542
+   ],
+   "v3_laps": [
+    111.54,
+    111.613,
+    111.542
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.015199000002169782,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_rec_ghu_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_rec_ghu_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_rec_ghu",
+   "v2_laps": [
+    111.272,
+    111.184,
+    111.187
+   ],
+   "v3_laps": [
+    111.272,
+    111.184,
+    111.187
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.014357900000433688,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_rec_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_rec_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_rec",
+   "v2_laps": [
+    111.162,
+    111.213,
+    111.176
+   ],
+   "v3_laps": [
+    111.162,
+    111.213,
+    111.176
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.010598800000096276,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_tz3_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_tz3_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_tz3",
+   "v2_laps": [
+    111.284,
+    111.287,
+    111.278
+   ],
+   "v3_laps": [
+    111.284,
+    111.287,
+    111.278
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.031258999999764114,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_tzp88_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_tzp88_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_tzp88",
+   "v2_laps": [
+    111.25,
+    111.246,
+    111.24
+   ],
+   "v3_laps": [
+    111.25,
+    111.246,
+    111.24
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.011472699998407165,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_tzp89_gu_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_tzp89_gu_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_tzp89_gu",
+   "v2_laps": [
+    111.063,
+    111.091,
+    111.066
+   ],
+   "v3_laps": [
+    111.063,
+    111.091,
+    111.066
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.01933860000245602,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_tzp89_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_tzp89_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_tzp89",
+   "v2_laps": [
+    111.031,
+    111.056,
+    111.062
+   ],
+   "v3_laps": [
+    111.031,
+    111.056,
+    111.062
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.027149700000393295,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_tzp89c_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_tzp89c_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_tzp89c",
+   "v2_laps": [
+    111.1,
+    111.138,
+    111.267
+   ],
+   "v3_laps": [
+    111.1,
+    111.138,
+    111.267
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.007326499994093183,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_tzp91_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_tzp91_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_tzp91",
+   "v2_laps": [
+    111.249,
+    111.141,
+    111.167
+   ],
+   "v3_laps": [
+    111.249,
+    111.141,
+    111.167
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.018183900003734266,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_tzp92_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_tzp92_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_tzp92",
+   "v2_laps": [
+    111.132,
+    111.055,
+    111.097
+   ],
+   "v3_laps": [
+    111.132,
+    111.055,
+    111.097
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.016144600004068366,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\lap_audit2_ac_tzp93_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_ac_tzp93_v3.json",
+   "run": "TRFC_data\\ac270\\cwm288\\ac_tzp93",
+   "v2_laps": [
+    111.236,
+    111.175,
+    111.182
+   ],
+   "v3_laps": [
+    111.236,
+    111.175,
+    111.182
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.03816050000308735,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_A1f_p60_it125_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_A1f_p60_it125_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_A1f_p60_it125",
+   "v2_laps": [],
+   "v3_laps": [],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": null,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_A1k_p60_it225b_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_A1k_p60_it225b_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_A1k_p60_it225b",
+   "v2_laps": [],
+   "v3_laps": [],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": null,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_A2_it275_fix_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_A2_it275_fix_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_A2_it275_fix",
+   "v2_laps": [
+    126.184,
+    126.141,
+    126.188
+   ],
+   "v3_laps": [
+    126.184,
+    126.141,
+    126.188
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.008915399981660244,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_A2_it275_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_A2_it275_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_A2_it275",
+   "v2_laps": [],
+   "v3_laps": [],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": null,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_A2_it950_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_A2_it950_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_A2_it950",
+   "v2_laps": [],
+   "v3_laps": [],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": null,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_A2_it950b_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_A2_it950b_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_A2_it950b",
+   "v2_laps": [
+    119.547,
+    119.794,
+    119.3
+   ],
+   "v3_laps": [
+    119.547,
+    119.794,
+    119.3
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.01910490005090537,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C0d_it550_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C0d_it550_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C0d_it550",
+   "v2_laps": [],
+   "v3_laps": [],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": null,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C0n_it200_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C0n_it200_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C0n_it200",
+   "v2_laps": [],
+   "v3_laps": [],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": null,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C0w2_it1425_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C0w2_it1425_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C0w2_it1425",
+   "v2_laps": [],
+   "v3_laps": [],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": null,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C0w_it200_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C0w_it200_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C0w_it200",
+   "v2_laps": [
+    116.601,
+    116.514,
+    116.509,
+    116.591
+   ],
+   "v3_laps": [
+    116.601,
+    116.514,
+    116.509,
+    116.591
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.028279800006188793,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C0w_it400_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C0w_it400_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C0w_it400",
+   "v2_laps": [
+    117.115,
+    117.942,
+    116.99,
+    117.111
+   ],
+   "v3_laps": [
+    117.115,
+    117.942,
+    116.99,
+    117.111
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.02885479995607909,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C2LFBm83_final_gmnb_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C2LFBm83_final_gmnb_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C2LFBm83_final_gmnb",
+   "v2_laps": [
+    113.68,
+    113.702,
+    113.713,
+    113.693
+   ],
+   "v3_laps": [
+    113.68,
+    113.702,
+    113.713,
+    113.693
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.02555899992120203,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C2LFm81_final_gmnb_r2_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C2LFm81_final_gmnb_r2_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C2LFm81_final_gmnb_r2",
+   "v2_laps": [
+    112.657,
+    112.663,
+    112.636,
+    112.667,
+    112.651,
+    112.658
+   ],
+   "v3_laps": [
+    112.657,
+    112.663,
+    112.636,
+    112.667,
+    112.651,
+    112.658
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.01878999993111563,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C2LFm81_final_gmnb_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C2LFm81_final_gmnb_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C2LFm81_final_gmnb",
+   "v2_laps": [
+    112.664,
+    112.647,
+    112.675
+   ],
+   "v3_laps": [
+    112.664,
+    112.647,
+    112.675
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.01376060001645385,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C2LFm84_final_gmnb_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C2LFm84_final_gmnb_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C2LFm84_final_gmnb",
+   "v2_laps": [
+    113.042,
+    113.015,
+    112.939,
+    113.028
+   ],
+   "v3_laps": [
+    113.042,
+    113.015,
+    112.939,
+    113.028
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.03471419990249558,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C2LFm85_final_gmnb_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C2LFm85_final_gmnb_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C2LFm85_final_gmnb",
+   "v2_laps": [
+    113.668,
+    113.68,
+    113.613,
+    113.669
+   ],
+   "v3_laps": [
+    113.668,
+    113.68,
+    113.613,
+    113.669
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.03519239992090206,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C2Lm_325_gmnb_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C2Lm_325_gmnb_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C2Lm_325_gmnb",
+   "v2_laps": [
+    113.359
+   ],
+   "v3_laps": [
+    113.359
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.02245570002962438,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C2Lm_final_gmnb_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C2Lm_final_gmnb_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C2Lm_final_gmnb",
+   "v2_laps": [
+    112.891,
+    112.893,
+    112.968,
+    112.859
+   ],
+   "v3_laps": [
+    112.891,
+    112.893,
+    112.968,
+    112.859
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.025565000079566857,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C2Lw_it400_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C2Lw_it400_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C2Lw_it400",
+   "v2_laps": [
+    116.716,
+    116.753,
+    116.787,
+    116.873
+   ],
+   "v3_laps": [
+    116.716,
+    116.753,
+    116.787,
+    116.873
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.036936899985192895,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C2own_it1100_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C2own_it1100_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C2own_it1100",
+   "v2_laps": [],
+   "v3_laps": [],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": null,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C2r_it425_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C2r_it425_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C2r_it425",
+   "v2_laps": [
+    117.863,
+    117.799,
+    118.13,
+    117.763
+   ],
+   "v3_laps": [
+    117.863,
+    117.799,
+    118.13,
+    117.763
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.014226800058963818,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C2s_it100_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C2s_it100_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C2s_it100",
+   "v2_laps": [],
+   "v3_laps": [],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": null,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C4ctl_base1012_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C4ctl_base1012_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C4ctl_base1012",
+   "v2_laps": [
+    114.281,
+    114.249,
+    114.182,
+    114.222
+   ],
+   "v3_laps": [
+    114.281,
+    114.249,
+    114.182,
+    114.222
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.022696599995711608,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C4ctl_gm1_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C4ctl_gm1_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C4ctl_gm1",
+   "v2_laps": [
+    113.582,
+    113.465,
+    113.574,
+    113.517
+   ],
+   "v3_laps": [
+    113.582,
+    113.465,
+    113.574,
+    113.517
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.015103100047440421,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C4ctl_gm1nb1_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C4ctl_gm1nb1_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C4ctl_gm1nb1",
+   "v2_laps": [
+    113.003,
+    112.971,
+    112.968
+   ],
+   "v3_laps": [
+    113.003,
+    112.971,
+    112.968
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.007702099980789967,
+   "v3_unresolved": [
+    {
+     "path": "TRFC_data\\ac270\\acrun_C4ctl_gm1nb1\\laps\\20261012_101707.261_states.parquet",
+     "crossing_index": 13575,
+     "reason": "no own timer event within max_lag rows (unchanged register, late update or truncated trace)"
+    }
+   ]
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C4dg3_final_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C4dg3_final_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C4dg3_final",
+   "v2_laps": [
+    114.304,
+    114.274,
+    114.265,
+    114.247
+   ],
+   "v3_laps": [
+    114.304,
+    114.274,
+    114.265,
+    114.247
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.010308800018393072,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C4ex_gm1_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C4ex_gm1_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C4ex_gm1",
+   "v2_laps": [
+    113.679,
+    113.701,
+    113.567,
+    113.646
+   ],
+   "v3_laps": [
+    113.679,
+    113.701,
+    113.567,
+    113.646
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.029893200106911877,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C4Lown_it575_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C4Lown_it575_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C4Lown_it575",
+   "v2_laps": [
+    116.677,
+    116.709,
+    116.738,
+    116.697,
+    116.734
+   ],
+   "v3_laps": [
+    116.677,
+    116.709,
+    116.738,
+    116.697,
+    116.734
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.030122399967169144,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C4Lw2_it700_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C4Lw2_it700_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C4Lw2_it700",
+   "v2_laps": [
+    114.67,
+    114.674,
+    114.644,
+    114.658,
+    114.634
+   ],
+   "v3_laps": [
+    114.67,
+    114.674,
+    114.644,
+    114.658,
+    114.634
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.03252230007946366,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C4Lw3_it750_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C4Lw3_it750_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C4Lw3_it750",
+   "v2_laps": [
+    114.654
+   ],
+   "v3_laps": [
+    114.654
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.017865700084712444,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C4Lw_it350_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C4Lw_it350_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C4Lw_it350",
+   "v2_laps": [
+    116.535,
+    116.54,
+    116.557,
+    116.502,
+    116.523
+   ],
+   "v3_laps": [
+    116.535,
+    116.54,
+    116.557,
+    116.502,
+    116.523
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.011814000040288875,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C4Lw_it750_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C4Lw_it750_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C4Lw_it750",
+   "v2_laps": [
+    115.689,
+    115.784,
+    115.783,
+    115.809,
+    115.757
+   ],
+   "v3_laps": [
+    115.689,
+    115.784,
+    115.783,
+    115.809,
+    115.757
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.037649499967699285,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C4sgown2_it400_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C4sgown2_it400_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C4sgown2_it400",
+   "v2_laps": [
+    114.333,
+    114.358,
+    114.432,
+    114.336,
+    114.484
+   ],
+   "v3_laps": [
+    114.333,
+    114.358,
+    114.432,
+    114.336,
+    114.484
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.018738200043330266,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C4sgown3_final_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C4sgown3_final_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C4sgown3_final",
+   "v2_laps": [
+    115.712,
+    115.473
+   ],
+   "v3_laps": [
+    115.712,
+    115.473
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.029897600005384106,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C4sgown_it299_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C4sgown_it299_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C4sgown_it299",
+   "v2_laps": [
+    114.56,
+    114.586,
+    114.531,
+    114.542,
+    114.559
+   ],
+   "v3_laps": [
+    114.56,
+    114.586,
+    114.531,
+    114.542,
+    114.559
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.015091800089919616,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C4sown_it125_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C4sown_it125_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C4sown_it125",
+   "v2_laps": [
+    114.988,
+    114.953,
+    115.77,
+    115.834,
+    115.673
+   ],
+   "v3_laps": [
+    114.988,
+    114.953,
+    115.77,
+    115.834,
+    115.673
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.02861229995079384,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C4sown_it325_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C4sown_it325_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C4sown_it325",
+   "v2_laps": [
+    115.266,
+    115.24,
+    115.147,
+    115.233,
+    115.163
+   ],
+   "v3_laps": [
+    115.266,
+    115.24,
+    115.147,
+    115.233,
+    115.163
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.03185059997160522,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_C5sg_it175_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_C5sg_it175_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_C5sg_it175",
+   "v2_laps": [
+    114.994,
+    115.061,
+    114.996,
+    114.965,
+    115.126
+   ],
+   "v3_laps": [
+    114.994,
+    115.061,
+    114.996,
+    114.965,
+    115.126
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.02437459996994562,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_man10_g81_trainplan_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_man10_g81_trainplan_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_man10_g81_trainplan",
+   "v2_laps": [
+    112.053,
+    112.049,
+    112.314
+   ],
+   "v3_laps": [
+    112.053,
+    112.049,
+    112.314
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.015861599951989547,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_man11_g86c_trainplan_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_man11_g86c_trainplan_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_man11_g86c_trainplan",
+   "v2_laps": [
+    111.606,
+    111.505,
+    111.552
+   ],
+   "v3_laps": [
+    111.606,
+    111.505,
+    111.552
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.01282329997513898,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_man1_s81_emul_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_man1_s81_emul_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_man1_s81_emul",
+   "v2_laps": [
+    112.442,
+    112.417,
+    112.407
+   ],
+   "v3_laps": [
+    112.442,
+    112.417,
+    112.407
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.020164600007234412,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_man2_s81_planPL_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_man2_s81_planPL_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_man2_s81_planPL",
+   "v2_laps": [
+    111.853,
+    111.78
+   ],
+   "v3_laps": [
+    111.853,
+    111.78
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.010557599919849281,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_man3_s81_planPL2A5_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_man3_s81_planPL2A5_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_man3_s81_planPL2A5",
+   "v2_laps": [
+    112.332,
+    112.234,
+    112.442
+   ],
+   "v3_laps": [
+    112.332,
+    112.234,
+    112.442
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.03178479995857231,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_man4_s81_planPL2A4L1p_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_man4_s81_planPL2A4L1p_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_man4_s81_planPL2A4L1p",
+   "v2_laps": [
+    111.267,
+    111.303,
+    111.298
+   ],
+   "v3_laps": [
+    111.267,
+    111.303,
+    111.298
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.031206500025461992,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_man5_s81_planR2_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_man5_s81_planR2_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_man5_s81_planR2",
+   "v2_laps": [
+    111.386,
+    111.332,
+    111.301
+   ],
+   "v3_laps": [
+    111.386,
+    111.332,
+    111.301
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.005534000090321456,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_man6_s81_planPL2A4L1p_r2_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_man6_s81_planPL2A4L1p_r2_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_man6_s81_planPL2A4L1p_r2",
+   "v2_laps": [
+    111.304,
+    111.299,
+    111.22,
+    111.264,
+    111.266,
+    111.279
+   ],
+   "v3_laps": [
+    111.304,
+    111.299,
+    111.22,
+    111.264,
+    111.266,
+    111.279
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.015482599991372581,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_man7_s81_best_nolift700_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_man7_s81_best_nolift700_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_man7_s81_best_nolift700",
+   "v2_laps": [
+    111.295,
+    111.3,
+    111.338
+   ],
+   "v3_laps": [
+    111.295,
+    111.3,
+    111.338
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.013746999949219685,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_man8_s81_L2post_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_man8_s81_L2post_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_man8_s81_L2post",
+   "v2_laps": [
+    111.233,
+    111.17,
+    111.189
+   ],
+   "v3_laps": [
+    111.233,
+    111.17,
+    111.189
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.020842799909416954,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_man9_s81_L2post_r2_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_man9_s81_L2post_r2_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_man9_s81_L2post_r2",
+   "v2_laps": [
+    111.2,
+    111.171,
+    111.186,
+    111.212,
+    111.206,
+    111.189
+   ],
+   "v3_laps": [
+    111.2,
+    111.171,
+    111.186,
+    111.212,
+    111.206,
+    111.189
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.033270700014199406,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_S2_v1_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_S2_v1_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_S2_v1",
+   "v2_laps": [
+    116.526,
+    116.576,
+    116.272,
+    115.17
+   ],
+   "v3_laps": [
+    116.526,
+    116.576,
+    116.272,
+    115.17
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.023742699950005886,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_acrun_S2_v2_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_acrun_S2_v2_v3.json",
+   "run": "TRFC_data\\ac270\\acrun_S2_v2",
+   "v2_laps": [
+    116.547,
+    115.748,
+    115.675,
+    116.214,
+    116.059
+   ],
+   "v3_laps": [
+    116.547,
+    115.748,
+    115.675,
+    116.214,
+    116.059
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.011876099929210682,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_actuation_20261009_095749_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_actuation_20261009_095749_v3.json",
+   "run": "TRFC_data\\ac270\\actuation_20261009_095749",
+   "v2_laps": [],
+   "v3_laps": [],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": null,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_actuation_20261009_095910_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_actuation_20261009_095910_v3.json",
+   "run": "TRFC_data\\ac270\\actuation_20261009_095910",
+   "v2_laps": [],
+   "v3_laps": [],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": null,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_actuation_20261009_100655_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_actuation_20261009_100655_v3.json",
+   "run": "TRFC_data\\ac270\\actuation_20261009_100655",
+   "v2_laps": [],
+   "v3_laps": [],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": null,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_brake_v1_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_brake_v1_v3.json",
+   "run": "TRFC_data\\ac270\\brake_v1",
+   "v2_laps": [],
+   "v3_laps": [],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": null,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_codex_brake_pair_20261010_v1__ac_C4_control_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_codex_brake_pair_20261010_v1__ac_C4_control_v3.json",
+   "run": "TRFC_data\\ac270\\codex_brake_pair_20261010_v1\\ac_C4_control",
+   "v2_laps": [
+    114.27,
+    114.281,
+    114.114
+   ],
+   "v3_laps": [
+    114.27,
+    114.281,
+    114.114
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.01647960006351923,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_codex_brake_pair_20261010_v1__ac_C6B_candidate_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_codex_brake_pair_20261010_v1__ac_C6B_candidate_v3.json",
+   "run": "TRFC_data\\ac270\\codex_brake_pair_20261010_v1\\ac_C6B_candidate",
+   "v2_laps": [
+    115.013,
+    115.032,
+    115.11
+   ],
+   "v3_laps": [
+    115.013,
+    115.032,
+    115.11
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.02930749998706972,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_cwm286__ac_s78_C1_noP_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_cwm286__ac_s78_C1_noP_v3.json",
+   "run": "TRFC_data\\ac270\\cwm286\\ac_s78_C1_noP",
+   "v2_laps": [
+    112.207,
+    112.155
+   ],
+   "v3_laps": [
+    112.207,
+    112.155
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.013469299936673451,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_cwm286__ac_s78_C2_L1entry_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_cwm286__ac_s78_C2_L1entry_v3.json",
+   "run": "TRFC_data\\ac270\\cwm286\\ac_s78_C2_L1entry",
+   "v2_laps": [
+    111.568,
+    111.552
+   ],
+   "v3_laps": [
+    111.568,
+    111.552
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.025828200068318097,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_cwm286__ac_s78_C3_L2entry_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_cwm286__ac_s78_C3_L2entry_v3.json",
+   "run": "TRFC_data\\ac270\\cwm286\\ac_s78_C3_L2entry",
+   "v2_laps": [
+    111.39,
+    111.411
+   ],
+   "v3_laps": [
+    111.39,
+    111.411
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.03300990002695414,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_cwm286__ac_s78_C4_noA_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_cwm286__ac_s78_C4_noA_v3.json",
+   "run": "TRFC_data\\ac270\\cwm286\\ac_s78_C4_noA",
+   "v2_laps": [
+    111.735,
+    111.941
+   ],
+   "v3_laps": [
+    111.735,
+    111.941
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.03020879999641579,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_cwm286__ac_s78_C6_A4_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_cwm286__ac_s78_C6_A4_v3.json",
+   "run": "TRFC_data\\ac270\\cwm286\\ac_s78_C6_A4",
+   "v2_laps": [
+    111.594,
+    111.618
+   ],
+   "v3_laps": [
+    111.594,
+    111.618
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.010822500002575453,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_cwm286__ac_s78_C7_noL1_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_cwm286__ac_s78_C7_noL1_v3.json",
+   "run": "TRFC_data\\ac270\\cwm286\\ac_s78_C7_noL1",
+   "v2_laps": [
+    111.401,
+    111.459
+   ],
+   "v3_laps": [
+    111.401,
+    111.459
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.0076000999808343295,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_cwm286__ac_s78_C8_none_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_cwm286__ac_s78_C8_none_v3.json",
+   "run": "TRFC_data\\ac270\\cwm286\\ac_s78_C8_none",
+   "v2_laps": [
+    112.686,
+    112.887
+   ],
+   "v3_laps": [
+    112.686,
+    112.887
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.004876000004827574,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_cwm286__ac_s78_I_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_cwm286__ac_s78_I_v3.json",
+   "run": "TRFC_data\\ac270\\cwm286\\ac_s78_I",
+   "v2_laps": [
+    111.299,
+    111.4
+   ],
+   "v3_laps": [
+    111.299,
+    111.4
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.015411799890927114,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_cwm286__ac_s84_C1_noP_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_cwm286__ac_s84_C1_noP_v3.json",
+   "run": "TRFC_data\\ac270\\cwm286\\ac_s84_C1_noP",
+   "v2_laps": [
+    112.242,
+    112.225
+   ],
+   "v3_laps": [
+    112.242,
+    112.225
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.023654499999253176,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_cwm286__ac_s84_C2_L1entry_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_cwm286__ac_s84_C2_L1entry_v3.json",
+   "run": "TRFC_data\\ac270\\cwm286\\ac_s84_C2_L1entry",
+   "v2_laps": [
+    111.593
+   ],
+   "v3_laps": [
+    111.593
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.01968360006064529,
+   "v3_unresolved": [
+    {
+     "path": "TRFC_data\\ac270\\cwm286\\ac_s84_C2_L1entry\\laps\\20261012_195023.542_states.parquet",
+     "crossing_index": 8362,
+     "reason": "no own timer event within max_lag rows (unchanged register, late update or truncated trace)"
+    }
+   ]
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_cwm286__ac_s84_C3_L2entry_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_cwm286__ac_s84_C3_L2entry_v3.json",
+   "run": "TRFC_data\\ac270\\cwm286\\ac_s84_C3_L2entry",
+   "v2_laps": [
+    111.725,
+    111.855
+   ],
+   "v3_laps": [
+    111.725,
+    111.855
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.014511699997825644,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_cwm286__ac_s84_C4_noA_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_cwm286__ac_s84_C4_noA_v3.json",
+   "run": "TRFC_data\\ac270\\cwm286\\ac_s84_C4_noA",
+   "v2_laps": [
+    111.949,
+    111.925
+   ],
+   "v3_laps": [
+    111.949,
+    111.925
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.03497420004661933,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_cwm286__ac_s84_C6_A4_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_cwm286__ac_s84_C6_A4_v3.json",
+   "run": "TRFC_data\\ac270\\cwm286\\ac_s84_C6_A4",
+   "v2_laps": [
+    111.585,
+    111.519
+   ],
+   "v3_laps": [
+    111.585,
+    111.519
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.005390299987041658,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_cwm286__ac_s84_C7_noL1_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_cwm286__ac_s84_C7_noL1_v3.json",
+   "run": "TRFC_data\\ac270\\cwm286\\ac_s84_C7_noL1",
+   "v2_laps": [
+    111.638,
+    111.589
+   ],
+   "v3_laps": [
+    111.638,
+    111.589
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.02051840008795125,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_cwm286__ac_s84_C8_none_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_cwm286__ac_s84_C8_none_v3.json",
+   "run": "TRFC_data\\ac270\\cwm286\\ac_s84_C8_none",
+   "v2_laps": [
+    112.792,
+    112.591
+   ],
+   "v3_laps": [
+    112.792,
+    112.591
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.00989079997688691,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_cwm286__ac_s84_I_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_cwm286__ac_s84_I_v3.json",
+   "run": "TRFC_data\\ac270\\cwm286\\ac_s84_I",
+   "v2_laps": [
+    111.574,
+    111.57
+   ],
+   "v3_laps": [
+    111.574,
+    111.57
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.00881790011096939,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_cwm286__coast_A_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_cwm286__coast_A_v3.json",
+   "run": "TRFC_data\\ac270\\cwm286\\coast_A",
+   "v2_laps": [
+    112.843,
+    112.861,
+    112.888
+   ],
+   "v3_laps": [
+    112.843,
+    112.861,
+    112.888
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.0222258000513591,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_cwm286__coast_B_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_cwm286__coast_B_v3.json",
+   "run": "TRFC_data\\ac270\\cwm286\\coast_B",
+   "v2_laps": [
+    113.915,
+    113.96,
+    113.916
+   ],
+   "v3_laps": [
+    113.915,
+    113.96,
+    113.916
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.010974900019348865,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_cwm286__coast_C_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_cwm286__coast_C_v3.json",
+   "run": "TRFC_data\\ac270\\cwm286\\coast_C",
+   "v2_laps": [
+    111.623,
+    111.531,
+    111.455
+   ],
+   "v3_laps": [
+    111.623,
+    111.531,
+    111.455
+   ],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": 0.021082500037735485,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_scripted_v1_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_scripted_v1_v3.json",
+   "run": "TRFC_data\\ac270\\scripted_v1",
+   "v2_laps": [],
+   "v3_laps": [],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": null,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_scripted_v2_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_scripted_v2_v3.json",
+   "run": "TRFC_data\\ac270\\scripted_v2",
+   "v2_laps": [],
+   "v3_laps": [],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": null,
+   "v3_unresolved": []
+  },
+  {
+   "v2": "experiments\\results\\wm4_288\\reaudit_v2_earlier\\lap_audit2_scripted_v3_v2.json",
+   "v3": "experiments\\results\\wm4_288\\audit_v3\\lap_audit3_scripted_v3_v3.json",
+   "run": "TRFC_data\\ac270\\scripted_v3",
+   "v2_laps": [],
+   "v3_laps": [],
+   "same": true,
+   "v3_max_abs_timer_minus_elapsed_s": null,
+   "v3_unresolved": []
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "n_members": 6,
+ "n_dr": 8,
+ "release_finish": true,
+ "release_lap": 162.35557556152344,
+ "member_share": 1.0,
+ "dr_share": 1.0,
+ "member_lap_spread": 0.7598724365234375,
+ "max_tyres_out": 2,
+ "laps": [
+  162.35557556152344,
+  161.71568298339844,
+  161.9156494140625,
+  161.71568298339844,
+  161.595703125,
+  162.31558227539062,
+  162.235595703125,
+  161.47572326660156,
+  164.19525146484375,
+  163.4753875732422,
+  163.8353271484375,
+  164.19525146484375,
+  162.71551513671875,
+  161.83566284179688,
+  164.7551727294922
+ ],
+ "run": "miata_monza_s402",
+ "car": "miata",
+ "track": "monza",
+ "ckpt": "cwm323/matrix_v1/miata_monza_s402/final.pt",
+ "params": "TRFC_data\\ac270\\cwm323\\joint_v2\\params.json",
+ "resets": 0,
+ "finish": "laps_done",
+ "ac_lap_times": [
+  221.3,
+  165.2,
+  165.2,
+  165.2
+ ],
+ "train_eval": {
+  "nominal_lap": null,
+  "nominal_crash": false,
+  "dr_finished": 0.0,
+  "dr_lap_median": null,
+  "dr_lap_p90": null,
+  "max_tyres_out_nominal": 2
+ },
+ "novelty_p95": 0.9094640982282293,
+ "novelty_median": 0.19620716155334256,
+ "seconds": 63.273412466049194
+}

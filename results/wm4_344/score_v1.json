@@ -1,0 +1,928 @@
+{
+ "missing": [],
+ "partial": false,
+ "H1": {
+  "lapped_I": 37,
+  "lapped_D": 10,
+  "more": 27,
+  "cells_I_more": 9,
+  "pass_": true,
+  "reading": "pass",
+  "sign_test": {
+   "signs": {
+    "gt3_monza": 1,
+    "gt3_laguna": 1,
+    "tatuus2_imola": 1,
+    "miata_silverstone": 1,
+    "gt3_mugello": 1,
+    "gt3_spa": 1,
+    "miata_mugello": 1,
+    "miata_spa": 1,
+    "tatuus2_mugello": 1,
+    "tatuus2_spa": 0
+   },
+   "n_differ": 9,
+   "n_a_more": 9,
+   "p_one_sided": 0.001953125
+  },
+  "median_slowdown_D_vs_I_pct": 1.4931402536174914,
+  "per_cell": {
+   "gt3_monza": {
+    "I": [
+     117.037,
+     118.134,
+     117.604,
+     120.775,
+     116.003
+    ],
+    "D": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "lapped_I": 5,
+    "lapped_D": 0,
+    "slowdown_D_pct": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "gt3_laguna": {
+    "I": [
+     87.49,
+     87.0695,
+     88.925,
+     88.649,
+     89.16
+    ],
+    "D": [
+     null,
+     null,
+     108.538,
+     null,
+     null
+    ],
+    "lapped_I": 5,
+    "lapped_D": 1,
+    "slowdown_D_pct": [
+     null,
+     null,
+     22.055664886140004,
+     null,
+     null
+    ]
+   },
+   "tatuus2_imola": {
+    "I": [
+     109.426,
+     108.179,
+     111.39,
+     108.696,
+     108.603
+    ],
+    "D": [
+     null,
+     null,
+     110.506,
+     110.218,
+     null
+    ],
+    "lapped_I": 5,
+    "lapped_D": 2,
+    "slowdown_D_pct": [
+     null,
+     null,
+     -0.7936080438100371,
+     1.4002355192463436,
+     null
+    ]
+   },
+   "miata_silverstone": {
+    "I": [
+     179.753,
+     180.683,
+     179.788,
+     180.728,
+     179.287
+    ],
+    "D": [
+     187.562,
+     null,
+     null,
+     null,
+     null
+    ],
+    "lapped_I": 5,
+    "lapped_D": 1,
+    "slowdown_D_pct": [
+     4.344294671020805,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "gt3_mugello": {
+    "I": [
+     113.884,
+     114.197,
+     113.244
+    ],
+    "D": [
+     null,
+     null,
+     null
+    ],
+    "lapped_I": 3,
+    "lapped_D": 0,
+    "slowdown_D_pct": [
+     null,
+     null,
+     null
+    ]
+   },
+   "gt3_spa": {
+    "I": [
+     146.58499999999998,
+     147.539,
+     148.639
+    ],
+    "D": [
+     null,
+     null,
+     null
+    ],
+    "lapped_I": 3,
+    "lapped_D": 0,
+    "slowdown_D_pct": [
+     null,
+     null,
+     null
+    ]
+   },
+   "miata_mugello": {
+    "I": [
+     158.549,
+     null,
+     158.865
+    ],
+    "D": [
+     null,
+     null,
+     null
+    ],
+    "lapped_I": 2,
+    "lapped_D": 0,
+    "slowdown_D_pct": [
+     null,
+     null,
+     null
+    ]
+   },
+   "miata_spa": {
+    "I": [
+     207.515,
+     208.4195,
+     207.767
+    ],
+    "D": [
+     null,
+     212.531,
+     215.741
+    ],
+    "lapped_I": 3,
+    "lapped_D": 2,
+    "slowdown_D_pct": [
+     null,
+     1.9727040895885493,
+     3.8379530916844438
+    ]
+   },
+   "tatuus2_mugello": {
+    "I": [
+     109.896,
+     110.176,
+     110.131
+    ],
+    "D": [
+     111.639,
+     null,
+     null
+    ],
+    "lapped_I": 3,
+    "lapped_D": 1,
+    "slowdown_D_pct": [
+     1.5860449879886394,
+     null,
+     null
+    ]
+   },
+   "tatuus2_spa": {
+    "I": [
+     147.329,
+     146.138,
+     147.213
+    ],
+    "D": [
+     146.733,
+     146.933,
+     147.705
+    ],
+    "lapped_I": 3,
+    "lapped_D": 3,
+    "slowdown_D_pct": [
+     -0.4045367850185663,
+     0.5440063501621669,
+     0.3342096146400241
+    ]
+   }
+  }
+ },
+ "H2": {
+  "cells_I_more_unseen": 6,
+  "pass_": true,
+  "sign_test_10_cells": {
+   "signs": {
+    "gt3_monza": 1,
+    "gt3_laguna": 1,
+    "tatuus2_imola": 1,
+    "miata_silverstone": 1,
+    "gt3_mugello": 1,
+    "gt3_spa": 1,
+    "miata_mugello": 1,
+    "miata_spa": 1,
+    "tatuus2_mugello": 1,
+    "tatuus2_spa": 1
+   },
+   "n_differ": 10,
+   "n_a_more": 10,
+   "p_one_sided": 0.0009765625
+  },
+  "per_cell": {
+   "gt3_monza": {
+    "lapped_I": 5,
+    "lapped_U": 2,
+    "U": [
+     116.705,
+     null,
+     null,
+     118.572,
+     null
+    ],
+    "new_U": false
+   },
+   "gt3_laguna": {
+    "lapped_I": 5,
+    "lapped_U": 3,
+    "U": [
+     null,
+     89.833,
+     91.974,
+     null,
+     97.023
+    ],
+    "new_U": false
+   },
+   "tatuus2_imola": {
+    "lapped_I": 5,
+    "lapped_U": 0,
+    "U": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "new_U": false
+   },
+   "miata_silverstone": {
+    "lapped_I": 5,
+    "lapped_U": 0,
+    "U": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "new_U": false
+   },
+   "gt3_mugello": {
+    "lapped_I": 3,
+    "lapped_U": 0,
+    "U": [
+     null,
+     null,
+     null
+    ],
+    "new_U": true
+   },
+   "gt3_spa": {
+    "lapped_I": 3,
+    "lapped_U": 2,
+    "U": [
+     145.382,
+     null,
+     148.7925
+    ],
+    "new_U": true
+   },
+   "miata_mugello": {
+    "lapped_I": 2,
+    "lapped_U": 0,
+    "U": [
+     null,
+     null,
+     null
+    ],
+    "new_U": true
+   },
+   "miata_spa": {
+    "lapped_I": 3,
+    "lapped_U": 0,
+    "U": [
+     null,
+     null,
+     null
+    ],
+    "new_U": true
+   },
+   "tatuus2_mugello": {
+    "lapped_I": 3,
+    "lapped_U": 0,
+    "U": [
+     null,
+     null,
+     null
+    ],
+    "new_U": true
+   },
+   "tatuus2_spa": {
+    "lapped_I": 3,
+    "lapped_U": 0,
+    "U": [
+     null,
+     null,
+     null
+    ],
+    "new_U": true
+   }
+  }
+ },
+ "H4": {
+  "H4a": {
+   "lapped": 12,
+   "n": 12,
+   "pass_": true,
+   "runs": [
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 501,
+     "score": 120.579,
+     "lapped": true,
+     "resets": 0
+    },
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 502,
+     "score": 118.975,
+     "lapped": true,
+     "resets": 0
+    },
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 503,
+     "score": 119.719,
+     "lapped": true,
+     "resets": 0
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 501,
+     "score": 89.18,
+     "lapped": true,
+     "resets": 0
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 502,
+     "score": 88.886,
+     "lapped": true,
+     "resets": 0
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 503,
+     "score": 90.917,
+     "lapped": true,
+     "resets": 0
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 501,
+     "score": 109.327,
+     "lapped": true,
+     "resets": 0
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 502,
+     "score": 111.34,
+     "lapped": true,
+     "resets": 0
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 503,
+     "score": 109.991,
+     "lapped": true,
+     "resets": 0
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 501,
+     "score": 181.213,
+     "lapped": true,
+     "resets": 0
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 502,
+     "score": 180.468,
+     "lapped": true,
+     "resets": 0
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 503,
+     "score": 180.836,
+     "lapped": true,
+     "resets": 0
+    }
+   ]
+  },
+  "H4b": {
+   "lapped": 12,
+   "n": 12,
+   "median_slowdown_pct": 0.5932643947096987,
+   "pass_": true,
+   "runs": [
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 501,
+     "score": 116.769,
+     "lapped": true,
+     "resets": 0,
+     "base": 117.037,
+     "slowdown_pct": -0.22898741423652405
+    },
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 502,
+     "score": 118.631,
+     "lapped": true,
+     "resets": 0,
+     "base": 118.134,
+     "slowdown_pct": 0.42070868674556006
+    },
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 503,
+     "score": 119.548,
+     "lapped": true,
+     "resets": 0,
+     "base": 117.604,
+     "slowdown_pct": 1.65300499982994
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 501,
+     "score": 89.026,
+     "lapped": true,
+     "resets": 0,
+     "base": 87.49,
+     "slowdown_pct": 1.7556292147674037
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 502,
+     "score": 88.706,
+     "lapped": true,
+     "resets": 0,
+     "base": 87.0695,
+     "slowdown_pct": 1.8795330167280138
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 503,
+     "score": 90.679,
+     "lapped": true,
+     "resets": 0,
+     "base": 88.925,
+     "slowdown_pct": 1.9724486927185887
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 501,
+     "score": 109.86699999999999,
+     "lapped": true,
+     "resets": 1,
+     "base": 109.426,
+     "slowdown_pct": 0.4030120812238301
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 502,
+     "score": 111.464,
+     "lapped": true,
+     "resets": 0,
+     "base": 108.179,
+     "slowdown_pct": 3.0366337274332325
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 503,
+     "score": 109.769,
+     "lapped": true,
+     "resets": 0,
+     "base": 111.39,
+     "slowdown_pct": -1.4552473292036943
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 501,
+     "score": 180.967,
+     "lapped": true,
+     "resets": 0,
+     "base": 179.753,
+     "slowdown_pct": 0.6753712038185884
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 502,
+     "score": 180.38,
+     "lapped": true,
+     "resets": 0,
+     "base": 180.683,
+     "slowdown_pct": -0.1676970163214012
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 503,
+     "score": 180.707,
+     "lapped": true,
+     "resets": 0,
+     "base": 179.788,
+     "slowdown_pct": 0.5111575856008092
+    }
+   ]
+  },
+  "pass_": true
+ },
+ "H5": {
+  "NOI": {
+   "lapped": 12,
+   "n": 12,
+   "median_slowdown_pct": -0.0003098250558547296,
+   "runs": [
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 501,
+     "score": 116.898,
+     "lapped": true,
+     "resets": 0,
+     "slowdown_pct": -0.1187658603689517
+    },
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 502,
+     "score": 118.14,
+     "lapped": true,
+     "resets": 0,
+     "slowdown_pct": 0.00507897810960454
+    },
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 503,
+     "score": 117.6,
+     "lapped": true,
+     "resets": 0,
+     "slowdown_pct": -0.003401244855621313
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 501,
+     "score": 87.582,
+     "lapped": true,
+     "resets": 0,
+     "slowdown_pct": 0.10515487484283775
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 502,
+     "score": 87.116,
+     "lapped": true,
+     "resets": 0,
+     "slowdown_pct": 0.053405612757618515
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 503,
+     "score": 88.885,
+     "lapped": true,
+     "resets": 0,
+     "slowdown_pct": -0.04498172617373297
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 501,
+     "score": 109.433,
+     "lapped": true,
+     "resets": 0,
+     "slowdown_pct": 0.006397017162287758
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 502,
+     "score": 108.109,
+     "lapped": true,
+     "resets": 0,
+     "slowdown_pct": -0.06470756801228278
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 503,
+     "score": 111.354,
+     "lapped": true,
+     "resets": 0,
+     "slowdown_pct": -0.03231887961217467
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 501,
+     "score": 179.758,
+     "lapped": true,
+     "resets": 0,
+     "slowdown_pct": 0.0027815947439118536
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 502,
+     "score": 180.645,
+     "lapped": true,
+     "resets": 0,
+     "slowdown_pct": -0.021031308977591968
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 503,
+     "score": 179.901,
+     "lapped": true,
+     "resets": 0,
+     "slowdown_pct": 0.06285180323492087
+    }
+   ]
+  },
+  "DEL": {
+   "lapped": 0,
+   "n": 12,
+   "median_slowdown_pct": null,
+   "runs": [
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 501,
+     "score": null,
+     "lapped": false,
+     "resets": 5,
+     "slowdown_pct": null
+    },
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 502,
+     "score": null,
+     "lapped": false,
+     "resets": 5,
+     "slowdown_pct": null
+    },
+    {
+     "car": "gt3",
+     "track": "monza",
+     "seed": 503,
+     "score": null,
+     "lapped": false,
+     "resets": 5,
+     "slowdown_pct": null
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 501,
+     "score": null,
+     "lapped": false,
+     "resets": 5,
+     "slowdown_pct": null
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 502,
+     "score": null,
+     "lapped": false,
+     "resets": 5,
+     "slowdown_pct": null
+    },
+    {
+     "car": "gt3",
+     "track": "laguna",
+     "seed": 503,
+     "score": null,
+     "lapped": false,
+     "resets": 5,
+     "slowdown_pct": null
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 501,
+     "score": null,
+     "lapped": false,
+     "resets": 5,
+     "slowdown_pct": null
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 502,
+     "score": null,
+     "lapped": false,
+     "resets": 5,
+     "slowdown_pct": null
+    },
+    {
+     "car": "tatuus2",
+     "track": "imola",
+     "seed": 503,
+     "score": null,
+     "lapped": false,
+     "resets": 5,
+     "slowdown_pct": null
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 501,
+     "score": null,
+     "lapped": false,
+     "resets": 5,
+     "slowdown_pct": null
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 502,
+     "score": null,
+     "lapped": false,
+     "resets": 5,
+     "slowdown_pct": null
+    },
+    {
+     "car": "miata",
+     "track": "silverstone",
+     "seed": 503,
+     "score": null,
+     "lapped": false,
+     "resets": 5,
+     "slowdown_pct": null
+    }
+   ]
+  }
+ },
+ "DX": {
+  "per_cell": {
+   "gt3_monza": {
+    "lapped_DX": 0,
+    "lapped_I": 3,
+    "lapped_D_same_seeds": 0,
+    "DX": [
+     null,
+     null,
+     null
+    ],
+    "slowdown_DX_vs_I_pct": [
+     null,
+     null,
+     null
+    ]
+   },
+   "gt3_laguna": {
+    "lapped_DX": 1,
+    "lapped_I": 3,
+    "lapped_D_same_seeds": 1,
+    "DX": [
+     null,
+     null,
+     89.231
+    ],
+    "slowdown_DX_vs_I_pct": [
+     null,
+     null,
+     0.3441102052291227
+    ]
+   },
+   "tatuus2_imola": {
+    "lapped_DX": 0,
+    "lapped_I": 3,
+    "lapped_D_same_seeds": 1,
+    "DX": [
+     null,
+     null,
+     null
+    ],
+    "slowdown_DX_vs_I_pct": [
+     null,
+     null,
+     null
+    ]
+   },
+   "miata_silverstone": {
+    "lapped_DX": 0,
+    "lapped_I": 3,
+    "lapped_D_same_seeds": 1,
+    "DX": [
+     null,
+     null,
+     null
+    ],
+    "slowdown_DX_vs_I_pct": [
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "lapped_DX": 1,
+  "lapped_I": 12,
+  "lapped_D_same_seeds": 3
+ },
+ "anchor": {
+  "runs": {
+   "gt3_monza": {
+    "score": 116.824,
+    "base": 117.037,
+    "change_pct": -0.1819937284790349,
+    "drift": false
+   },
+   "tatuus2_imola": {
+    "score": 109.499,
+    "base": 109.426,
+    "change_pct": 0.06671175040666139,
+    "drift": false
+   }
+  },
+  "drift": false
+ },
+ "plan_sha256": "97b4baeb6158c9856a3f926a684e1d0f3ca1f7d264d2dca81e1be363536c3df9"
+}

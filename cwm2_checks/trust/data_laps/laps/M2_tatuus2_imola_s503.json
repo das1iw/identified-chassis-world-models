@@ -1,0 +1,53 @@
+{
+ "n_members": 8,
+ "n_dr": 8,
+ "release_finish": false,
+ "release_lap": null,
+ "member_share": 0.0,
+ "dr_share": 0.0,
+ "member_lap_spread": null,
+ "max_tyres_out": 3,
+ "laps": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "run": "M2_tatuus2_imola_s503",
+ "car": "tatuus2",
+ "track": "imola",
+ "ckpt": "cwm357/train_v1/M2_tatuus2_imola_s503/final.pt",
+ "params": "TRFC_data/ac270/cwm357/params/M2_tatuus2.json",
+ "resets": 0,
+ "finish": "laps_done",
+ "ac_lap_times": [
+  114.7,
+  111.1,
+  111.9,
+  114.1
+ ],
+ "train_eval": {
+  "nominal_lap": 108.4022216796875,
+  "nominal_crash": false,
+  "dr_finished": 0.967741935483871,
+  "dr_lap_median": 108.92223358154297,
+  "dr_lap_p90": 110.24626159667969,
+  "max_tyres_out_nominal": 2
+ },
+ "novelty_p95": 1.8707048828734243,
+ "novelty_median": 0.1512935357508269,
+ "seconds": 28.819106340408325
+}

@@ -1,0 +1,663 @@
+{
+ "lapped": {
+  "I": 10,
+  "D": 1,
+  "W": 2,
+  "DGL": 0,
+  "DG": 0,
+  "ID": 5,
+  "DGLW": 5
+ },
+ "per_cell": {
+  "I": {
+   "gt3_monza": 5,
+   "gt3_laguna": 5
+  },
+  "D": {
+   "gt3_monza": 0,
+   "gt3_laguna": 1
+  },
+  "W": {
+   "gt3_monza": 1,
+   "gt3_laguna": 1
+  },
+  "DGL": {
+   "gt3_monza": 0,
+   "gt3_laguna": 0
+  },
+  "DG": {
+   "gt3_monza": 0,
+   "gt3_laguna": 0
+  },
+  "ID": {
+   "gt3_monza": 2,
+   "gt3_laguna": 3
+  },
+  "DGLW": {
+   "gt3_monza": 3,
+   "gt3_laguna": 2
+  }
+ },
+ "P1": {
+  "DGL": 0,
+  "pass_": false,
+  "reading": "capacity not the cause"
+ },
+ "P2": {
+  "DGL": 0,
+  "DG": 0,
+  "reading": "capacity does not explain"
+ },
+ "P3": {
+  "ID": 5,
+  "reading": "partial"
+ },
+ "P4": {
+  "DGLW": 5,
+  "reading": "reported"
+ },
+ "sign_tests": {
+  "DGL>D": {
+   "n_differ": 1,
+   "n_a_more": 0,
+   "p_one_sided": 1.0
+  },
+  "I>DGL": {
+   "n_differ": 10,
+   "n_a_more": 10,
+   "p_one_sided": 0.0009765625
+  },
+  "DG>D": {
+   "n_differ": 1,
+   "n_a_more": 0,
+   "p_one_sided": 1.0
+  },
+  "I>ID": {
+   "n_differ": 5,
+   "n_a_more": 5,
+   "p_one_sided": 0.03125
+  },
+  "DGLW>W": {
+   "n_differ": 5,
+   "n_a_more": 4,
+   "p_one_sided": 0.1875
+  }
+ },
+ "slowdown_vs_I": {
+  "DGL": {
+   "n": 0,
+   "median_pct": null,
+   "values": []
+  },
+  "DG": {
+   "n": 0,
+   "median_pct": null,
+   "values": []
+  },
+  "ID": {
+   "n": 5,
+   "median_pct": 1.253449763749924,
+   "values": [
+    1.253449763749924,
+    -0.9775609251484878,
+    2.1933935306892347,
+    -0.6842845094180402,
+    8.537039334905073
+   ]
+  },
+  "DGLW": {
+   "n": 5,
+   "median_pct": 0.9775609251484878,
+   "values": [
+    0.6441837235681478,
+    -3.0693438211550466,
+    0.9775609251484878,
+    1.8358897202809266,
+    1.0116644235083008
+   ]
+  }
+ },
+ "off_track": {
+  "DGL": {
+   "gt3_monza_s501": [
+    948,
+    2162,
+    5217,
+    940,
+    2161
+   ],
+   "gt3_monza_s502": [
+    951,
+    936,
+    2156,
+    5250,
+    943
+   ],
+   "gt3_monza_s503": [
+    950,
+    2141,
+    3966,
+    5195,
+    953
+   ],
+   "gt3_monza_s504": [
+    2193,
+    3978,
+    956,
+    2158,
+    3977
+   ],
+   "gt3_monza_s505": [
+    2162,
+    943,
+    2153,
+    944,
+    2159
+   ],
+   "gt3_laguna_s501": [
+    513,
+    2448,
+    3285,
+    504,
+    2448
+   ],
+   "gt3_laguna_s502": [
+    3267,
+    3267,
+    3267,
+    3267,
+    3267
+   ],
+   "gt3_laguna_s503": [
+    3266,
+    3266,
+    3266,
+    3266,
+    3267
+   ],
+   "gt3_laguna_s504": [
+    577,
+    2464,
+    3270,
+    574,
+    2465
+   ],
+   "gt3_laguna_s505": [
+    2493,
+    3266,
+    3266,
+    3266,
+    3267
+   ]
+  },
+  "DG": {
+   "gt3_monza_s501": [
+    2158,
+    2155,
+    2156,
+    2156,
+    2156
+   ],
+   "gt3_monza_s502": [
+    2156,
+    2151,
+    2144,
+    2153,
+    2150
+   ],
+   "gt3_monza_s503": [
+    940,
+    942,
+    943
+   ],
+   "gt3_monza_s504": [
+    2235,
+    2194,
+    2236,
+    2204,
+    2200
+   ],
+   "gt3_monza_s505": [
+    2154,
+    2151,
+    2151,
+    2153,
+    2151
+   ],
+   "gt3_laguna_s501": [
+    2465,
+    3273,
+    2465,
+    3274,
+    2465
+   ],
+   "gt3_laguna_s502": [
+    2515,
+    3268,
+    2512,
+    3267,
+    2513
+   ],
+   "gt3_laguna_s503": [
+    3267,
+    635,
+    3267,
+    562,
+    3267
+   ],
+   "gt3_laguna_s504": [
+    2465,
+    3294,
+    2464,
+    3293,
+    2464
+   ],
+   "gt3_laguna_s505": [
+    625,
+    3297,
+    3297,
+    596,
+    3297
+   ]
+  },
+  "ID": {
+   "gt3_monza_s501": [
+    1010,
+    1007,
+    1021
+   ],
+   "gt3_monza_s502": [
+    1019,
+    1019,
+    1020
+   ],
+   "gt3_monza_s503": [
+    955,
+    945,
+    945,
+    945
+   ],
+   "gt3_monza_s504": [
+    2235,
+    943,
+    943,
+    944,
+    943
+   ],
+   "gt3_monza_s505": [],
+   "gt3_laguna_s501": [],
+   "gt3_laguna_s502": [
+    3295,
+    3295,
+    3294,
+    3295,
+    3295
+   ],
+   "gt3_laguna_s503": [
+    2516
+   ],
+   "gt3_laguna_s504": [
+    895,
+    894
+   ],
+   "gt3_laguna_s505": [
+    3310,
+    3313,
+    3310,
+    3311,
+    3289
+   ]
+  },
+  "DGLW": {
+   "gt3_monza_s501": [
+    2570,
+    2908,
+    5204,
+    2569,
+    2907
+   ],
+   "gt3_monza_s502": [],
+   "gt3_monza_s503": [
+    2144,
+    2145,
+    2144,
+    2145,
+    2145
+   ],
+   "gt3_monza_s504": [],
+   "gt3_monza_s505": [],
+   "gt3_laguna_s501": [
+    3266,
+    3266,
+    3268,
+    3266,
+    3268
+   ],
+   "gt3_laguna_s502": [],
+   "gt3_laguna_s503": [
+    3267,
+    3268,
+    3268,
+    3267,
+    3267
+   ],
+   "gt3_laguna_s504": [
+    3268,
+    3267,
+    3267,
+    3267,
+    3267
+   ],
+   "gt3_laguna_s505": []
+  }
+ },
+ "runs": {
+  "I": {
+   "gt3_monza_s501": {
+    "lapped": true,
+    "score": 117.037
+   },
+   "gt3_monza_s502": {
+    "lapped": true,
+    "score": 118.134
+   },
+   "gt3_monza_s503": {
+    "lapped": true,
+    "score": 117.604
+   },
+   "gt3_monza_s504": {
+    "lapped": true,
+    "score": 120.775
+   },
+   "gt3_monza_s505": {
+    "lapped": true,
+    "score": 116.003
+   },
+   "gt3_laguna_s501": {
+    "lapped": true,
+    "score": 87.49
+   },
+   "gt3_laguna_s502": {
+    "lapped": true,
+    "score": 87.0695
+   },
+   "gt3_laguna_s503": {
+    "lapped": true,
+    "score": 88.925
+   },
+   "gt3_laguna_s504": {
+    "lapped": true,
+    "score": 88.649
+   },
+   "gt3_laguna_s505": {
+    "lapped": true,
+    "score": 89.16
+   }
+  },
+  "D": {
+   "gt3_monza_s501": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_monza_s502": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_monza_s503": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_monza_s504": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_monza_s505": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_laguna_s501": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_laguna_s502": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_laguna_s503": {
+    "lapped": true,
+    "score": 108.538
+   },
+   "gt3_laguna_s504": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_laguna_s505": {
+    "lapped": false,
+    "score": null
+   }
+  },
+  "W": {
+   "gt3_monza_s501": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_monza_s502": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_monza_s503": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_monza_s504": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_monza_s505": {
+    "lapped": true,
+    "score": 124.908
+   },
+   "gt3_laguna_s501": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_laguna_s502": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_laguna_s503": {
+    "lapped": true,
+    "score": 89.05
+   },
+   "gt3_laguna_s504": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_laguna_s505": {
+    "lapped": false,
+    "score": null
+   }
+  },
+  "DGL": {
+   "gt3_monza_s501": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_monza_s502": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_monza_s503": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_monza_s504": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_monza_s505": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_laguna_s501": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_laguna_s502": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_laguna_s503": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_laguna_s504": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_laguna_s505": {
+    "lapped": false,
+    "score": null
+   }
+  },
+  "DG": {
+   "gt3_monza_s501": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_monza_s502": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_monza_s503": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_monza_s504": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_monza_s505": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_laguna_s501": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_laguna_s502": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_laguna_s503": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_laguna_s504": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_laguna_s505": {
+    "lapped": false,
+    "score": null
+   }
+  },
+  "ID": {
+   "gt3_monza_s501": {
+    "lapped": true,
+    "score": 118.504
+   },
+   "gt3_monza_s502": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_monza_s503": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_monza_s504": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_monza_s505": {
+    "lapped": true,
+    "score": 114.869
+   },
+   "gt3_laguna_s501": {
+    "lapped": true,
+    "score": 89.409
+   },
+   "gt3_laguna_s502": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_laguna_s503": {
+    "lapped": true,
+    "score": 88.3165
+   },
+   "gt3_laguna_s504": {
+    "lapped": true,
+    "score": 96.217
+   },
+   "gt3_laguna_s505": {
+    "lapped": false,
+    "score": null
+   }
+  },
+  "DGLW": {
+   "gt3_monza_s501": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_monza_s502": {
+    "lapped": true,
+    "score": 118.895
+   },
+   "gt3_monza_s503": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_monza_s504": {
+    "lapped": true,
+    "score": 117.068
+   },
+   "gt3_monza_s505": {
+    "lapped": true,
+    "score": 117.137
+   },
+   "gt3_laguna_s501": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_laguna_s502": {
+    "lapped": true,
+    "score": 88.668
+   },
+   "gt3_laguna_s503": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_laguna_s504": {
+    "lapped": false,
+    "score": null
+   },
+   "gt3_laguna_s505": {
+    "lapped": true,
+    "score": 90.062
+   }
+  }
+ },
+ "anchor": {
+  "gt3_monza": {
+   "change_pct": -0.0974050941155398,
+   "drift": false
+  },
+  "tatuus2_imola": {
+   "change_pct": 0.01096631513534302,
+   "drift": false
+  }
+ },
+ "missing": [],
+ "partial": false,
+ "plan_sha256": "a0b91bc9d76104c1e84ff5e752f5f594489ccff7972b100e04e033d125f47aa8"
+}

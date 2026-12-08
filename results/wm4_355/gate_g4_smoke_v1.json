@@ -1,0 +1,145 @@
+{
+ "pass_": true,
+ "runs": {
+  "NK_gt3_monza_s501": {
+   "exit": 0,
+   "log_lines": 3,
+   "finite": true,
+   "pass_": true,
+   "last": {
+    "iter": 2,
+    "steps": 786432,
+    "t_roll": 0.2723208999959752,
+    "t_iter": 0.582936399965547,
+    "kl": 0.0031079827112989733,
+    "lr": 0.001,
+    "std": 0.4975735545158386,
+    "ret": -48.03319871425629,
+    "len": 26.60219453771909,
+    "crash": 0.9999999937911829,
+    "vloss": 2.949652910232544,
+    "wall": 2.8289050000021234,
+    "bc_w": 0.0,
+    "bc_loss": null,
+    "critic_warmup": false,
+    "zone_frac": 0.0,
+    "steer_cost": 0.0,
+    "overlap_cost": 0.0,
+    "support_cost": 0.0,
+    "eval": {
+     "nominal_lap": null,
+     "nominal_crash": true,
+     "dr_finished": 0.0,
+     "dr_lap_median": null,
+     "dr_lap_p90": null,
+     "max_tyres_out_nominal": 3
+    }
+   }
+  },
+  "WK_gt3_monza_s501": {
+   "exit": 0,
+   "log_lines": 3,
+   "finite": true,
+   "pass_": true,
+   "last": {
+    "iter": 2,
+    "steps": 786432,
+    "t_roll": 0.2711209000553936,
+    "t_iter": 0.5673349000280723,
+    "kl": 0.0030837911035632715,
+    "lr": 0.001,
+    "std": 0.49388086795806885,
+    "ret": -48.06098198890686,
+    "len": 26.416479885578156,
+    "crash": 0.9999999925494194,
+    "vloss": 2.9668922424316406,
+    "wall": 2.796874799998477,
+    "bc_w": 0.0,
+    "bc_loss": null,
+    "critic_warmup": false,
+    "zone_frac": 0.0,
+    "steer_cost": 0.0,
+    "overlap_cost": 0.0,
+    "support_cost": 0.0,
+    "eval": {
+     "nominal_lap": null,
+     "nominal_crash": true,
+     "dr_finished": 0.0,
+     "dr_lap_median": null,
+     "dr_lap_p90": null,
+     "max_tyres_out_nominal": 3
+    }
+   }
+  },
+  "NK_tatuus2_imola_s501": {
+   "exit": 0,
+   "log_lines": 3,
+   "finite": true,
+   "pass_": true,
+   "last": {
+    "iter": 2,
+    "steps": 786432,
+    "t_roll": 0.28111560002435,
+    "t_iter": 0.587096199975349,
+    "kl": 0.002913027038994187,
+    "lr": 0.001,
+    "std": 0.4985170066356659,
+    "ret": -49.766254464785256,
+    "len": 26.300954279800255,
+    "crash": 0.9999999962747097,
+    "vloss": 3.233336925506592,
+    "wall": 2.761482400004752,
+    "bc_w": 0.0,
+    "bc_loss": null,
+    "critic_warmup": false,
+    "zone_frac": 0.0,
+    "steer_cost": 0.0,
+    "overlap_cost": 0.0,
+    "support_cost": 0.0,
+    "eval": {
+     "nominal_lap": null,
+     "nominal_crash": true,
+     "dr_finished": 0.0,
+     "dr_lap_median": null,
+     "dr_lap_p90": null,
+     "max_tyres_out_nominal": 3
+    }
+   }
+  },
+  "WK_tatuus2_imola_s501": {
+   "exit": 0,
+   "log_lines": 3,
+   "finite": true,
+   "pass_": true,
+   "last": {
+    "iter": 2,
+    "steps": 786432,
+    "t_roll": 0.2879357999190688,
+    "t_iter": 0.6082396999699995,
+    "kl": 0.003073447711767585,
+    "lr": 0.001,
+    "std": 0.49621546268463135,
+    "ret": -49.832937916119896,
+    "len": 26.158084325492382,
+    "crash": 0.9999999931703011,
+    "vloss": 3.163890838623047,
+    "wall": 2.827893099980429,
+    "bc_w": 0.0,
+    "bc_loss": null,
+    "critic_warmup": false,
+    "zone_frac": 0.0,
+    "steer_cost": 0.0,
+    "overlap_cost": 0.0,
+    "support_cost": 0.0,
+    "eval": {
+     "nominal_lap": null,
+     "nominal_crash": true,
+     "dr_finished": 0.0,
+     "dr_lap_median": null,
+     "dr_lap_p90": null,
+     "max_tyres_out_nominal": 3
+    }
+   }
+  }
+ }
+}

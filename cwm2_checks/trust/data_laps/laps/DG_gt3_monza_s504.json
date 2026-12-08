@@ -1,0 +1,50 @@
+{
+ "n_members": 7,
+ "n_dr": 8,
+ "release_finish": true,
+ "release_lap": 117.04242706298828,
+ "member_share": 0.625,
+ "dr_share": 0.375,
+ "member_lap_spread": 0.6800155639648438,
+ "max_tyres_out": 2,
+ "laps": [
+  117.04242706298828,
+  116.40241241455078,
+  null,
+  116.40241241455078,
+  116.36241149902344,
+  null,
+  116.68241882324219,
+  null,
+  null,
+  117.80244445800781,
+  118.20245361328125,
+  null,
+  null,
+  null,
+  116.84242248535156,
+  null
+ ],
+ "run": "DG_gt3_monza_s504",
+ "car": "gt3",
+ "track": "monza",
+ "ckpt": "cwm349/train_v1/DG_gt3_monza_s504/final.pt",
+ "params": "TRFC_data/ac270/cwm349/params/DG_gt3.json",
+ "resets": 5,
+ "finish": "max_resets",
+ "ac_lap_times": [
+  119.1,
+  368.1
+ ],
+ "train_eval": {
+  "nominal_lap": null,
+  "nominal_crash": true,
+  "dr_finished": 0.5806451612903226,
+  "dr_lap_median": 117.34242248535156,
+  "dr_lap_p90": 118.27444458007812,
+  "max_tyres_out_nominal": 3
+ },
+ "novelty_p95": 0.6889764490488661,
+ "novelty_median": 0.12459927105510023,
+ "seconds": 33.297264099121094
+}

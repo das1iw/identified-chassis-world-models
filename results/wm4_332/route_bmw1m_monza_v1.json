@@ -1,0 +1,28 @@
+{
+ "case": "bmw1m_monza",
+ "car": "bmw_1m",
+ "track": "monza",
+ "exit": 0,
+ "files": [
+  {
+   "file": "bmw1m_monza__20261105_112737.622.npz",
+   "rows": 1369,
+   "rows_moving": 1323,
+   "s_range": [
+    281.27634413384874,
+    1780.3772844143539
+   ],
+   "n_abs_median": 0.5008243742640165,
+   "n_abs_max": 2.3816728214071894,
+   "tyres_out_share": 0.0,
+   "speed_max": 45.04024887084961,
+   "gears": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "steer_sw_abs_max": 102.95999908447266
+  }
+ ]
+}

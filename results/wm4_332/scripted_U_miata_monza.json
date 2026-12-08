@@ -1,0 +1,33 @@
+{
+ "track": "11510",
+ "length_m": 5754.836553932244,
+ "params": "TRFC_data/ac270/cwm332/params/U_miata.json",
+ "alat": 5.0,
+ "lap_s": null,
+ "crash_s": 763.97802734375,
+ "t_end": 13.84,
+ "max_abs_n_m": 5.17,
+ "width_min_m": 8.58,
+ "v_ref_mean": 41.38,
+ "v_ref_lap_s": 160.94,
+ "last": [
+  [
+   11.0,
+   632,
+   49.8,
+   7
+  ],
+  [
+   12.0,
+   679,
+   45.8,
+   7
+  ],
+  [
+   13.0,
+   723,
+   41.5,
+   7
+  ]
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "frozen_at": "2026-10-15 08:53:25",
+ "protocol": "291 E2'' (recovery from a default-physics policy)",
+ "files": {
+  "design_note": {
+   "path": "research/291_CWM_ATTRIBUTION_OF_THE_AC_RECORD_20261014.md",
+   "sha256": "a50dc58e199687af8151ab8ffe0b667d9ccfd3f6d2feddb0b6bf722d240a908e"
+  },
+  "trainer_v17": {
+   "path": "trfc_ac/ppo_ac270_v17.py",
+   "sha256": "0f0d2965bc2805a556b1b401a7d480f964e7ede8bd046be7b254040fca078d4f"
+  },
+  "train_queue_v2": {
+   "path": "tools/cwm291_finetune_ablation_train_v2.py",
+   "sha256": "cccce439729a8eb4b125c88cc4df086baa8dfdff1d08a7b649859aee02e34648"
+  },
+  "template_config": {
+   "path": "TRFC_data/ac270/ppo_m286k85_s88/config.json",
+   "sha256": "9e88bf654955725f7b64f07fc6715c2e4866e876f1af97483fed542876feae5f"
+  },
+  "start_policy": {
+   "path": "TRFC_data/ac270/cwm291/ppo_e2p_def_s203/final.pt",
+   "sha256": "6947dd62d082d6c62f18e1b689173f8426cec2237a03441903879350cc839096"
+  },
+  "params_cwm": {
+   "path": "TRFC_data/ac270/cwm286/C2LFm286_params.json",
+   "sha256": "2c5bf7c207f813c7f0661d75e29b45934aee6860926107da70664e5a1dc63f06"
+  },
+  "params_c0": {
+   "path": "TRFC_data/ac270/components_v1/C0_params.json",
+   "sha256": "8297ff70115a0d57f286cc1b0e6321c600668fe65ee82915772517352b77e23b"
+  },
+  "params_def": {
+   "path": "TRFC_data/ac270/cwm291/default_params.json",
+   "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+  },
+  "ac_queue_v11": {
+   "path": "tools/cwm288_ac_queue_v11.py",
+   "sha256": "fc8c22f35313f012c8d1e8d02d1e42cf0f166ac45cbb7df7051a104c14e66316"
+  },
+  "runner_v16": {
+   "path": "trfc_ac/run_policy_ac270_v16.py",
+   "sha256": "2d149cf66e89897977777f65f3e8af1a3a83511cd0539209ae2e86caf5f04ef5"
+  },
+  "auditor_v3": {
+   "path": "tools/audit_ac_laps288_v3.py",
+   "sha256": "2a0571cfb4b98616aa7468beadade2c93b9e9af124257563c927990f6c658690"
+  },
+  "summary_v2": {
+   "path": "tools/cwm291_summary_v2.py",
+   "sha256": "a852c32307829b95cb808e3b8ae7a4c09e0ee16df404e3dbba2e037eee7843ac"
+  },
+  "scoring_v2": {
+   "path": "tools/cwm291_finetune_ablation_eval_v2.py",
+   "sha256": "a639ed5166ffdd7a5c597e268b6efba8f569bb841b941d7abf33a032396c413a"
+  },
+  "ac_launch_script": {
+   "path": "<tmp>",
+   "sha256": "759dae046d80ed7cee9fd297dd5204df6c7ec1f5f326f1c21ffae95b72afedec"
+  }
+ },
+ "arms": [
+  "cwm",
+  "c0",
+  "def"
+ ],
+ "seeds": [
+  301,
+  302,
+  303
+ ],
+ "start_median_ac": 114.235,
+ "ac_order": [
+  "cwm_s301",
+  "c0_s301",
+  "def_s301",
+  "c0_s302",
+  "def_s302",
+  "cwm_s302",
+  "def_s303",
+  "cwm_s303",
+  "c0_s303"
+ ],
+ "tests": {
+  "H1": "every CWM run ranks ahead of every DEF run (9/9; exact p = 0.05)",
+  "H2": "every CWM run ranks ahead of every C0 run (9/9; exact p = 0.05)",
+  "H3": "every CWM run median below 114.235 s"
+ }
+}

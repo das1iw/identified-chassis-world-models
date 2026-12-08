@@ -1,0 +1,17 @@
+{
+ "open": {
+  "mean_dw": 0.6793127656283479,
+  "slip_fraction": null,
+  "steps": 408594,
+  "finite": true
+ },
+ "plate": {
+  "mean_dw": 0.2318797976282016,
+  "slip_fraction": 0.008368858803149993,
+  "steps": 406985,
+  "finite": true
+ },
+ "dw_drop": 0.6586553214354534,
+ "controller": "WA_gt3_monza_D_s501",
+ "pass_": false
+}

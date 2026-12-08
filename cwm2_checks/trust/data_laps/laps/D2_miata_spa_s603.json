@@ -1,0 +1,51 @@
+{
+ "n_members": 6,
+ "n_dr": 8,
+ "release_finish": false,
+ "release_lap": null,
+ "member_share": 0.0,
+ "dr_share": 0.125,
+ "member_lap_spread": null,
+ "max_tyres_out": 3,
+ "laps": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  205.82696533203125
+ ],
+ "run": "D2_miata_spa_s603",
+ "car": "miata",
+ "track": "spa",
+ "ckpt": "cwm360/train_v1/D2_miata_spa_s603/final.pt",
+ "params": "TRFC_data/ac270/cwm360/params/D2_miata.json",
+ "resets": 0,
+ "finish": "laps_done",
+ "ac_lap_times": [
+  255.9,
+  205.6,
+  205.6,
+  205.6
+ ],
+ "train_eval": {
+  "nominal_lap": null,
+  "nominal_crash": true,
+  "dr_finished": 0.0,
+  "dr_lap_median": null,
+  "dr_lap_p90": null,
+  "max_tyres_out_nominal": 4
+ },
+ "novelty_p95": 1.7628057319881028,
+ "novelty_median": 0.33181638901775007,
+ "seconds": 64.11505627632141
+}

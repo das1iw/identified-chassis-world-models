@@ -1,0 +1,53 @@
+{
+ "n_members": 8,
+ "n_dr": 8,
+ "release_finish": true,
+ "release_lap": 117.44244384765625,
+ "member_share": 1.0,
+ "dr_share": 1.0,
+ "member_lap_spread": 0.32000732421875,
+ "max_tyres_out": 2,
+ "laps": [
+  117.44244384765625,
+  117.56244659423828,
+  117.64244842529297,
+  117.32244110107422,
+  117.60244750976562,
+  117.4824447631836,
+  117.4824447631836,
+  117.44244384765625,
+  117.4024429321289,
+  116.60242462158203,
+  118.6824722290039,
+  118.1224594116211,
+  118.60247039794922,
+  118.84247589111328,
+  117.72245025634766,
+  117.32244110107422,
+  119.16248321533203
+ ],
+ "run": "tatuus2_monza_s401",
+ "car": "tatuus2",
+ "track": "monza",
+ "ckpt": "cwm323/matrix_v1/tatuus2_monza_s401/final.pt",
+ "params": "TRFC_data\\ac270\\cwm323\\tatuus_joint_v3\\params.json",
+ "resets": 0,
+ "finish": "laps_done",
+ "ac_lap_times": [
+  168.6,
+  117.8,
+  117.8,
+  117.8
+ ],
+ "train_eval": {
+  "nominal_lap": 117.36243438720703,
+  "nominal_crash": false,
+  "dr_finished": 1.0,
+  "dr_lap_median": 117.96244812011719,
+  "dr_lap_p90": 118.84246826171875,
+  "max_tyres_out_nominal": 2
+ },
+ "novelty_p95": 1.3570119906572602,
+ "novelty_median": 0.21122936994231378,
+ "seconds": 33.502137660980225
+}

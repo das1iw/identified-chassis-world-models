@@ -1,0 +1,53 @@
+{
+ "n_members": 8,
+ "n_dr": 8,
+ "release_finish": true,
+ "release_lap": 107.20219421386719,
+ "member_share": 1.0,
+ "dr_share": 0.5,
+ "member_lap_spread": 1.0800247192382812,
+ "max_tyres_out": 2,
+ "laps": [
+  107.20219421386719,
+  107.4822006225586,
+  107.32219696044922,
+  108.28221893310547,
+  107.52220153808594,
+  107.4021987915039,
+  107.28219604492188,
+  107.52220153808594,
+  107.76220703125,
+  null,
+  108.08221435546875,
+  null,
+  108.20221710205078,
+  null,
+  106.32217407226562,
+  null,
+  110.20226287841797
+ ],
+ "run": "M2_tatuus2_imola_s501",
+ "car": "tatuus2",
+ "track": "imola",
+ "ckpt": "cwm357/train_v1/M2_tatuus2_imola_s501/final.pt",
+ "params": "TRFC_data/ac270/cwm357/params/M2_tatuus2.json",
+ "resets": 0,
+ "finish": "laps_done",
+ "ac_lap_times": [
+  112.5,
+  109.3,
+  109.1,
+  109.2
+ ],
+ "train_eval": {
+  "nominal_lap": 107.56220245361328,
+  "nominal_crash": false,
+  "dr_finished": 0.967741935483871,
+  "dr_lap_median": 107.84220886230469,
+  "dr_lap_p90": 109.92625427246094,
+  "max_tyres_out_nominal": 2
+ },
+ "novelty_p95": 1.5403266709522505,
+ "novelty_median": 0.17674468415782196,
+ "seconds": 30.690253019332886
+}

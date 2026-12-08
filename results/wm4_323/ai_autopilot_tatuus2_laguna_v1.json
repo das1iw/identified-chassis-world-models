@@ -1,0 +1,49 @@
+{
+ "car": "tatuusfa1",
+ "track": "ks_laguna_seca",
+ "config_track": "",
+ "ai_level": 100,
+ "skin": "scheme_0",
+ "backup": "TRFC_data\\ac270\\cfg_backups\\20261103_213751_cwm323_ap",
+ "started": "2026-11-03 21:37:51",
+ "laps_log": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   84298,
+   84298
+  ],
+  [
+   2,
+   82828,
+   82828
+  ],
+  [
+   3,
+   82778,
+   82778
+  ],
+  [
+   4,
+   82852,
+   82778
+  ]
+ ],
+ "closed_clean": true,
+ "ai_laps_s": [
+  84.298,
+  82.828,
+  82.778,
+  82.852
+ ],
+ "ai_flying_s": [
+  82.828,
+  82.778,
+  82.852
+ ],
+ "ai_flying_best_s": 82.778
+}

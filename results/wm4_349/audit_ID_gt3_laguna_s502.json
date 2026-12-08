@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "source_sha256": "2a0571cfb4b98616aa7468beadade2c93b9e9af124257563c927990f6c658690",
+  "source_pins": {
+    "TRFC_data\\ac270\\cwm349\\acruns\\ID_gt3_laguna_s502\\laps\\20261119_095928.866_states.parquet": "932f176ebc07b69a989d8048815bcbe5651e8f58a618e910497e131878879999",
+    "TRFC_data\\ac270\\cwm349\\acruns\\ID_gt3_laguna_s502\\laps\\20261119_100115.644_states.parquet": "7fb46d2a196c6a5335ad98b5ce52d89a759409f1b9f2eed73b28cec2184fed56",
+    "TRFC_data\\ac270\\cwm349\\acruns\\ID_gt3_laguna_s502\\laps\\20261119_100302.447_states.parquet": "1437bdd12e8dc2f274d886bd30e7ef13c8ef503c7140c0bbaea44e4a3f31a526",
+    "TRFC_data\\ac270\\cwm349\\acruns\\ID_gt3_laguna_s502\\laps\\20261119_100449.322_states.parquet": "efad69b479f17d45795cb8e500062aa2af2a86e2fae7021226daa3c58b7d0f88",
+    "TRFC_data\\ac270\\cwm349\\acruns\\ID_gt3_laguna_s502\\laps\\20261119_100635.933_states.parquet": "731e646cd09610bcb57ec42fa25c5a7951271744f37cc61536d8a3cca4a80908"
+  },
+  "guards": [
+    "initial-partial-excluded",
+    "clean-lap-kept",
+    "identical-consecutive-value-unresolved",
+    "off-track-rejected",
+    "invalidated-rejected",
+    "lagging-timer-read-after-update",
+    "late-update-not-reused-by-next-crossing",
+    "leading-timer-read-before-counter",
+    "unchanged-timer-unresolved",
+    "truncated-trace-unresolved",
+    "elapsed-time-agreement-kept",
+    "elapsed-time-disagreement-unresolved"
+  ],
+  "episodes": [
+    {
+      "path": "TRFC_data\\ac270\\cwm349\\acruns\\ID_gt3_laguna_s502\\laps\\20261119_095928.866_states.parquet",
+      "recorded_rows": 2538,
+      "crossings": [],
+      "observed_wall_span_s": 102.02840199973434,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 1,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm349\\acruns\\ID_gt3_laguna_s502\\laps\\20261119_100115.644_states.parquet",
+      "recorded_rows": 2616,
+      "crossings": [],
+      "observed_wall_span_s": 105.15424580033869,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 1,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm349\\acruns\\ID_gt3_laguna_s502\\laps\\20261119_100302.447_states.parquet",
+      "recorded_rows": 2617,
+      "crossings": [],
+      "observed_wall_span_s": 105.17815810022876,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 1,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm349\\acruns\\ID_gt3_laguna_s502\\laps\\20261119_100449.322_states.parquet",
+      "recorded_rows": 2621,
+      "crossings": [],
+      "observed_wall_span_s": 105.23857109993696,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 1,
+      "best_lap_register_last_s": 0.0
+    },
+    {
+      "path": "TRFC_data\\ac270\\cwm349\\acruns\\ID_gt3_laguna_s502\\laps\\20261119_100635.933_states.parquet",
+      "recorded_rows": 2613,
+      "crossings": [],
+      "observed_wall_span_s": 104.99563129991293,
+      "missing_server_steps": 0,
+      "maximum_observed_tyres_out": 1,
+      "best_lap_register_last_s": 0.0
+    }
+  ],
+  "summary": {
+    "episodes": 5,
+    "recorded_rows": 13005,
+    "recorded_eligible_flying_laps": 0,
+    "lap_times_s": [],
+    "v1_readings_s": [],
+    "timer_lag_rows": [],
+    "elapsed_wall_s": [],
+    "max_abs_timer_minus_elapsed_s": null,
+    "best_recorded_eligible_lap_s": null,
+    "missing_server_steps": 0,
+    "unresolved_crossings": [],
+    "best_lap_register_last_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "settings": {
+    "max_lag": 10,
+    "tol_s": 0.1
+  },
+  "scope": "recorded telemetry checks at sampled instants, no between-sample containment guarantee; every episode first crossing excluded as partial; no resets joined; lap time = the crossing's own iLastTime change (each change used once) within max_lag rows, corroborated by the wall-clock interval between crossings within tol_s; not fresh confirmation"
+}

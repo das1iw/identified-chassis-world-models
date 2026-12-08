@@ -1,0 +1,61 @@
+{
+ "runs": {
+  "e1_e1cwm_s101": {
+   "status": "PASS",
+   "laps": [],
+   "lag": [],
+   "missing": 0,
+   "max_dev": null,
+   "unresolved": 0,
+   "resets": 4,
+   "finish": "max_resets"
+  },
+  "e1_e1c0_s101": {
+   "status": "PASS",
+   "laps": [],
+   "lag": [],
+   "missing": 0,
+   "max_dev": null,
+   "unresolved": 0,
+   "resets": 4,
+   "finish": "max_resets"
+  },
+  "e1_e1def_s101": {
+   "status": "PASS",
+   "laps": [],
+   "lag": [],
+   "missing": 0,
+   "max_dev": null,
+   "unresolved": 0,
+   "resets": 4,
+   "finish": "max_resets"
+  }
+ },
+ "arms": {
+  "CWM": {
+   "n": 0,
+   "laps": [],
+   "median": null,
+   "mean": null,
+   "best": null,
+   "below_human": 0
+  },
+  "C0": {
+   "n": 0,
+   "laps": [],
+   "median": null,
+   "mean": null,
+   "best": null,
+   "below_human": 0
+  },
+  "DEF": {
+   "n": 0,
+   "laps": [],
+   "median": null,
+   "mean": null,
+   "best": null,
+   "below_human": 0
+  }
+ },
+ "human_best": 110.872
+}

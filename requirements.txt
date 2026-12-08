@@ -1,0 +1,18 @@
+# Python 3.10. Versions are the ones the release was tested with (December 2026).
+# Regenerating figures and tables from the bundled results needs only the first block (CPU).
+numpy==2.2.6
+scipy==1.15.3
+matplotlib==3.10.9
+pillow==12.3.0
+
+# Training and evaluating controllers in the model (GPU with CUDA; install the CUDA build of PyTorch from pytorch.org).
+torch==2.11.0
+# Converting simulator telemetry for identification.
+pandas==2.3.3
+pyarrow==25.0.1
+# cwm2_checks: window trust scores and tests.
+scikit-learn==1.7.2
+pytest==8.4.2
+
+# Driving in Assetto Corsa additionally needs the game and the AssettoCorsaGym client with its own environment
+# (https://github.com/dasGringuen/assetto_corsa_gym, commit ef0fa50); not installable from this file.

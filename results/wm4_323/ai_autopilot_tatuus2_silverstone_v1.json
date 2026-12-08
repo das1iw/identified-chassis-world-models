@@ -1,0 +1,49 @@
+{
+ "car": "tatuusfa1",
+ "track": "ks_silverstone",
+ "config_track": "gp",
+ "ai_level": 100,
+ "skin": "scheme_0",
+ "backup": "TRFC_data\\ac270\\cfg_backups\\20261103_205937_cwm323_ap",
+ "started": "2026-11-03 20:59:37",
+ "laps_log": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   127914,
+   127914
+  ],
+  [
+   2,
+   124451,
+   124451
+  ],
+  [
+   3,
+   124427,
+   124427
+  ],
+  [
+   4,
+   124464,
+   124427
+  ]
+ ],
+ "closed_clean": true,
+ "ai_laps_s": [
+  127.914,
+  124.451,
+  124.427,
+  124.464
+ ],
+ "ai_flying_s": [
+  124.451,
+  124.427,
+  124.464
+ ],
+ "ai_flying_best_s": 124.427
+}

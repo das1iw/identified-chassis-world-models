@@ -1,0 +1,53 @@
+{
+ "n_members": 8,
+ "n_dr": 8,
+ "release_finish": true,
+ "release_lap": 122.76222229003906,
+ "member_share": 1.0,
+ "dr_share": 1.0,
+ "member_lap_spread": 0.239959716796875,
+ "max_tyres_out": 2,
+ "laps": [
+  122.76222229003906,
+  122.96218872070312,
+  122.8822021484375,
+  122.84220886230469,
+  122.8822021484375,
+  122.76222229003906,
+  122.84220886230469,
+  122.72222900390625,
+  122.72222900390625,
+  123.16217041015625,
+  123.9620132446289,
+  123.28213500976562,
+  124.36194610595703,
+  123.9220199584961,
+  122.76222229003906,
+  122.32229614257812,
+  125.00183868408203
+ ],
+ "run": "tatuus2_silverstone_s402",
+ "car": "tatuus2",
+ "track": "silverstone",
+ "ckpt": "cwm323/matrix_v1/tatuus2_silverstone_s402/final.pt",
+ "params": "TRFC_data\\ac270\\cwm323\\tatuus_joint_v3\\params.json",
+ "resets": 0,
+ "finish": "laps_done",
+ "ac_lap_times": [
+  128.2,
+  128.2,
+  125.1,
+  125.2
+ ],
+ "train_eval": {
+  "nominal_lap": null,
+  "nominal_crash": true,
+  "dr_finished": 0.03225806451612903,
+  "dr_lap_median": 122.44246673583984,
+  "dr_lap_p90": 122.44246673583984,
+  "max_tyres_out_nominal": 3
+ },
+ "novelty_p95": 2.2305309628395116,
+ "novelty_median": 0.37801916467623714,
+ "seconds": 34.84763431549072
+}

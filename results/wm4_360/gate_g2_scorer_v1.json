@@ -1,0 +1,41 @@
+{
+ "pass_": true,
+ "dev": {
+  "n": 20,
+  "lapped": {
+   "D2": 20,
+   "M2": 20,
+   "I": 20,
+   "U": 5
+  },
+  "clean": {
+   "D2": 20,
+   "M2": 20,
+   "I": 18,
+   "U": 5
+  },
+  "median_slowdown_vs_I_pct": 0.0401920964830583,
+  "n_common_I": 20,
+  "median_slowdown_vs_M2_pct": 0.0,
+  "n_common_M2": 20
+ },
+ "unseen": {
+  "n": 18,
+  "lapped": {
+   "D2": 17,
+   "M2": 17,
+   "I": 17,
+   "U": 2
+  },
+  "clean": {
+   "D2": 17,
+   "M2": 17,
+   "I": 15,
+   "U": 1
+  },
+  "median_slowdown_vs_I_pct": 0.29560189471555054,
+  "n_common_I": 16,
+  "median_slowdown_vs_M2_pct": 0.0,
+  "n_common_M2": 17
+ }
+}

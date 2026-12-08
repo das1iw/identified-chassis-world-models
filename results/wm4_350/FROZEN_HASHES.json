@@ -1,0 +1,21 @@
+{
+ "frozen": "2026-11-25 12:02",
+ "files": {
+  "<dev>/research/350_DIRECT_TRAINING_BASELINE_20261125.md": "af601097abe65fe88edcdf46cbd7117c01028f4cfc848476f9b15e1bd165bbe3",
+  "<dev>/tools/cwm350_direct_train_v1.py": "91ae4f87f8856829629d816444981b16ea246b3361b2f0c3258809ba1a7c6a76",
+  "<dev>/tools/cwm350_score_ckpt_v1.py": "1947f06ac971efe8f7b0cd0b4b24f23fa60759d58e1b69c59970654cf0d860df",
+  "<dev>/tools/cwm350_queue_v1.py": "312d8dcad3c4402b341b0ce5420e3463d245842ec9be5e057674a58e3461dd9b",
+  "<dev>/tools/cwm332_drive_v1.py": "a3c4825425ebc86513c1bef8917643edc2b3d9369d2898778b790c4eb42fb74e",
+  "<dev>/tools/cwm344_drive_v1.py": "6bf25e3ffefb704582607083414696fbe74d8497f17df373201f5d00a9fb1737",
+  "<dev>/tools/cwm323_ac_cfg_v1.py": "65d3ed81cadb1766ec019c89348c088d86cf98d4d5add70d27ab75ae9a5ab41b",
+  "<dev>/trfc_ac/launch_ac270.py": "7346d9d6707ce35d1263899acdf49e7964b1ccb9642e25f1a8a1ec83615eb42d",
+  "TRFC_data/ac270/client_v1/train.py": "be7fb956922439cb928a603ace5e64a2a9cf1f2fb8b2dbcd38ecd8a062b381cf",
+  "TRFC_data/ac270/client_v1/config.yml": "dcfe79da1cbabd480b61e74ef3d8619146e761a9f016400efdd5fcd235979618",
+  "TRFC_data/ac270/client_v1/algorithm/discor/discor/agent.py": "38475194da5aeeff0b0d4b57fc2f7363ecd80badea49d3ad9dcc597ac8d8aaab",
+  "TRFC_data/ac270/client_v1/algorithm/discor/discor/algorithm/sac.py": "82564360b8c2d2c874b0b6bf07bdd6d66b533c0379e1ef0c55469b12c51d3025",
+  "TRFC_data/ac270/client_v1/assetto_corsa_gym/AssettoCorsaEnv/ac_env.py": "39eb56c6ff091692a3b4bc443f84826540cb3b59098af644c7b9d9eec441804e",
+  "TRFC_data/ac270/client_v1/assetto_corsa_gym/AssettoCorsaEnv/assettoCorsa.py": "0aeedcd4e7884373da9caa84894ed0e8a35b49bddea4c64e88da16308a33a7ae",
+  "TRFC_data/ac270/client_v1/assetto_corsa_gym/AssettoCorsaEnv/ac_client.py": "0335eeed78fb8cdcf904eafcd321b45266342222c0572cac44d10164f040a371",
+  "TRFC_data/ac270/client_v1/assetto_corsa_gym/AssettoCorsaConfigs/tracks/config.yaml": "1c2ac8246aeb940039572fa969272156e5795114041fa3b945ae69814457a22e"
+ }
+}

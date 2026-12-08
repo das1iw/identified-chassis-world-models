@@ -1,0 +1,52 @@
+{
+ "n_members": 7,
+ "n_dr": 8,
+ "release_finish": true,
+ "release_lap": 123.882080078125,
+ "member_share": 1.0,
+ "dr_share": 1.0,
+ "member_lap_spread": 0.9198532104492188,
+ "max_tyres_out": 2,
+ "laps": [
+  123.882080078125,
+  123.68212127685547,
+  124.04206085205078,
+  123.80209350585938,
+  124.00205993652344,
+  124.28202056884766,
+  123.68211364746094,
+  124.60196685791016,
+  125.6817855834961,
+  124.56195831298828,
+  123.84208679199219,
+  125.64178466796875,
+  124.48197174072266,
+  123.72210693359375,
+  123.52214050292969,
+  126.5616226196289
+ ],
+ "run": "gt3_silverstone_s401",
+ "car": "gt3",
+ "track": "silverstone",
+ "ckpt": "cwm323/matrix_v1/gt3_silverstone_s401/final.pt",
+ "params": "TRFC_data/ac270/cwm286/C2LFm286_params.json",
+ "resets": 0,
+ "finish": "laps_done",
+ "ac_lap_times": [
+  129.5,
+  128.0,
+  128.0,
+  133.9
+ ],
+ "train_eval": {
+  "nominal_lap": null,
+  "nominal_crash": true,
+  "dr_finished": 0.0,
+  "dr_lap_median": null,
+  "dr_lap_p90": null,
+  "max_tyres_out_nominal": 4
+ },
+ "novelty_p95": 0.8694601799055418,
+ "novelty_median": 0.23605685022430425,
+ "seconds": 32.737860918045044
+}

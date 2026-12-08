@@ -1,0 +1,145 @@
+{
+ "pass_": true,
+ "runs": {
+  "DGL_gt3_monza_s501": {
+   "exit": 0,
+   "log_lines": 3,
+   "finite": true,
+   "pass_": true,
+   "last": {
+    "iter": 2,
+    "steps": 786432,
+    "t_roll": 0.25607769982889295,
+    "t_iter": 0.534715199843049,
+    "kl": 0.003146827190357726,
+    "lr": 0.001,
+    "std": 0.4969140887260437,
+    "ret": -48.337553222974144,
+    "len": 26.12469745675723,
+    "crash": 0.9999999919285377,
+    "vloss": 3.20731258392334,
+    "wall": 2.6756198001094162,
+    "bc_w": 0.0,
+    "bc_loss": null,
+    "critic_warmup": false,
+    "zone_frac": 0.0,
+    "steer_cost": 0.0,
+    "overlap_cost": 0.0,
+    "support_cost": 0.0,
+    "eval": {
+     "nominal_lap": null,
+     "nominal_crash": true,
+     "dr_finished": 0.0,
+     "dr_lap_median": null,
+     "dr_lap_p90": null,
+     "max_tyres_out_nominal": 3
+    }
+   }
+  },
+  "DG_gt3_monza_s501": {
+   "exit": 0,
+   "log_lines": 3,
+   "finite": true,
+   "pass_": true,
+   "last": {
+    "iter": 2,
+    "steps": 786432,
+    "t_roll": 0.2570827999152243,
+    "t_iter": 0.5321515998803079,
+    "kl": 0.003314425579264935,
+    "lr": 0.001,
+    "std": 0.4954100549221039,
+    "ret": -47.640326261520386,
+    "len": 27.475926568110783,
+    "crash": 0.9999999906867743,
+    "vloss": 2.93229341506958,
+    "wall": 2.5941675999201834,
+    "bc_w": 0.0,
+    "bc_loss": null,
+    "critic_warmup": false,
+    "zone_frac": 0.0,
+    "steer_cost": 0.0,
+    "overlap_cost": 0.0,
+    "support_cost": 0.0,
+    "eval": {
+     "nominal_lap": null,
+     "nominal_crash": true,
+     "dr_finished": 0.0,
+     "dr_lap_median": null,
+     "dr_lap_p90": null,
+     "max_tyres_out_nominal": 3
+    }
+   }
+  },
+  "ID_gt3_monza_s501": {
+   "exit": 0,
+   "log_lines": 3,
+   "finite": true,
+   "pass_": true,
+   "last": {
+    "iter": 2,
+    "steps": 786432,
+    "t_roll": 0.27181220008060336,
+    "t_iter": 0.5584964998997748,
+    "kl": 0.003431316577189136,
+    "lr": 0.001,
+    "std": 0.49591219425201416,
+    "ret": -47.03433382511139,
+    "len": 28.441745174427826,
+    "crash": 0.9999999906867743,
+    "vloss": 2.800868511199951,
+    "wall": 2.9836422000080347,
+    "bc_w": 0.0,
+    "bc_loss": null,
+    "critic_warmup": false,
+    "zone_frac": 0.0,
+    "steer_cost": 0.0,
+    "overlap_cost": 0.0,
+    "support_cost": 0.0,
+    "eval": {
+     "nominal_lap": null,
+     "nominal_crash": true,
+     "dr_finished": 0.0,
+     "dr_lap_median": null,
+     "dr_lap_p90": null,
+     "max_tyres_out_nominal": 3
+    }
+   }
+  },
+  "DGLW_gt3_monza_s501": {
+   "exit": 0,
+   "log_lines": 3,
+   "finite": true,
+   "pass_": true,
+   "last": {
+    "iter": 2,
+    "steps": 786432,
+    "t_roll": 0.25458710035309196,
+    "t_iter": 0.5264928000979125,
+    "kl": 0.003256778166814911,
+    "lr": 0.001,
+    "std": 0.49649471044540405,
+    "ret": -48.492430011431374,
+    "len": 25.72273264328639,
+    "crash": 0.9999999900658926,
+    "vloss": 3.0822935104370117,
+    "wall": 2.601620700210333,
+    "bc_w": 0.0,
+    "bc_loss": null,
+    "critic_warmup": false,
+    "zone_frac": 0.0,
+    "steer_cost": 0.0,
+    "overlap_cost": 0.0,
+    "support_cost": 0.0,
+    "eval": {
+     "nominal_lap": null,
+     "nominal_crash": true,
+     "dr_finished": 0.0,
+     "dr_lap_median": null,
+     "dr_lap_p90": null,
+     "max_tyres_out_nominal": 3
+    }
+   }
+  }
+ }
+}

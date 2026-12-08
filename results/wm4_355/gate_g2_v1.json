@@ -1,0 +1,1571 @@
+{
+ "pass_": true,
+ "runs": {
+  "NK_gt3_monza_s501": {
+   "ref": "DA_gt3_monza_D_s501",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_monza_s501",
+     "TRFC_data/ac270/cwm344/train_v1/DA_gt3_monza_D_s501"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_monza_s501/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_gt3_monza_s501": {
+   "ref": "WA_gt3_monza_D_s501",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_monza_s501",
+     "TRFC_data/ac270/cwm348/train_v1/WA_gt3_monza_D_s501"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_monza_s501/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_gt3_monza_s502": {
+   "ref": "DA_gt3_monza_D_s502",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_monza_s502",
+     "TRFC_data/ac270/cwm344/train_v1/DA_gt3_monza_D_s502"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_monza_s502/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_gt3_monza_s502": {
+   "ref": "WA_gt3_monza_D_s502",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_monza_s502",
+     "TRFC_data/ac270/cwm348/train_v1/WA_gt3_monza_D_s502"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_monza_s502/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_gt3_monza_s503": {
+   "ref": "DA_gt3_monza_D_s503",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_monza_s503",
+     "TRFC_data/ac270/cwm344/train_v1/DA_gt3_monza_D_s503"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_monza_s503/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_gt3_monza_s503": {
+   "ref": "WA_gt3_monza_D_s503",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_monza_s503",
+     "TRFC_data/ac270/cwm348/train_v1/WA_gt3_monza_D_s503"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_monza_s503/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_gt3_monza_s504": {
+   "ref": "DA_gt3_monza_D_s504",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_monza_s504",
+     "TRFC_data/ac270/cwm344/train_v1/DA_gt3_monza_D_s504"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_monza_s504/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_gt3_monza_s504": {
+   "ref": "WA_gt3_monza_D_s504",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_monza_s504",
+     "TRFC_data/ac270/cwm348/train_v1/WA_gt3_monza_D_s504"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_monza_s504/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_gt3_monza_s505": {
+   "ref": "DA_gt3_monza_D_s505",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_monza_s505",
+     "TRFC_data/ac270/cwm344/train_v1/DA_gt3_monza_D_s505"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_monza_s505/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_gt3_monza_s505": {
+   "ref": "WA_gt3_monza_D_s505",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_monza_s505",
+     "TRFC_data/ac270/cwm348/train_v1/WA_gt3_monza_D_s505"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_monza_s505/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_gt3_laguna_s501": {
+   "ref": "DA_gt3_laguna_D_s501",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_laguna_s501",
+     "TRFC_data/ac270/cwm344/train_v1/DA_gt3_laguna_D_s501"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_laguna_s501/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_gt3_laguna_s501": {
+   "ref": "WA_gt3_laguna_D_s501",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_laguna_s501",
+     "TRFC_data/ac270/cwm348/train_v1/WA_gt3_laguna_D_s501"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_laguna_s501/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_gt3_laguna_s502": {
+   "ref": "DA_gt3_laguna_D_s502",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_laguna_s502",
+     "TRFC_data/ac270/cwm344/train_v1/DA_gt3_laguna_D_s502"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_laguna_s502/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_gt3_laguna_s502": {
+   "ref": "WA_gt3_laguna_D_s502",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_laguna_s502",
+     "TRFC_data/ac270/cwm348/train_v1/WA_gt3_laguna_D_s502"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_laguna_s502/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_gt3_laguna_s503": {
+   "ref": "DA_gt3_laguna_D_s503",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_laguna_s503",
+     "TRFC_data/ac270/cwm344/train_v1/DA_gt3_laguna_D_s503"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_laguna_s503/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_gt3_laguna_s503": {
+   "ref": "WA_gt3_laguna_D_s503",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_laguna_s503",
+     "TRFC_data/ac270/cwm348/train_v1/WA_gt3_laguna_D_s503"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_laguna_s503/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_gt3_laguna_s504": {
+   "ref": "DA_gt3_laguna_D_s504",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_laguna_s504",
+     "TRFC_data/ac270/cwm344/train_v1/DA_gt3_laguna_D_s504"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_laguna_s504/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_gt3_laguna_s504": {
+   "ref": "WA_gt3_laguna_D_s504",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_laguna_s504",
+     "TRFC_data/ac270/cwm348/train_v1/WA_gt3_laguna_D_s504"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_laguna_s504/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_gt3_laguna_s505": {
+   "ref": "DA_gt3_laguna_D_s505",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_laguna_s505",
+     "TRFC_data/ac270/cwm344/train_v1/DA_gt3_laguna_D_s505"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_laguna_s505/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_gt3_laguna_s505": {
+   "ref": "WA_gt3_laguna_D_s505",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_laguna_s505",
+     "TRFC_data/ac270/cwm348/train_v1/WA_gt3_laguna_D_s505"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_laguna_s505/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_tatuus2_imola_s501": {
+   "ref": "DA_tatuus2_imola_D_s501",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_tatuus2_imola_s501",
+     "TRFC_data/ac270/cwm344/train_v1/DA_tatuus2_imola_D_s501"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_tatuus2_imola_s501/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_tatuus2_imola_s501": {
+   "ref": "WA_tatuus2_imola_D_s501",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_tatuus2_imola_s501",
+     "TRFC_data/ac270/cwm348/train_v1/WA_tatuus2_imola_D_s501"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_tatuus2_imola_s501/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_tatuus2_imola_s502": {
+   "ref": "DA_tatuus2_imola_D_s502",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_tatuus2_imola_s502",
+     "TRFC_data/ac270/cwm344/train_v1/DA_tatuus2_imola_D_s502"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_tatuus2_imola_s502/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_tatuus2_imola_s502": {
+   "ref": "WA_tatuus2_imola_D_s502",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_tatuus2_imola_s502",
+     "TRFC_data/ac270/cwm348/train_v1/WA_tatuus2_imola_D_s502"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_tatuus2_imola_s502/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_tatuus2_imola_s503": {
+   "ref": "DA_tatuus2_imola_D_s503",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_tatuus2_imola_s503",
+     "TRFC_data/ac270/cwm344/train_v1/DA_tatuus2_imola_D_s503"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_tatuus2_imola_s503/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_tatuus2_imola_s503": {
+   "ref": "WA_tatuus2_imola_D_s503",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_tatuus2_imola_s503",
+     "TRFC_data/ac270/cwm348/train_v1/WA_tatuus2_imola_D_s503"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_tatuus2_imola_s503/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_tatuus2_imola_s504": {
+   "ref": "DA_tatuus2_imola_D_s504",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_tatuus2_imola_s504",
+     "TRFC_data/ac270/cwm344/train_v1/DA_tatuus2_imola_D_s504"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_tatuus2_imola_s504/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_tatuus2_imola_s504": {
+   "ref": "WA_tatuus2_imola_D_s504",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_tatuus2_imola_s504",
+     "TRFC_data/ac270/cwm348/train_v1/WA_tatuus2_imola_D_s504"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_tatuus2_imola_s504/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_tatuus2_imola_s505": {
+   "ref": "DA_tatuus2_imola_D_s505",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_tatuus2_imola_s505",
+     "TRFC_data/ac270/cwm344/train_v1/DA_tatuus2_imola_D_s505"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_tatuus2_imola_s505/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_tatuus2_imola_s505": {
+   "ref": "WA_tatuus2_imola_D_s505",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_tatuus2_imola_s505",
+     "TRFC_data/ac270/cwm348/train_v1/WA_tatuus2_imola_D_s505"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_tatuus2_imola_s505/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_gt3_mugello_s601": {
+   "ref": "DB_gt3_mugello_D_s601",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_mugello_s601",
+     "TRFC_data/ac270/cwm344/train_v1/DB_gt3_mugello_D_s601"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_mugello_s601/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_gt3_mugello_s601": {
+   "ref": "WB_gt3_mugello_D_s601",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_mugello_s601",
+     "TRFC_data/ac270/cwm348/train_v1/WB_gt3_mugello_D_s601"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_mugello_s601/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_gt3_mugello_s602": {
+   "ref": "DB_gt3_mugello_D_s602",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_mugello_s602",
+     "TRFC_data/ac270/cwm344/train_v1/DB_gt3_mugello_D_s602"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_mugello_s602/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_gt3_mugello_s602": {
+   "ref": "WB_gt3_mugello_D_s602",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_mugello_s602",
+     "TRFC_data/ac270/cwm348/train_v1/WB_gt3_mugello_D_s602"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_mugello_s602/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_gt3_mugello_s603": {
+   "ref": "DB_gt3_mugello_D_s603",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_mugello_s603",
+     "TRFC_data/ac270/cwm344/train_v1/DB_gt3_mugello_D_s603"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_mugello_s603/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_gt3_mugello_s603": {
+   "ref": "WB_gt3_mugello_D_s603",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_mugello_s603",
+     "TRFC_data/ac270/cwm348/train_v1/WB_gt3_mugello_D_s603"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_mugello_s603/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_gt3_spa_s601": {
+   "ref": "DB_gt3_spa_D_s601",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_spa_s601",
+     "TRFC_data/ac270/cwm344/train_v1/DB_gt3_spa_D_s601"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_spa_s601/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_gt3_spa_s601": {
+   "ref": "WB_gt3_spa_D_s601",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_spa_s601",
+     "TRFC_data/ac270/cwm348/train_v1/WB_gt3_spa_D_s601"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_spa_s601/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_gt3_spa_s602": {
+   "ref": "DB_gt3_spa_D_s602",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_spa_s602",
+     "TRFC_data/ac270/cwm344/train_v1/DB_gt3_spa_D_s602"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_spa_s602/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_gt3_spa_s602": {
+   "ref": "WB_gt3_spa_D_s602",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_spa_s602",
+     "TRFC_data/ac270/cwm348/train_v1/WB_gt3_spa_D_s602"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_spa_s602/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_gt3_spa_s603": {
+   "ref": "DB_gt3_spa_D_s603",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_spa_s603",
+     "TRFC_data/ac270/cwm344/train_v1/DB_gt3_spa_D_s603"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_gt3_spa_s603/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_gt3_spa_s603": {
+   "ref": "WB_gt3_spa_D_s603",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_spa_s603",
+     "TRFC_data/ac270/cwm348/train_v1/WB_gt3_spa_D_s603"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_gt3_spa_s603/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_gt3.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_gt3.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_tatuus2_mugello_s601": {
+   "ref": "DB_tatuus2_mugello_D_s601",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_tatuus2_mugello_s601",
+     "TRFC_data/ac270/cwm344/train_v1/DB_tatuus2_mugello_D_s601"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_tatuus2_mugello_s601/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_tatuus2_mugello_s601": {
+   "ref": "WB_tatuus2_mugello_D_s601",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_tatuus2_mugello_s601",
+     "TRFC_data/ac270/cwm348/train_v1/WB_tatuus2_mugello_D_s601"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_tatuus2_mugello_s601/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_tatuus2_mugello_s602": {
+   "ref": "DB_tatuus2_mugello_D_s602",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_tatuus2_mugello_s602",
+     "TRFC_data/ac270/cwm344/train_v1/DB_tatuus2_mugello_D_s602"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_tatuus2_mugello_s602/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_tatuus2_mugello_s602": {
+   "ref": "WB_tatuus2_mugello_D_s602",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_tatuus2_mugello_s602",
+     "TRFC_data/ac270/cwm348/train_v1/WB_tatuus2_mugello_D_s602"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_tatuus2_mugello_s602/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_tatuus2_mugello_s603": {
+   "ref": "DB_tatuus2_mugello_D_s603",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_tatuus2_mugello_s603",
+     "TRFC_data/ac270/cwm344/train_v1/DB_tatuus2_mugello_D_s603"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_tatuus2_mugello_s603/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_tatuus2_mugello_s603": {
+   "ref": "WB_tatuus2_mugello_D_s603",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_tatuus2_mugello_s603",
+     "TRFC_data/ac270/cwm348/train_v1/WB_tatuus2_mugello_D_s603"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_tatuus2_mugello_s603/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_tatuus2_spa_s601": {
+   "ref": "DB_tatuus2_spa_D_s601",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_tatuus2_spa_s601",
+     "TRFC_data/ac270/cwm344/train_v1/DB_tatuus2_spa_D_s601"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_tatuus2_spa_s601/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_tatuus2_spa_s601": {
+   "ref": "WB_tatuus2_spa_D_s601",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_tatuus2_spa_s601",
+     "TRFC_data/ac270/cwm348/train_v1/WB_tatuus2_spa_D_s601"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_tatuus2_spa_s601/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_tatuus2_spa_s602": {
+   "ref": "DB_tatuus2_spa_D_s602",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_tatuus2_spa_s602",
+     "TRFC_data/ac270/cwm344/train_v1/DB_tatuus2_spa_D_s602"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_tatuus2_spa_s602/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_tatuus2_spa_s602": {
+   "ref": "WB_tatuus2_spa_D_s602",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_tatuus2_spa_s602",
+     "TRFC_data/ac270/cwm348/train_v1/WB_tatuus2_spa_D_s602"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_tatuus2_spa_s602/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "NK_tatuus2_spa_s603": {
+   "ref": "DB_tatuus2_spa_D_s603",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/NK_tatuus2_spa_s603",
+     "TRFC_data/ac270/cwm344/train_v1/DB_tatuus2_spa_D_s603"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/NK_tatuus2_spa_s603/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ]
+   ],
+   "drive_ok": true
+  },
+  "WK_tatuus2_spa_s603": {
+   "ref": "WB_tatuus2_spa_D_s603",
+   "train_diff": [
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ],
+    [
+     "--out",
+     "TRFC_data/ac270/cwm355/train_v1/WK_tatuus2_spa_s603",
+     "TRFC_data/ac270/cwm348/train_v1/WB_tatuus2_spa_D_s603"
+    ]
+   ],
+   "train_ok": true,
+   "drive_diff": [
+    [
+     "--ckpt",
+     "TRFC_data/ac270/cwm355/train_v1/WK_tatuus2_spa_s603/final.pt",
+     "TRFC_data/ac270/cwm344/train_v1/X/final.pt"
+    ],
+    [
+     "--params",
+     "TRFC_data/ac270/cwm355/params/DK_tatuus2.json",
+     "TRFC_data/ac270/cwm344/datasheet/D_tatuus2.json"
+    ]
+   ],
+   "drive_ok": true
+  }
+ }
+}
